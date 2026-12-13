@@ -1,0 +1,32 @@
+{
+  "element_id": "in_sitar_musician",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3650,
+  "bounds_min": [
+    -0.3749,
+    0.0,
+    -0.3042
+  ],
+  "bounds_max": [
+    0.3722,
+    1.7928,
+    0.3465
+  ],
+  "encoding": "q16_u8",
+  "description": "印度风格人物点云模型：古典西塔琴乐师 (Classical Sitar Musician)",
+  "tags": [
+    "character",
+    "humanoid",
+    "indian",
+    "印度风格",
+    "headband",
+    "kurta_dupatta",
+    "sitar_play"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

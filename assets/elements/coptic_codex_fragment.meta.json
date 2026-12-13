@@ -1,0 +1,30 @@
+{
+  "element_id": "coptic_codex_fragment",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 3390,
+  "bounds_min": [
+    -0.6793,
+    0.0,
+    -0.4389
+  ],
+  "bounds_max": [
+    0.6795,
+    0.3949,
+    0.4397
+  ],
+  "encoding": "q16_u8",
+  "description": "圣典与圣殿元素：科普特残页古抄本 (Coptic Codex Fragment)",
+  "tags": [
+    "gnostic",
+    "sacred_elements",
+    "圣典与圣殿元素",
+    "prop",
+    "coptic_codex_fragment"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

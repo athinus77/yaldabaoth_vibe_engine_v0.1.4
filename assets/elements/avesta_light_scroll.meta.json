@@ -1,0 +1,28 @@
+{
+  "element_id": "avesta_light_scroll",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "ribbon_flow",
+  "pivot": "center",
+  "point_count": 1400,
+  "bounds_min": [
+    -0.4495,
+    -0.2193,
+    -0.08
+  ],
+  "bounds_max": [
+    0.4498,
+    0.2197,
+    0.08
+  ],
+  "encoding": "q16_u8",
+  "description": "悬浮展开的《阿维斯塔》发光圣卷",
+  "tags": [
+    "scroll",
+    "avesta",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

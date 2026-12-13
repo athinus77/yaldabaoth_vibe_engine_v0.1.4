@@ -1,0 +1,28 @@
+{
+  "element_id": "persian_inscription_obelisk",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1950,
+  "bounds_min": [
+    -0.1765,
+    0.0,
+    -0.1719
+  ],
+  "bounds_max": [
+    0.1777,
+    1.1798,
+    0.166
+  ],
+  "encoding": "q16_u8",
+  "description": "古波斯鎏金楔形文铭文碑（静态建筑）",
+  "tags": [
+    "obelisk",
+    "static",
+    "architecture"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

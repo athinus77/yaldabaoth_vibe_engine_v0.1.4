@@ -1,0 +1,24 @@
+{
+  "element_id": "ruby_forbidden_berry",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "heartbeat_pulse",
+  "pivot": "bottom_center",
+  "point_count": 2170,
+  "bounds_min": [
+    -0.5587,
+    0.064,
+    -0.6418
+  ],
+  "bounds_max": [
+    0.62,
+    0.7736,
+    0.6014
+  ],
+  "encoding": "q16_u8",
+  "description": "Glowing ruby-gold enchanted berry on emerald leaves (reusable prop)",
+  "tags": [],
+  "author": "engine",
+  "updated_at": "2026-12-13T05:02:21Z"
+}

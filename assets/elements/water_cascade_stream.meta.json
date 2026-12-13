@@ -1,0 +1,29 @@
+{
+  "element_id": "water_cascade_stream",
+  "version": "1.0.0",
+  "category": "fx_fluid",
+  "model_type": "point_cloud",
+  "default_motion": "ribbon_flow",
+  "pivot": "bottom_center",
+  "point_count": 1500,
+  "bounds_min": [
+    -0.569,
+    -0.04,
+    -0.8991
+  ],
+  "bounds_max": [
+    0.5608,
+    0.04,
+    0.8971
+  ],
+  "encoding": "q16_u8",
+  "description": "流动圣河水波带（搭配 ribbon_flow，独立于静态河岸）",
+  "tags": [
+    "water",
+    "river",
+    "fluid",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

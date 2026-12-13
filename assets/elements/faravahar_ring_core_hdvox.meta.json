@@ -1,0 +1,29 @@
+{
+  "element_id": "faravahar_ring_core_hdvox",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_turntable_gear",
+  "pivot": "center",
+  "point_count": 496,
+  "bounds_min": [
+    -0.225,
+    -0.275,
+    -0.025
+  ],
+  "bounds_max": [
+    0.225,
+    0.275,
+    0.025
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝法拉瓦哈中心圣环",
+  "tags": [
+    "faravahar",
+    "ring",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

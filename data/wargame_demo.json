@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "title": "VIBE兵棋引擎示范：全时代苏式作战标图（古代·二战·现代）",
+    "fps": 24,
+    "width": 1280,
+    "height": 720,
+    "bpm": 96.0,
+    "offsetSec": 0.0,
+    "bgmFile": "music/bgm.mp3",
+    "autoDetectBeats": false
+  },
+  "scenes": [
+    {
+      "id": "wg_ancient",
+      "sceneNum": 101,
+      "act": "示范一：古代会战（苏式标图）",
+      "beats": 8,
+      "headline": "古代钳形会战 · 方阵与骑兵迂回",
+      "subline": "写实地形等高线 + 重步兵方阵、战车、弓手、骑兵翼侧包抄与攻城器械",
+      "highlight": "古代兵棋",
+      "accent": "#C81E1E",
+      "transition": "闪白硬切",
+      "camera": "缓慢推进",
+      "visual_type": "wargame_map",
+      "visual_params": {
+        "wargame": {
+          "mapTheme": "topo_day",
+          "gridStyle": "latlon",
+          "scaleKm": 20,
+          "phase": "PHASE 01 · 翼侧骑兵包抄",
+          "turnLabel": "216 BCE · 坎尼河谷",
+          "camera": { "focusX": 500, "focusY": 280, "zoomFrom": 1.0, "zoomTo": 1.08 },
+          "terrain": [
+            { "id": "m1", "kind": "mountain", "label": "高地 214", "points": [[120, 70], [260, 50], [310, 140], [180, 175], [90, 130]] },
+            { "id": "f1", "kind": "forest", "points": [[720, 360], [870, 340], [920, 440], [760, 465]] },
+            { "id": "r1", "kind": "river", "elevation": 9, "points": [[60, 490], [280, 440], [520, 470], [780, 415], [960, 445]] },
+            { "id": "c1", "kind": "fortress", "label": "渡口要塞", "points": [[520, 435]] }
+          ],
+          "frontlines": [
+            { "id": "fl1", "color": "#1D4ED8", "style": "scalloped", "facing": -1, "startBeat": 1, "endBeat": 2.5, "points": [[590, 160], [570, 265], [595, 370]] }
+          ],
+          "arrows": [
+            { "id": "a1", "kind": "flank", "color": "#C81E1E", "label": "左翼重骑迂回", "startBeat": 2, "endBeat": 5, "points": [[230, 195], [410, 95], [640, 125], [705, 225]] },
+            { "id": "a2", "kind": "flank", "color": "#C81E1E", "label": "右翼轻骑包抄", "startBeat": 2.5, "endBeat": 5.5, "points": [[245, 365], [430, 420], [660, 395], [710, 305]] },
+            { "id": "a3", "kind": "attack", "color": "#1D4ED8", "label": "中路方阵强突", "startBeat": 1.5, "endBeat": 4.5, "points": [[600, 265], [470, 265], [375, 265]] }
+          ],
+          "units": [
+            { "id": "u1", "code": "红方本营", "branch": "camp", "faction": "red", "position": [135, 275], "strength": 100 },
+            { "id": "u2", "code": "中军方阵", "branch": "phalanx", "faction": "red", "position": [310, 265], "strength": 82, "status": "engaged" },
+            { "id": "u3", "code": "左翼重骑", "branch": "cavalry", "faction": "red", "position": [230, 195], "movePath": [[230, 195], [410, 95], [640, 125], [695, 220]], "moveStartBeat": 2, "moveEndBeat": 5.5, "strength": 92 },
+            { "id": "u4", "code": "战车联队", "branch": "chariot", "faction": "red", "position": [245, 365], "strength": 88 },
+            { "id": "u5", "code": "弓手阵地", "branch": "archer", "faction": "red", "position": [210, 275], "strength": 95 },
+            { "id": "u6", "code": "蓝方重步", "branch": "phalanx", "faction": "blue", "position": [615, 265], "strength": 64, "status": "encircled" },
+            { "id": "u7", "code": "攻城营", "branch": "siege", "faction": "blue", "position": [780, 265], "strength": 75 },
+            { "id": "u8", "code": "河道战船", "branch": "galley", "faction": "blue", "position": [665, 445], "strength": 90 }
+          ],
+          "events": [
+            { "id": "e1", "kind": "clash", "position": [445, 265], "radius": 42, "label": "中路激战", "startBeat": 3.5 },
+            { "id": "e2", "kind": "encirclement", "position": [620, 265], "radius": 82, "label": "合围形成", "startBeat": 5.5 }
+          ],
+          "forceRatio": { "leftLabel": "红方兵力", "leftValue": 50000, "leftColor": "#C81E1E", "rightLabel": "蓝方兵力", "rightValue": 86000, "rightColor": "#1D4ED8" }
+        }
+      }
+    },
+    {
+      "id": "wg_ww2_soviet",
+      "sceneNum": 102,
+      "act": "示范二：二战大纵深战役（苏式标图）",
+      "beats": 8,
+      "headline": "大纵深钳形合围 · 坦克与炮火准备",
+      "subline": "苏式司令部旗(КП)、近卫坦克集团军、喀秋莎火箭炮、弧形防线与渐宽主突大箭头",
+      "highlight": "大纵深战役",
+      "accent": "#C81E1E",
+      "transition": "水平光束横扫切入",
+      "camera": "推进聚焦主战场",
+      "visual_type": "wargame_map",
+      "visual_params": {
+        "wargame": {
+          "mapTheme": "topo_day",
+          "gridStyle": "latlon",
+          "scaleKm": 50,
+          "phase": "PHASE 02 · 大纵深突破与合围",
+          "turnLabel": "1944.06.23 · 05:00",
+          "camera": { "focusX": 520, "focusY": 280, "zoomFrom": 1.0, "zoomTo": 1.12 },
+          "zones": [
+            { "id": "z1", "label": "集结地域", "color": "#C81E1E", "isAssemblyArea": true, "opacity": 0.12, "points": [[80, 175], [220, 165], [240, 370], [95, 385]] }
+          ],
+          "terrain": [
+            { "id": "m1", "kind": "mountain", "label": "192高地", "points": [[400, 65], [530, 55], [565, 130], [430, 145]] },
+            { "id": "f1", "kind": "forest", "points": [[280, 370], [430, 355], [460, 455], [305, 470]] },
+            { "id": "r1", "kind": "river", "elevation": 8, "points": [[560, 20], [530, 170], [585, 310], [540, 540]] },
+            { "id": "rw1", "kind": "railway", "points": [[40, 275], [340, 270], [670, 260], [960, 250]] },
+            { "id": "c1", "kind": "city", "label": "明斯克枢纽", "points": [[755, 255]] },
+            { "id": "c2", "kind": "fortress", "label": "河岸筑垒", "points": [[555, 262]] }
+          ],
+          "frontlines": [
+            { "id": "fl1", "color": "#1D4ED8", "style": "scalloped", "facing": -1, "startBeat": 1, "endBeat": 2.5, "points": [[525, 95], [500, 240], [535, 390], [510, 495]] }
+          ],
+          "arrows": [
+            { "id": "a1", "kind": "attack", "color": "#C81E1E", "label": "北翼主突", "startBeat": 2, "endBeat": 5.5, "points": [[235, 190], [435, 155], [645, 175], [740, 235]] },
+            { "id": "a2", "kind": "flank", "color": "#C81E1E", "label": "南翼钳形迂回", "startBeat": 2.5, "endBeat": 6, "points": [[245, 355], [450, 405], [665, 375], [745, 285]] },
+            { "id": "a3", "kind": "supply", "color": "#B45309", "label": "铁路补给线", "startBeat": 1.5, "endBeat": 4, "points": [[80, 275], [320, 270], [480, 265]] },
+            { "id": "a4", "kind": "counterattack", "color": "#1D4ED8", "label": "装甲反突击", "startBeat": 4, "endBeat": 6.5, "points": [[730, 260], [635, 262]] }
+          ],
+          "units": [
+            { "id": "u1", "code": "方面军КП", "branch": "hq", "faction": "red", "position": [135, 275], "strength": 100 },
+            { "id": "u2", "code": "5 гв.ТА", "label": "近卫坦克", "branch": "armor", "faction": "red", "position": [240, 190], "movePath": [[240, 190], [435, 155], [645, 175]], "moveStartBeat": 2, "moveEndBeat": 6, "strength": 94 },
+            { "id": "u3", "code": "近卫火箭炮", "branch": "rocket_artillery", "faction": "red", "position": [330, 245], "headingDeg": 90, "strength": 100 },
+            { "id": "u4", "code": "第11近卫军", "branch": "infantry", "faction": "red", "position": [355, 345], "headingDeg": 90, "strength": 88 },
+            { "id": "u5", "code": "工兵渡河团", "branch": "engineer", "faction": "red", "position": [475, 175], "strength": 95 },
+            { "id": "u6", "code": "第1空军", "branch": "air", "faction": "red", "position": [175, 110], "strength": 92 },
+            { "id": "u7", "code": "蓝方集团军", "branch": "fort", "faction": "blue", "position": [565, 262], "strength": 55, "status": "engaged" },
+            { "id": "u8", "code": "第4装甲师", "branch": "armor", "faction": "blue", "position": [710, 260], "headingDeg": 180, "strength": 48, "status": "encircled" }
+          ],
+          "events": [
+            { "id": "e1", "kind": "barrage", "position": [540, 255], "radius": 48, "label": "炮火准备", "startBeat": 1.5, "endBeat": 4.5 },
+            { "id": "e2", "kind": "encirclement", "position": [725, 258], "radius": 88, "label": "明斯克合围", "startBeat": 5.5 }
+          ],
+          "forceRatio": { "leftLabel": "红方兵力", "leftValue": 240, "leftColor": "#C81E1E", "rightLabel": "蓝方兵力", "rightValue": 85, "rightColor": "#1D4ED8" }
+        }
+      }
+    },
+    {
+      "id": "wg_modern",
+      "sceneNum": 103,
+      "act": "示范三：现代多域联合作战（苏式标图）",
+      "beats": 8,
+      "headline": "现代信息化联合作战 · 防空、导弹与无人机",
+      "subline": "海空天电一体：航母打击群、潜艇、防空阵地(ПВО)、雷达电子战(РЭБ)与无人机集群",
+      "highlight": "现代多域兵棋",
+      "accent": "#38BDF8",
+      "transition": "水平光束横扫切入",
+      "camera": "全景微推",
+      "visual_type": "wargame_map",
+      "visual_params": {
+        "wargame": {
+          "mapTheme": "topo_night",
+          "gridStyle": "hex",
+          "scaleKm": 200,
+          "phase": "PHASE 03 · 多域精确打击",
+          "turnLabel": "MODERN · H+02:30",
+          "camera": { "focusX": 500, "focusY": 280, "zoomFrom": 1.0, "zoomTo": 1.06 },
+          "terrain": [
+            { "id": "w1", "kind": "water", "points": [[580, 0], [1000, 0], [1000, 560], [620, 560], [540, 320]] },
+            { "id": "m1", "kind": "mountain", "label": "海岸山脉", "points": [[210, 120], [340, 100], [375, 240], [235, 265]] },
+            { "id": "c1", "kind": "city", "label": "沿海指挥枢纽", "points": [[455, 275]] }
+          ],
+          "arrows": [
+            { "id": "a1", "kind": "attack", "color": "#C81E1E", "label": "巡航导弹突击", "startBeat": 2, "endBeat": 5, "points": [[165, 220], [360, 145], [640, 155], [815, 215]] },
+            { "id": "a2", "kind": "feint", "color": "#F59E0B", "label": "无人机蜂群压制", "startBeat": 2.5, "endBeat": 5.5, "points": [[390, 380], [560, 360], [740, 295]] },
+            { "id": "a3", "kind": "attack", "color": "#38BDF8", "label": "舰载机反击", "startBeat": 3.5, "endBeat": 6.5, "points": [[830, 235], [650, 260], [490, 275]] }
+          ],
+          "units": [
+            { "id": "u1", "code": "导弹旅", "branch": "missile", "faction": "red", "position": [165, 220], "strength": 100 },
+            { "id": "u2", "code": "防空ПВО", "branch": "air_defense", "faction": "red", "position": [445, 215], "strength": 95 },
+            { "id": "u3", "code": "电子战РЭБ", "branch": "radar", "faction": "red", "position": [330, 315], "strength": 100 },
+            { "id": "u4", "code": "无人机群", "branch": "drone", "faction": "red", "position": [390, 380], "movePath": [[390, 380], [560, 360], [720, 300]], "moveStartBeat": 2.5, "moveEndBeat": 6, "strength": 90 },
+            { "id": "u5", "code": "陆航突击", "branch": "helicopter", "faction": "red", "position": [465, 345], "strength": 88 },
+            { "id": "u6", "code": "航母编队", "branch": "carrier", "faction": "blue", "position": [835, 230], "strength": 86, "status": "engaged" },
+            { "id": "u7", "code": "攻击核潜艇", "branch": "submarine", "faction": "blue", "position": [715, 435], "strength": 96 }
+          ],
+          "events": [
+            { "id": "e1", "kind": "clash", "position": [820, 225], "radius": 46, "label": "海空拦截", "startBeat": 4.5 },
+            { "id": "e2", "kind": "barrage", "position": [455, 275], "radius": 44, "label": "防空拦截圈", "color": "#38BDF8", "startBeat": 5 }
+          ],
+          "forceRatio": { "leftLabel": "岸基体系", "leftValue": 62, "leftColor": "#C81E1E", "rightLabel": "海上编队", "rightValue": 58, "rightColor": "#1D4ED8" }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "element_id": "in_temple_dancer",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3170,
+  "bounds_min": [
+    -0.5614,
+    0.0,
+    -0.3052
+  ],
+  "bounds_max": [
+    0.5235,
+    1.9981,
+    0.3018
+  ],
+  "encoding": "q16_u8",
+  "description": "印度风格人物点云模型：神庙婆罗多舞者 (Bharatanatyam Dancer)",
+  "tags": [
+    "character",
+    "humanoid",
+    "indian",
+    "印度风格",
+    "temple_crown",
+    "pleated_sari",
+    "tribhanga_dance"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

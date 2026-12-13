@@ -1,0 +1,29 @@
+{
+  "element_id": "obsidian_pedestal",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1000,
+  "bounds_min": [
+    -0.36,
+    0.0,
+    -0.36
+  ],
+  "bounds_max": [
+    0.36,
+    0.42,
+    0.36
+  ],
+  "encoding": "q16_u8",
+  "description": "黑曜石展台底座（通用静态底座，适配科技/历史/宗教任意展品）",
+  "tags": [
+    "pedestal",
+    "obsidian",
+    "static",
+    "prop"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

@@ -1,0 +1,32 @@
+{
+  "element_id": "ea_hanfu_celestial",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 3620,
+  "bounds_min": [
+    -0.6737,
+    0.0,
+    -0.2834
+  ],
+  "bounds_max": [
+    0.6661,
+    1.9067,
+    0.3102
+  ],
+  "encoding": "q16_u8",
+  "description": "东亚风格人物点云模型：飞天广袖仙女 (Celestial Hanfu Maiden)",
+  "tags": [
+    "character",
+    "humanoid",
+    "east_asian",
+    "东亚风格",
+    "phoenix_hairbun",
+    "ruqun_dress",
+    "dance_sway"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

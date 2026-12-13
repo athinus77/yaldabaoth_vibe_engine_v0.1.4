@@ -1,0 +1,30 @@
+{
+  "element_id": "stone_altar_base",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 3400,
+  "bounds_min": [
+    -0.58,
+    0.0,
+    -0.58
+  ],
+  "bounds_max": [
+    0.58,
+    0.56,
+    0.58
+  ],
+  "encoding": "q16_u8",
+  "description": "阶梯石质祭坛底座（纯静态建筑基底，y=0 贴地，顶部承托面 y=0.56）",
+  "tags": [
+    "altar",
+    "stone",
+    "static",
+    "architecture",
+    "base"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

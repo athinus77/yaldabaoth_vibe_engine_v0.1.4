@@ -1,0 +1,54 @@
+{
+  "element_id": "luminary_daveithai",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 3630,
+  "bounds_min": [
+    -0.9197,
+    0.0,
+    -0.3843
+  ],
+  "bounds_max": [
+    0.9194,
+    1.9231,
+    0.3033
+  ],
+  "encoding": "variant_ref",
+  "variant_of": "luminary_base_deity",
+  "description": "圆满界太一与诺斯替发光体：第三发光体·达维泰 (Luminary Daveithai)",
+  "tags": [
+    "gnostic",
+    "pleroma_deities",
+    "variant_reuse",
+    "luminary_daveithai"
+  ],
+  "author": "vibe_v7_3_optimizer",
+  "updated_at": "2026-12-12T12:37:20Z",
+  "palette_remap": {
+    "pairs": [
+      [
+        "#F59E0B",
+        "#059669"
+      ],
+      [
+        "#FFFBEB",
+        "#ECFDF5"
+      ]
+    ],
+    "preserve_white": true
+  },
+  "addons": [
+    {
+      "element_id": "addon_daveithai_seed",
+      "offset": [
+        0.0,
+        0.92,
+        0.0
+      ],
+      "scale": 1.0
+    }
+  ]
+}

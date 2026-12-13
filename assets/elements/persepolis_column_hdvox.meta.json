@@ -1,0 +1,29 @@
+{
+  "element_id": "persepolis_column_hdvox",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1346,
+  "bounds_min": [
+    -0.2,
+    0.0125,
+    -0.15
+  ],
+  "bounds_max": [
+    0.2,
+    1.1125,
+    0.15
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝波斯波利斯双牛柱头石柱",
+  "tags": [
+    "column",
+    "persepolis",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

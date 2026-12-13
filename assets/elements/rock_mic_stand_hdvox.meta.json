@@ -1,0 +1,29 @@
+{
+  "element_id": "rock_mic_stand_hdvox",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 738,
+  "bounds_min": [
+    -0.25,
+    0.0125,
+    -0.2
+  ],
+  "bounds_max": [
+    0.25,
+    1.1125,
+    0.2
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝鎏金摇滚立式麦克风架",
+  "tags": [
+    "mic",
+    "rock",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

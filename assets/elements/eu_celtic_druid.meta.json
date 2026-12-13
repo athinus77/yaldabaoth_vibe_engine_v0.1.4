@@ -1,0 +1,32 @@
+{
+  "element_id": "eu_celtic_druid",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 4070,
+  "bounds_min": [
+    -0.3637,
+    0.0,
+    -0.2575
+  ],
+  "bounds_max": [
+    0.4634,
+    2.1176,
+    0.3034
+  ],
+  "encoding": "q16_u8",
+  "description": "欧洲风格人物点云模型：凯尔特德鲁伊 (Celtic Druid)",
+  "tags": [
+    "character",
+    "humanoid",
+    "european",
+    "欧洲风格",
+    "antler_crown",
+    "druid_cloak",
+    "staff_stride"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

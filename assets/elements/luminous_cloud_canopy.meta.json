@@ -1,0 +1,30 @@
+{
+  "element_id": "luminous_cloud_canopy",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "magnetic_swirl",
+  "pivot": "center",
+  "point_count": 3800,
+  "bounds_min": [
+    -0.7592,
+    -0.2835,
+    -0.6252
+  ],
+  "bounds_max": [
+    0.7592,
+    0.2835,
+    0.6252
+  ],
+  "encoding": "q16_u8",
+  "description": "随耶稣降临缓缓散开的淡蓝发光圣云",
+  "tags": [
+    "judas",
+    "cloud",
+    "sacred",
+    "point_cloud",
+    "gnostic"
+  ],
+  "author": "vibe_v7_judas_seeder",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

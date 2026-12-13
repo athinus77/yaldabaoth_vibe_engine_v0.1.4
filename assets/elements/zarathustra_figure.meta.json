@@ -1,0 +1,29 @@
+{
+  "element_id": "zarathustra_figure",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 2600,
+  "bounds_min": [
+    -0.7058,
+    0.0,
+    -0.6769
+  ],
+  "bounds_max": [
+    0.7058,
+    1.05,
+    0.6769
+  ],
+  "encoding": "q16_u8",
+  "description": "先知/祭司/行者雕塑级纯点云人物主体",
+  "tags": [
+    "figure",
+    "prophet",
+    "humanoid",
+    "point_cloud"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

@@ -1,0 +1,32 @@
+{
+  "element_id": "in_buddhist_bodhisattva",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 3880,
+  "bounds_min": [
+    -0.4543,
+    0.0,
+    -0.2615
+  ],
+  "bounds_max": [
+    0.4571,
+    2.1342,
+    0.335
+  ],
+  "encoding": "q16_u8",
+  "description": "印度风格人物点云模型：印度菩萨圣像 (Indian Bodhisattva)",
+  "tags": [
+    "character",
+    "humanoid",
+    "indian",
+    "印度风格",
+    "bodhisattva_crown",
+    "uttariya_drape",
+    "lotus_mudra"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

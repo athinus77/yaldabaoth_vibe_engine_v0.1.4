@@ -1,0 +1,30 @@
+{
+  "element_id": "archon_sabaoth_dragon",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 3130,
+  "bounds_min": [
+    -0.9397,
+    0.0,
+    -0.5269
+  ],
+  "bounds_max": [
+    0.9393,
+    2.0295,
+    0.5258
+  ],
+  "encoding": "q16_u8",
+  "description": "七执政官 · Seven Archons：萨巴奥斯·龙首火轮座 (Sabaoth (Dragon Throne))",
+  "tags": [
+    "gnostic",
+    "seven_archons",
+    "七执政官 · Seven Archons",
+    "character_part",
+    "archon_sabaoth_dragon"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

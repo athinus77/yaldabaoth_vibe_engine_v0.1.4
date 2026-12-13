@@ -1,0 +1,461 @@
+{
+  "schema_version": "1.0",
+  "total_sprites": 35,
+  "sprites": [
+    {
+      "id": "me_desert_nomad",
+      "style": "middle_eastern",
+      "name_zh": "沙漠游牧行者",
+      "name_en": "Desert Nomad",
+      "sprite_path": "assets/sprites/characters/middle_eastern/me_desert_nomad.png",
+      "sheet_path": "assets/sprites/characters/middle_eastern/me_desert_nomad_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "me_sufi_dervish",
+      "style": "middle_eastern",
+      "name_zh": "苏菲旋转托钵僧",
+      "name_en": "Sufi Whirling Dervish",
+      "sprite_path": "assets/sprites/characters/middle_eastern/me_sufi_dervish.png",
+      "sheet_path": "assets/sprites/characters/middle_eastern/me_sufi_dervish_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "me_persian_magi",
+      "style": "middle_eastern",
+      "name_zh": "波斯祆教祭司",
+      "name_en": "Persian Magi",
+      "sprite_path": "assets/sprites/characters/middle_eastern/me_persian_magi.png",
+      "sheet_path": "assets/sprites/characters/middle_eastern/me_persian_magi_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "me_caliphate_scholar",
+      "style": "middle_eastern",
+      "name_zh": "智慧宫天文学者",
+      "name_en": "House of Wisdom Scholar",
+      "sprite_path": "assets/sprites/characters/middle_eastern/me_caliphate_scholar.png",
+      "sheet_path": "assets/sprites/characters/middle_eastern/me_caliphate_scholar_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "me_mamluk_warrior",
+      "style": "middle_eastern",
+      "name_zh": "马穆鲁克弯刀武士",
+      "name_en": "Mamluk Scimitar Warrior",
+      "sprite_path": "assets/sprites/characters/middle_eastern/me_mamluk_warrior.png",
+      "sheet_path": "assets/sprites/characters/middle_eastern/me_mamluk_warrior_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "me_palace_dancer",
+      "style": "middle_eastern",
+      "name_zh": "宫廷纱幔舞者",
+      "name_en": "Palace Veil Dancer",
+      "sprite_path": "assets/sprites/characters/middle_eastern/me_palace_dancer.png",
+      "sheet_path": "assets/sprites/characters/middle_eastern/me_palace_dancer_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "me_caravan_merchant",
+      "style": "middle_eastern",
+      "name_zh": "丝路驼队商主",
+      "name_en": "Silk Road Merchant",
+      "sprite_path": "assets/sprites/characters/middle_eastern/me_caravan_merchant.png",
+      "sheet_path": "assets/sprites/characters/middle_eastern/me_caravan_merchant_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "hb_high_priest",
+      "style": "hebrew",
+      "name_zh": "圣殿大祭司",
+      "name_en": "Temple High Priest",
+      "sprite_path": "assets/sprites/characters/hebrew/hb_high_priest.png",
+      "sheet_path": "assets/sprites/characters/hebrew/hb_high_priest_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "hb_wilderness_prophet",
+      "style": "hebrew",
+      "name_zh": "旷野先知",
+      "name_en": "Wilderness Prophet",
+      "sprite_path": "assets/sprites/characters/hebrew/hb_wilderness_prophet.png",
+      "sheet_path": "assets/sprites/characters/hebrew/hb_wilderness_prophet_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "hb_torah_scribe",
+      "style": "hebrew",
+      "name_zh": "律法经文抄写士",
+      "name_en": "Torah Scribe",
+      "sprite_path": "assets/sprites/characters/hebrew/hb_torah_scribe.png",
+      "sheet_path": "assets/sprites/characters/hebrew/hb_torah_scribe_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "hb_levite_harpist",
+      "style": "hebrew",
+      "name_zh": "利未竖琴乐师",
+      "name_en": "Levite Harpist",
+      "sprite_path": "assets/sprites/characters/hebrew/hb_levite_harpist.png",
+      "sheet_path": "assets/sprites/characters/hebrew/hb_levite_harpist_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "hb_maccabee_sentinel",
+      "style": "hebrew",
+      "name_zh": "马加比圣殿卫士",
+      "name_en": "Maccabee Sentinel",
+      "sprite_path": "assets/sprites/characters/hebrew/hb_maccabee_sentinel.png",
+      "sheet_path": "assets/sprites/characters/hebrew/hb_maccabee_sentinel_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "hb_essene_mystic",
+      "style": "hebrew",
+      "name_zh": "艾赛尼苦修隐士",
+      "name_en": "Essene Mystic",
+      "sprite_path": "assets/sprites/characters/hebrew/hb_essene_mystic.png",
+      "sheet_path": "assets/sprites/characters/hebrew/hb_essene_mystic_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "hb_shofar_herald",
+      "style": "hebrew",
+      "name_zh": "羊角号传令官",
+      "name_en": "Shofar Herald",
+      "sprite_path": "assets/sprites/characters/hebrew/hb_shofar_herald.png",
+      "sheet_path": "assets/sprites/characters/hebrew/hb_shofar_herald_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "eu_plate_knight",
+      "style": "european",
+      "name_zh": "哥特板甲骑士",
+      "name_en": "Gothic Plate Knight",
+      "sprite_path": "assets/sprites/characters/european/eu_plate_knight.png",
+      "sheet_path": "assets/sprites/characters/european/eu_plate_knight_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "eu_monastic_friar",
+      "style": "european",
+      "name_zh": "修道院修士",
+      "name_en": "Monastic Friar",
+      "sprite_path": "assets/sprites/characters/european/eu_monastic_friar.png",
+      "sheet_path": "assets/sprites/characters/european/eu_monastic_friar_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "eu_renaissance_alchemist",
+      "style": "european",
+      "name_zh": "文艺复兴炼金术士",
+      "name_en": "Renaissance Alchemist",
+      "sprite_path": "assets/sprites/characters/european/eu_renaissance_alchemist.png",
+      "sheet_path": "assets/sprites/characters/european/eu_renaissance_alchemist_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "eu_celtic_druid",
+      "style": "european",
+      "name_zh": "凯尔特德鲁伊",
+      "name_en": "Celtic Druid",
+      "sprite_path": "assets/sprites/characters/european/eu_celtic_druid.png",
+      "sheet_path": "assets/sprites/characters/european/eu_celtic_druid_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "eu_greco_philosopher",
+      "style": "european",
+      "name_zh": "古希腊哲人",
+      "name_en": "Greco-Roman Philosopher",
+      "sprite_path": "assets/sprites/characters/european/eu_greco_philosopher.png",
+      "sheet_path": "assets/sprites/characters/european/eu_greco_philosopher_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "eu_byzantine_empress",
+      "style": "european",
+      "name_zh": "拜占庭皇室圣像",
+      "name_en": "Byzantine Imperial Noble",
+      "sprite_path": "assets/sprites/characters/european/eu_byzantine_empress.png",
+      "sheet_path": "assets/sprites/characters/european/eu_byzantine_empress_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "eu_nordic_skald",
+      "style": "european",
+      "name_zh": "北欧维京战士",
+      "name_en": "Nordic Viking Warrior",
+      "sprite_path": "assets/sprites/characters/european/eu_nordic_skald.png",
+      "sheet_path": "assets/sprites/characters/european/eu_nordic_skald_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "ea_daoist_immortal",
+      "style": "east_asian",
+      "name_zh": "道家清修仙师",
+      "name_en": "Daoist Immortal",
+      "sprite_path": "assets/sprites/characters/east_asian/ea_daoist_immortal.png",
+      "sheet_path": "assets/sprites/characters/east_asian/ea_daoist_immortal_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "ea_chan_monk",
+      "style": "east_asian",
+      "name_zh": "禅宗行脚僧",
+      "name_en": "Chan Zen Monk",
+      "sprite_path": "assets/sprites/characters/east_asian/ea_chan_monk.png",
+      "sheet_path": "assets/sprites/characters/east_asian/ea_chan_monk_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "ea_tang_scholar",
+      "style": "east_asian",
+      "name_zh": "盛唐文士",
+      "name_en": "Tang Dynasty Scholar",
+      "sprite_path": "assets/sprites/characters/east_asian/ea_tang_scholar.png",
+      "sheet_path": "assets/sprites/characters/east_asian/ea_tang_scholar_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "ea_samurai_ronin",
+      "style": "east_asian",
+      "name_zh": "东瀛武士浪人",
+      "name_en": "Samurai Ronin",
+      "sprite_path": "assets/sprites/characters/east_asian/ea_samurai_ronin.png",
+      "sheet_path": "assets/sprites/characters/east_asian/ea_samurai_ronin_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "ea_hanfu_celestial",
+      "style": "east_asian",
+      "name_zh": "飞天广袖仙女",
+      "name_en": "Celestial Hanfu Maiden",
+      "sprite_path": "assets/sprites/characters/east_asian/ea_hanfu_celestial.png",
+      "sheet_path": "assets/sprites/characters/east_asian/ea_hanfu_celestial_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "ea_imperial_general",
+      "style": "east_asian",
+      "name_zh": "明光铠大将",
+      "name_en": "Imperial General",
+      "sprite_path": "assets/sprites/characters/east_asian/ea_imperial_general.png",
+      "sheet_path": "assets/sprites/characters/east_asian/ea_imperial_general_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "ea_joseon_seonbi",
+      "style": "east_asian",
+      "name_zh": "朝鲜儒生雅士",
+      "name_en": "Joseon Seonbi Scholar",
+      "sprite_path": "assets/sprites/characters/east_asian/ea_joseon_seonbi.png",
+      "sheet_path": "assets/sprites/characters/east_asian/ea_joseon_seonbi_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "in_vedic_rishi",
+      "style": "indian",
+      "name_zh": "吠陀圣仙苦行者",
+      "name_en": "Vedic Rishi Sage",
+      "sprite_path": "assets/sprites/characters/indian/in_vedic_rishi.png",
+      "sheet_path": "assets/sprites/characters/indian/in_vedic_rishi_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "in_temple_dancer",
+      "style": "indian",
+      "name_zh": "神庙婆罗多舞者",
+      "name_en": "Bharatanatyam Dancer",
+      "sprite_path": "assets/sprites/characters/indian/in_temple_dancer.png",
+      "sheet_path": "assets/sprites/characters/indian/in_temple_dancer_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "in_rajput_warrior",
+      "style": "indian",
+      "name_zh": "拉杰普特武士",
+      "name_en": "Rajput Warrior",
+      "sprite_path": "assets/sprites/characters/indian/in_rajput_warrior.png",
+      "sheet_path": "assets/sprites/characters/indian/in_rajput_warrior_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "in_mughal_emperor",
+      "style": "indian",
+      "name_zh": "莫卧儿宫廷贵族",
+      "name_en": "Mughal Royal Courtier",
+      "sprite_path": "assets/sprites/characters/indian/in_mughal_emperor.png",
+      "sheet_path": "assets/sprites/characters/indian/in_mughal_emperor_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "in_buddhist_bodhisattva",
+      "style": "indian",
+      "name_zh": "印度菩萨圣像",
+      "name_en": "Indian Bodhisattva",
+      "sprite_path": "assets/sprites/characters/indian/in_buddhist_bodhisattva.png",
+      "sheet_path": "assets/sprites/characters/indian/in_buddhist_bodhisattva_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "in_sitar_musician",
+      "style": "indian",
+      "name_zh": "古典西塔琴乐师",
+      "name_en": "Classical Sitar Musician",
+      "sprite_path": "assets/sprites/characters/indian/in_sitar_musician.png",
+      "sheet_path": "assets/sprites/characters/indian/in_sitar_musician_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    },
+    {
+      "id": "in_tantric_yogi",
+      "style": "indian",
+      "name_zh": "脉轮冥想瑜伽师",
+      "name_en": "Tantric Chakra Yogi",
+      "sprite_path": "assets/sprites/characters/indian/in_tantric_yogi.png",
+      "sheet_path": "assets/sprites/characters/indian/in_tantric_yogi_sheet.png",
+      "frame_size": [
+        32,
+        48
+      ],
+      "frames": 4
+    }
+  ]
+}

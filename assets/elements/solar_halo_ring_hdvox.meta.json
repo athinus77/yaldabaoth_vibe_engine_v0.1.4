@@ -1,0 +1,29 @@
+{
+  "element_id": "solar_halo_ring_hdvox",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_turntable_gear",
+  "pivot": "center",
+  "point_count": 880,
+  "bounds_min": [
+    -0.425,
+    -0.425,
+    -0.025
+  ],
+  "bounds_max": [
+    0.425,
+    0.425,
+    0.025
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝太阳光轮星环",
+  "tags": [
+    "halo",
+    "solar",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

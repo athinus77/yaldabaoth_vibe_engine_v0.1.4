@@ -1,0 +1,27 @@
+{
+  "element_id": "addon_daveithai_seed",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 390,
+  "bounds_min": [
+    -0.4334,
+    0.0,
+    -0.1789
+  ],
+  "bounds_max": [
+    0.4359,
+    1.1777,
+    0.3767
+  ],
+  "encoding": "q16_u8",
+  "description": "达维泰塞特光种与光环配件",
+  "tags": [
+    "addon",
+    "gnostic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

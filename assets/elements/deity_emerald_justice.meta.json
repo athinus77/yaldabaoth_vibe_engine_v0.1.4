@@ -1,0 +1,30 @@
+{
+  "element_id": "deity_emerald_justice",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 3240,
+  "bounds_min": [
+    -0.9197,
+    0.0,
+    -0.3843
+  ],
+  "bounds_max": [
+    0.9194,
+    1.9231,
+    0.3033
+  ],
+  "encoding": "variant_ref",
+  "variant_of": "luminary_base_deity",
+  "description": "Emerald-gold justice deity archetype (zero-.npz variant)",
+  "tags": [],
+  "author": "engine",
+  "updated_at": "2026-12-13T05:02:21Z",
+  "palette_remap": {
+    "target_hex": "#42C88A",
+    "strength": 0.72,
+    "bright_scale": 1.15
+  }
+}

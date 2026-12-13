@@ -1,0 +1,29 @@
+{
+  "element_id": "armaiti_terraced_island_hdvox",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2598,
+  "bounds_min": [
+    -0.5,
+    0.0125,
+    -0.5
+  ],
+  "bounds_max": [
+    0.5,
+    0.2625,
+    0.5
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝阶梯绿洲圣山浮岛",
+  "tags": [
+    "island",
+    "mountain",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

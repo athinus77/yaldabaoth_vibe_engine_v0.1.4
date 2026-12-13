@@ -1,0 +1,30 @@
+{
+  "element_id": "thirteenth_star_core",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "heartbeat_pulse",
+  "pivot": "center",
+  "point_count": 3170,
+  "bounds_min": [
+    -0.6896,
+    -0.2289,
+    -0.63
+  ],
+  "bounds_max": [
+    0.6896,
+    0.2289,
+    0.63
+  ],
+  "encoding": "q16_u8",
+  "description": "于犹大头顶悄然浮现的靛紫第十三星核",
+  "tags": [
+    "judas",
+    "star",
+    "thirteenth",
+    "daimon",
+    "point_cloud"
+  ],
+  "author": "vibe_v7_judas_seeder",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

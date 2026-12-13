@@ -1,0 +1,29 @@
+{
+  "element_id": "temple_floor_grid",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1200,
+  "bounds_min": [
+    -1.5977,
+    0.0,
+    -1.5949
+  ],
+  "bounds_max": [
+    1.5974,
+    0.0,
+    1.5963
+  ],
+  "encoding": "q16_u8",
+  "description": "全息圣殿地面网格（纯静态地形基底，y=0）",
+  "tags": [
+    "floor",
+    "grid",
+    "terrain",
+    "static"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

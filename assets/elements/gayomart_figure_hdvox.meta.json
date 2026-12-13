@@ -1,0 +1,29 @@
+{
+  "element_id": "gayomart_figure_hdvox",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_figure_march",
+  "pivot": "bottom_center",
+  "point_count": 1677,
+  "bounds_min": [
+    -0.25,
+    0.0125,
+    -0.125
+  ],
+  "bounds_max": [
+    0.25,
+    0.9625,
+    0.125
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝金辉圣王/守护者体素人物",
+  "tags": [
+    "figure",
+    "king",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

@@ -1,0 +1,32 @@
+{
+  "element_id": "in_tantric_yogi",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 3794,
+  "bounds_min": [
+    -0.4599,
+    0.0,
+    -0.3565
+  ],
+  "bounds_max": [
+    0.446,
+    1.5458,
+    0.4367
+  ],
+  "encoding": "q16_u8",
+  "description": "印度风格人物点云模型：脉轮冥想瑜伽师 (Tantric Chakra Yogi)",
+  "tags": [
+    "character",
+    "humanoid",
+    "indian",
+    "印度风格",
+    "jata_bun",
+    "lotus_seated",
+    "meditation_lotus"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

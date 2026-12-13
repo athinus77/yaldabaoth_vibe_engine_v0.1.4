@@ -1,0 +1,21 @@
+{
+  "name": "vibe-beat-sync-starter",
+  "version": "1.0.0",
+  "description": "Pure-music beat-synced Vibe Knowledge video generator (Remotion + Beat Detection + Gemini/Goose CLI)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "beats": "python scripts/build_beats.py",
+    "render": "remotion render src/index.ts VibeBeatVideo out/video.mp4",
+    "build:video": "python scripts/build_beats.py && remotion render src/index.ts VibeBeatVideo out/video.mp4"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.220",
+    "@remotion/cli": "^4.0.220"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}

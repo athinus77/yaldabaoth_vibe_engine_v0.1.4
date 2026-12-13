@@ -1,0 +1,32 @@
+{
+  "element_id": "hb_maccabee_sentinel",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 4560,
+  "bounds_min": [
+    -0.6312,
+    0.0,
+    -0.2489
+  ],
+  "bounds_max": [
+    0.4165,
+    2.2985,
+    0.2636
+  ],
+  "encoding": "q16_u8",
+  "description": "希伯来风格人物点云模型：马加比圣殿卫士 (Maccabee Sentinel)",
+  "tags": [
+    "character",
+    "humanoid",
+    "hebrew",
+    "希伯来风格",
+    "bronze_helm",
+    "scale_cuirass",
+    "spear_guard"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

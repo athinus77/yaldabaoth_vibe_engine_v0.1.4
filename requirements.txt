@@ -1,0 +1,8 @@
+# 亚达巴多-vibe引擎v0.1.3
+# 核心视频渲染最小依赖（无需 Node.js / Remotion，内置零依赖纯 NumPy 节拍检测）
+# 国内镜像加速安装：pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+numpy>=1.24.0
+Pillow>=10.0.0
+pycairo>=1.24.0
+# 可选：若需要 librosa 深度音频分析（未安装时自动使用内置纯 NumPy+ffmpeg 节拍检测）
+# librosa>=0.10.2

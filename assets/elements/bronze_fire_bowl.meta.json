@@ -1,0 +1,30 @@
+{
+  "element_id": "bronze_fire_bowl",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1650,
+  "bounds_min": [
+    -0.3884,
+    0.0001,
+    -0.3886
+  ],
+  "bounds_max": [
+    0.3708,
+    0.2708,
+    0.3818
+  ],
+  "encoding": "q16_u8",
+  "description": "青铜圣火盆（静态器皿，可叠放于任意祭坛底座上方）",
+  "tags": [
+    "bowl",
+    "bronze",
+    "static",
+    "prop",
+    "fire_vessel"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

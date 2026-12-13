@@ -1,0 +1,30 @@
+{
+  "element_id": "demiurge_lion_serpent",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "harmonic_wave",
+  "pivot": "bottom_center",
+  "point_count": 2900,
+  "bounds_min": [
+    -0.6012,
+    0.0,
+    -0.5574
+  ],
+  "bounds_max": [
+    0.6744,
+    2.1457,
+    0.6549
+  ],
+  "encoding": "q16_u8",
+  "description": "圣典与圣殿元素：狮面蛇身造物主 (Demiurge Lion-Serpent)",
+  "tags": [
+    "gnostic",
+    "sacred_elements",
+    "圣典与圣殿元素",
+    "character_part",
+    "demiurge_lion_serpent"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

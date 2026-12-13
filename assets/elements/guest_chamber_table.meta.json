@@ -1,0 +1,30 @@
+{
+  "element_id": "guest_chamber_table",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 3060,
+  "bounds_min": [
+    -1.0898,
+    0.0,
+    -0.5598
+  ],
+  "bounds_max": [
+    1.0947,
+    1.9794,
+    0.4595
+  ],
+  "encoding": "q16_u8",
+  "description": "圣典与圣殿元素：逾越节长桌与石室 (Guest Chamber Table)",
+  "tags": [
+    "gnostic",
+    "sacred_elements",
+    "圣典与圣殿元素",
+    "architecture",
+    "guest_chamber_table"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

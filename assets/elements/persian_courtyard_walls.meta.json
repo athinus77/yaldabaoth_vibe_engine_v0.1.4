@@ -1,0 +1,29 @@
+{
+  "element_id": "persian_courtyard_walls",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1950,
+  "bounds_min": [
+    -0.86,
+    0.0,
+    -0.8
+  ],
+  "bounds_max": [
+    0.86,
+    0.48,
+    0.75
+  ],
+  "encoding": "q16_u8",
+  "description": "波斯传统雕花中庭宅院与中央水池（静态建筑）",
+  "tags": [
+    "courtyard",
+    "persian",
+    "static",
+    "architecture"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

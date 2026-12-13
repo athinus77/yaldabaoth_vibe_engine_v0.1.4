@@ -1,0 +1,30 @@
+{
+  "element_id": "pleroma_monad_one",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "solar_precession",
+  "pivot": "center",
+  "point_count": 3660,
+  "bounds_min": [
+    -1.175,
+    -1.1662,
+    -0.9198
+  ],
+  "bounds_max": [
+    1.1196,
+    1.1662,
+    0.9163
+  ],
+  "encoding": "q16_u8",
+  "description": "圆满界太一与诺斯替发光体：圆满界太一 (The Pleroma Monad)",
+  "tags": [
+    "gnostic",
+    "pleroma_deities",
+    "圆满界太一与诺斯替发光体",
+    "symbol",
+    "pleroma_monad_one"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

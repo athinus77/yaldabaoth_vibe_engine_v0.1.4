@@ -1,0 +1,29 @@
+{
+  "element_id": "shadow_thorn_cluster",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "seismic_tremor",
+  "pivot": "center",
+  "point_count": 1700,
+  "bounds_min": [
+    -0.8819,
+    -0.2493,
+    -0.8766
+  ],
+  "bounds_max": [
+    0.8954,
+    0.4693,
+    0.8762
+  ],
+  "encoding": "q16_u8",
+  "description": "暗红毒刺军团、群魔与天雷尖刺簇",
+  "tags": [
+    "shadow",
+    "thorns",
+    "daeva",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

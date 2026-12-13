@@ -1,0 +1,31 @@
+{
+  "element_id": "ctesiphon_giant_arch_voxel",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2800,
+  "bounds_min": [
+    -0.8475,
+    0.0017,
+    -0.3664
+  ],
+  "bounds_max": [
+    0.8516,
+    1.12,
+    0.3664
+  ],
+  "encoding": "q16_u8",
+  "description": "萨珊泰西封王宫单跨抛物线巨拱（Taq Kasra）点云建筑",
+  "tags": [
+    "ctesiphon",
+    "arch",
+    "sasanian",
+    "architecture",
+    "point_cloud",
+    "static"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

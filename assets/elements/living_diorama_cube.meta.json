@@ -1,0 +1,29 @@
+{
+  "element_id": "living_diorama_cube",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1800,
+  "bounds_min": [
+    -0.52,
+    0.0,
+    -0.52
+  ],
+  "bounds_max": [
+    0.52,
+    0.62,
+    0.52
+  ],
+  "encoding": "q16_u8",
+  "description": "丰饶立体生态体素微缩世界立方体",
+  "tags": [
+    "diorama",
+    "cube",
+    "static",
+    "terrain"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

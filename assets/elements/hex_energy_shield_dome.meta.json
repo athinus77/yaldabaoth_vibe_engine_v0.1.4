@@ -1,0 +1,29 @@
+{
+  "element_id": "hex_energy_shield_dome",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "center",
+  "point_count": 1700,
+  "bounds_min": [
+    -0.8793,
+    -0.2191,
+    -0.8791
+  ],
+  "bounds_max": [
+    0.8793,
+    0.6599,
+    0.8799
+  ],
+  "encoding": "q16_u8",
+  "description": "六边形冰蓝能量护盾与真理晶格穹顶",
+  "tags": [
+    "shield",
+    "dome",
+    "hex",
+    "architecture"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

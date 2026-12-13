@@ -1,0 +1,32 @@
+{
+  "element_id": "eu_plate_knight",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 4455,
+  "bounds_min": [
+    -0.4167,
+    0.0,
+    -0.2607
+  ],
+  "bounds_max": [
+    0.4179,
+    2.038,
+    0.3298
+  ],
+  "encoding": "q16_u8",
+  "description": "欧洲风格人物点云模型：哥特板甲骑士 (Gothic Plate Knight)",
+  "tags": [
+    "character",
+    "humanoid",
+    "european",
+    "欧洲风格",
+    "plumed_helm",
+    "plate_armor",
+    "greatsword_ready"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

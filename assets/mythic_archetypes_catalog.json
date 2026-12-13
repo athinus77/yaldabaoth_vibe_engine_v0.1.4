@@ -1,0 +1,109 @@
+{
+  "pack": "mythic_archetypes_v0.1.3",
+  "assets": [
+    {
+      "id": "mirror_water_plane",
+      "name_zh": "静水面镜",
+      "kind": "base_q16_u8",
+      "sprite": "assets/sprites/mythic_archetypes/mirror_water_plane.png"
+    },
+    {
+      "id": "winged_balance_guardian",
+      "name_zh": "双翼天平守护神",
+      "kind": "base_q16_u8",
+      "sprite": "assets/sprites/mythic_archetypes/winged_balance_guardian.png"
+    },
+    {
+      "id": "radiant_solar_sovereign",
+      "name_zh": "日轮光辉尊者",
+      "kind": "base_q16_u8",
+      "sprite": "assets/sprites/mythic_archetypes/radiant_solar_sovereign.png"
+    },
+    {
+      "id": "abyssal_crimson_serpent",
+      "name_zh": "深渊赤蛇",
+      "kind": "base_q16_u8",
+      "sprite": "assets/sprites/mythic_archetypes/abyssal_crimson_serpent.png"
+    },
+    {
+      "id": "celestial_golden_serpent",
+      "name_zh": "天界金蛇",
+      "kind": "variant_zero_npz",
+      "sprite": "assets/sprites/mythic_archetypes/celestial_golden_serpent.png",
+      "variant_of": "abyssal_crimson_serpent"
+    },
+    {
+      "id": "deity_ember_courage",
+      "name_zh": "炽焰勇气神尊",
+      "kind": "variant_zero_npz",
+      "sprite": "assets/sprites/mythic_archetypes/deity_ember_courage.png",
+      "variant_of": "luminary_base_deity"
+    },
+    {
+      "id": "deity_emerald_justice",
+      "name_zh": "翠玉公正神尊",
+      "kind": "variant_zero_npz",
+      "sprite": "assets/sprites/mythic_archetypes/deity_emerald_justice.png",
+      "variant_of": "luminary_base_deity"
+    },
+    {
+      "id": "deity_sapphire_insight",
+      "name_zh": "蔚蓝灵视神尊",
+      "kind": "variant_zero_npz",
+      "sprite": "assets/sprites/mythic_archetypes/deity_sapphire_insight.png",
+      "variant_of": "luminary_base_deity"
+    },
+    {
+      "id": "deity_cyan_wisdom",
+      "name_zh": "青辉智慧神尊",
+      "kind": "variant_zero_npz",
+      "sprite": "assets/sprites/mythic_archetypes/deity_cyan_wisdom.png",
+      "variant_of": "luminary_base_deity"
+    },
+    {
+      "id": "deity_violet_truth",
+      "name_zh": "紫光诚实神尊",
+      "kind": "variant_zero_npz",
+      "sprite": "assets/sprites/mythic_archetypes/deity_violet_truth.png",
+      "variant_of": "luminary_base_deity"
+    },
+    {
+      "id": "deity_azure_sovereign",
+      "name_zh": "天青自立神尊",
+      "kind": "variant_zero_npz",
+      "sprite": "assets/sprites/mythic_archetypes/deity_azure_sovereign.png",
+      "variant_of": "luminary_base_deity"
+    },
+    {
+      "id": "deity_obsidian_vitality",
+      "name_zh": "玄金生命神尊",
+      "kind": "variant_zero_npz",
+      "sprite": "assets/sprites/mythic_archetypes/deity_obsidian_vitality.png",
+      "variant_of": "luminary_base_deity"
+    },
+    {
+      "id": "golden_sacred_tree",
+      "name_zh": "黄金圣树",
+      "kind": "base_q16_u8",
+      "sprite": "assets/sprites/mythic_archetypes/golden_sacred_tree.png"
+    },
+    {
+      "id": "ruby_forbidden_berry",
+      "name_zh": "红玉禁果",
+      "kind": "base_q16_u8",
+      "sprite": "assets/sprites/mythic_archetypes/ruby_forbidden_berry.png"
+    },
+    {
+      "id": "radiant_chimera_beast",
+      "name_zh": "灵光奇美拉神兽",
+      "kind": "base_q16_u8",
+      "sprite": "assets/sprites/mythic_archetypes/radiant_chimera_beast.png"
+    },
+    {
+      "id": "layered_cosmos_spire",
+      "name_zh": "多层宇宙星塔",
+      "kind": "base_q16_u8",
+      "sprite": "assets/sprites/mythic_archetypes/layered_cosmos_spire.png"
+    }
+  ]
+}

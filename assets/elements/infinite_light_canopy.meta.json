@@ -1,0 +1,28 @@
+{
+  "element_id": "infinite_light_canopy",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "ascend_shimmer",
+  "pivot": "center",
+  "point_count": 1800,
+  "bounds_min": [
+    -1.2437,
+    -0.0029,
+    -1.2458
+  ],
+  "bounds_max": [
+    1.2177,
+    0.4308,
+    1.2331
+  ],
+  "encoding": "q16_u8",
+  "description": "至高无尽光明白金星穹穹顶",
+  "tags": [
+    "light",
+    "canopy",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

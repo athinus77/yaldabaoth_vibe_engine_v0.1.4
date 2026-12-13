@@ -1,0 +1,29 @@
+{
+  "element_id": "xian_character_stele_hdvox",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 4066,
+  "bounds_min": [
+    -0.4,
+    0.0125,
+    -0.225
+  ],
+  "bounds_max": [
+    0.4,
+    1.1125,
+    0.225
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝盛唐鎏金汉字“祆”石碑",
+  "tags": [
+    "xian",
+    "stele",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

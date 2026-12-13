@@ -1,0 +1,30 @@
+{
+  "element_id": "zodiac_fate_cage",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "vortex_spin",
+  "pivot": "center",
+  "point_count": 3150,
+  "bounds_min": [
+    -0.9813,
+    -0.8258,
+    -0.9828
+  ],
+  "bounds_max": [
+    0.9822,
+    0.8258,
+    0.9815
+  ],
+  "encoding": "q16_u8",
+  "description": "圣典与圣殿元素：黄道宿命星轨球笼 (Zodiac Fate Cage)",
+  "tags": [
+    "gnostic",
+    "sacred_elements",
+    "圣典与圣殿元素",
+    "fx_energy",
+    "zodiac_fate_cage"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

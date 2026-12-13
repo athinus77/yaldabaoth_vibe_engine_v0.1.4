@@ -1,0 +1,29 @@
+{
+  "element_id": "bronze_fire_bowl_hdvox",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 970,
+  "bounds_min": [
+    -0.275,
+    0.0125,
+    -0.275
+  ],
+  "bounds_max": [
+    0.275,
+    0.2875,
+    0.275
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝青铜圣火盆",
+  "tags": [
+    "bowl",
+    "bronze",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

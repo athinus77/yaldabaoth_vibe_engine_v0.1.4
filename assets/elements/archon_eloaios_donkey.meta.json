@@ -1,0 +1,30 @@
+{
+  "element_id": "archon_eloaios_donkey",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 2940,
+  "bounds_min": [
+    -0.5154,
+    0.0,
+    -0.2213
+  ],
+  "bounds_max": [
+    0.5234,
+    2.1769,
+    0.2446
+  ],
+  "encoding": "q16_u8",
+  "description": "七执政官 · Seven Archons：埃洛艾奥斯·驴首 (Eloaios (Donkey-Faced))",
+  "tags": [
+    "gnostic",
+    "seven_archons",
+    "七执政官 · Seven Archons",
+    "character_part",
+    "archon_eloaios_donkey"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

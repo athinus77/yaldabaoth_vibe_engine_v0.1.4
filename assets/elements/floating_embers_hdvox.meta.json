@@ -1,0 +1,29 @@
+{
+  "element_id": "floating_embers_hdvox",
+  "version": "1.0.0",
+  "category": "fx_particle",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_ember_ascend",
+  "pivot": "bottom_center",
+  "point_count": 38,
+  "bounds_min": [
+    -0.4,
+    0.0125,
+    -0.425
+  ],
+  "bounds_max": [
+    0.4,
+    0.6125,
+    0.425
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝升腾体素火星块层",
+  "tags": [
+    "embers",
+    "fx",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

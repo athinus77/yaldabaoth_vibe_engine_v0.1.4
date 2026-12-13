@@ -1,0 +1,1378 @@
+{
+  "schema_version": "1.0",
+  "total_characters": 35,
+  "styles": [
+    "middle_eastern",
+    "hebrew",
+    "european",
+    "east_asian",
+    "indian"
+  ],
+  "characters": [
+    {
+      "id": "me_desert_nomad",
+      "style": "middle_eastern",
+      "style_zh": "中东风格",
+      "name_zh": "沙漠游牧行者",
+      "name_en": "Desert Nomad",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "me_desert_nomad",
+        "npz_path": "assets/elements/me_desert_nomad.npz",
+        "point_count": 4020,
+        "bounds": {
+          "min": [
+            -0.3619,
+            0.0,
+            -0.2614
+          ],
+          "max": [
+            0.4015,
+            1.9637,
+            0.2608
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/middle_eastern/me_desert_nomad.png",
+        "sheet_path": "assets/sprites/characters/middle_eastern/me_desert_nomad_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#C9955A",
+        "secondary": "#7A3E26",
+        "accent": "#E8C58B"
+      }
+    },
+    {
+      "id": "me_sufi_dervish",
+      "style": "middle_eastern",
+      "style_zh": "中东风格",
+      "name_zh": "苏菲旋转托钵僧",
+      "name_en": "Sufi Whirling Dervish",
+      "default_motion": "vortex_spin",
+      "point_cloud": {
+        "element_id": "me_sufi_dervish",
+        "npz_path": "assets/elements/me_sufi_dervish.npz",
+        "point_count": 3890,
+        "bounds": {
+          "min": [
+            -0.7515,
+            0.0,
+            -0.7603
+          ],
+          "max": [
+            0.7606,
+            2.0774,
+            0.7516
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/middle_eastern/me_sufi_dervish.png",
+        "sheet_path": "assets/sprites/characters/middle_eastern/me_sufi_dervish_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#F4EFE6",
+        "secondary": "#C59B47",
+        "accent": "#FFE5A3"
+      }
+    },
+    {
+      "id": "me_persian_magi",
+      "style": "middle_eastern",
+      "style_zh": "中东风格",
+      "name_zh": "波斯祆教祭司",
+      "name_en": "Persian Magi",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "me_persian_magi",
+        "npz_path": "assets/elements/me_persian_magi.npz",
+        "point_count": 3825,
+        "bounds": {
+          "min": [
+            -0.3592,
+            0.0,
+            -0.2594
+          ],
+          "max": [
+            0.423,
+            1.9785,
+            0.3073
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/middle_eastern/me_persian_magi.png",
+        "sheet_path": "assets/sprites/characters/middle_eastern/me_persian_magi_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#EAE3D2",
+        "secondary": "#B45309",
+        "accent": "#FBBF24"
+      }
+    },
+    {
+      "id": "me_caliphate_scholar",
+      "style": "middle_eastern",
+      "style_zh": "中东风格",
+      "name_zh": "智慧宫天文学者",
+      "name_en": "House of Wisdom Scholar",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "me_caliphate_scholar",
+        "npz_path": "assets/elements/me_caliphate_scholar.npz",
+        "point_count": 3980,
+        "bounds": {
+          "min": [
+            -0.3779,
+            0.0,
+            -0.2872
+          ],
+          "max": [
+            0.5349,
+            1.8852,
+            0.3018
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/middle_eastern/me_caliphate_scholar.png",
+        "sheet_path": "assets/sprites/characters/middle_eastern/me_caliphate_scholar_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#1E3A5F",
+        "secondary": "#D4AF37",
+        "accent": "#38BDF8"
+      }
+    },
+    {
+      "id": "me_mamluk_warrior",
+      "style": "middle_eastern",
+      "style_zh": "中东风格",
+      "name_zh": "马穆鲁克弯刀武士",
+      "name_en": "Mamluk Scimitar Warrior",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "me_mamluk_warrior",
+        "npz_path": "assets/elements/me_mamluk_warrior.npz",
+        "point_count": 4540,
+        "bounds": {
+          "min": [
+            -0.6596,
+            0.0,
+            -0.2492
+          ],
+          "max": [
+            0.7481,
+            2.1974,
+            0.3174
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/middle_eastern/me_mamluk_warrior.png",
+        "sheet_path": "assets/sprites/characters/middle_eastern/me_mamluk_warrior_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#991B1B",
+        "secondary": "#CBD5E1",
+        "accent": "#F59E0B"
+      }
+    },
+    {
+      "id": "me_palace_dancer",
+      "style": "middle_eastern",
+      "style_zh": "中东风格",
+      "name_zh": "宫廷纱幔舞者",
+      "name_en": "Palace Veil Dancer",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "me_palace_dancer",
+        "npz_path": "assets/elements/me_palace_dancer.npz",
+        "point_count": 3500,
+        "bounds": {
+          "min": [
+            -0.6565,
+            0.0,
+            -0.2853
+          ],
+          "max": [
+            0.6671,
+            1.9412,
+            0.2899
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/middle_eastern/me_palace_dancer.png",
+        "sheet_path": "assets/sprites/characters/middle_eastern/me_palace_dancer_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#0D9488",
+        "secondary": "#F59E0B",
+        "accent": "#5EEAD4"
+      }
+    },
+    {
+      "id": "me_caravan_merchant",
+      "style": "middle_eastern",
+      "style_zh": "中东风格",
+      "name_zh": "丝路驼队商主",
+      "name_en": "Silk Road Merchant",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "me_caravan_merchant",
+        "npz_path": "assets/elements/me_caravan_merchant.npz",
+        "point_count": 3930,
+        "bounds": {
+          "min": [
+            -0.3621,
+            0.0,
+            -0.2565
+          ],
+          "max": [
+            0.5769,
+            1.8868,
+            0.2913
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/middle_eastern/me_caravan_merchant.png",
+        "sheet_path": "assets/sprites/characters/middle_eastern/me_caravan_merchant_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#6D28D9",
+        "secondary": "#D97706",
+        "accent": "#FCD34D"
+      }
+    },
+    {
+      "id": "hb_high_priest",
+      "style": "hebrew",
+      "style_zh": "希伯来风格",
+      "name_zh": "圣殿大祭司",
+      "name_en": "Temple High Priest",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "hb_high_priest",
+        "npz_path": "assets/elements/hb_high_priest.npz",
+        "point_count": 3986,
+        "bounds": {
+          "min": [
+            -0.4222,
+            0.0,
+            -0.2522
+          ],
+          "max": [
+            0.4243,
+            2.0557,
+            0.2837
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/hebrew/hb_high_priest.png",
+        "sheet_path": "assets/sprites/characters/hebrew/hb_high_priest_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#1D4ED8",
+        "secondary": "#F8FAFC",
+        "accent": "#FBBF24"
+      }
+    },
+    {
+      "id": "hb_wilderness_prophet",
+      "style": "hebrew",
+      "style_zh": "希伯来风格",
+      "name_zh": "旷野先知",
+      "name_en": "Wilderness Prophet",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "hb_wilderness_prophet",
+        "npz_path": "assets/elements/hb_wilderness_prophet.npz",
+        "point_count": 3700,
+        "bounds": {
+          "min": [
+            -0.3829,
+            0.0,
+            -0.2581
+          ],
+          "max": [
+            0.5015,
+            1.9771,
+            0.2609
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/hebrew/hb_wilderness_prophet.png",
+        "sheet_path": "assets/sprites/characters/hebrew/hb_wilderness_prophet_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#78533A",
+        "secondary": "#A68A64",
+        "accent": "#FDE68A"
+      }
+    },
+    {
+      "id": "hb_torah_scribe",
+      "style": "hebrew",
+      "style_zh": "希伯来风格",
+      "name_zh": "律法经文抄写士",
+      "name_en": "Torah Scribe",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "hb_torah_scribe",
+        "npz_path": "assets/elements/hb_torah_scribe.npz",
+        "point_count": 4020,
+        "bounds": {
+          "min": [
+            -0.3282,
+            0.0,
+            -0.2602
+          ],
+          "max": [
+            0.3436,
+            1.8568,
+            0.3416
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/hebrew/hb_torah_scribe.png",
+        "sheet_path": "assets/sprites/characters/hebrew/hb_torah_scribe_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#F1F5F9",
+        "secondary": "#1E3A8A",
+        "accent": "#F59E0B"
+      }
+    },
+    {
+      "id": "hb_levite_harpist",
+      "style": "hebrew",
+      "style_zh": "希伯来风格",
+      "name_zh": "利未竖琴乐师",
+      "name_en": "Levite Harpist",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "hb_levite_harpist",
+        "npz_path": "assets/elements/hb_levite_harpist.npz",
+        "point_count": 3670,
+        "bounds": {
+          "min": [
+            -0.3379,
+            0.0,
+            -0.2565
+          ],
+          "max": [
+            0.3465,
+            1.7932,
+            0.3028
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/hebrew/hb_levite_harpist.png",
+        "sheet_path": "assets/sprites/characters/hebrew/hb_levite_harpist_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#EFEAE0",
+        "secondary": "#3730A3",
+        "accent": "#FBBF24"
+      }
+    },
+    {
+      "id": "hb_maccabee_sentinel",
+      "style": "hebrew",
+      "style_zh": "希伯来风格",
+      "name_zh": "马加比圣殿卫士",
+      "name_en": "Maccabee Sentinel",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "hb_maccabee_sentinel",
+        "npz_path": "assets/elements/hb_maccabee_sentinel.npz",
+        "point_count": 4560,
+        "bounds": {
+          "min": [
+            -0.6312,
+            0.0,
+            -0.2489
+          ],
+          "max": [
+            0.4165,
+            2.2985,
+            0.2636
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/hebrew/hb_maccabee_sentinel.png",
+        "sheet_path": "assets/sprites/characters/hebrew/hb_maccabee_sentinel_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#92400E",
+        "secondary": "#D97706",
+        "accent": "#FDE047"
+      }
+    },
+    {
+      "id": "hb_essene_mystic",
+      "style": "hebrew",
+      "style_zh": "希伯来风格",
+      "name_zh": "艾赛尼苦修隐士",
+      "name_en": "Essene Mystic",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "hb_essene_mystic",
+        "npz_path": "assets/elements/hb_essene_mystic.npz",
+        "point_count": 3760,
+        "bounds": {
+          "min": [
+            -0.3615,
+            0.0,
+            -0.2591
+          ],
+          "max": [
+            0.4374,
+            1.8527,
+            0.2783
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/hebrew/hb_essene_mystic.png",
+        "sheet_path": "assets/sprites/characters/hebrew/hb_essene_mystic_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#F8FAFC",
+        "secondary": "#CBD5E1",
+        "accent": "#FEF08A"
+      }
+    },
+    {
+      "id": "hb_shofar_herald",
+      "style": "hebrew",
+      "style_zh": "希伯来风格",
+      "name_zh": "羊角号传令官",
+      "name_en": "Shofar Herald",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "hb_shofar_herald",
+        "npz_path": "assets/elements/hb_shofar_herald.npz",
+        "point_count": 3660,
+        "bounds": {
+          "min": [
+            -0.344,
+            0.0,
+            -0.266
+          ],
+          "max": [
+            0.5737,
+            2.2265,
+            0.5914
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/hebrew/hb_shofar_herald.png",
+        "sheet_path": "assets/sprites/characters/hebrew/hb_shofar_herald_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#B91C1C",
+        "secondary": "#F8FAFC",
+        "accent": "#FBBF24"
+      }
+    },
+    {
+      "id": "eu_plate_knight",
+      "style": "european",
+      "style_zh": "欧洲风格",
+      "name_zh": "哥特板甲骑士",
+      "name_en": "Gothic Plate Knight",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "eu_plate_knight",
+        "npz_path": "assets/elements/eu_plate_knight.npz",
+        "point_count": 4455,
+        "bounds": {
+          "min": [
+            -0.4167,
+            0.0,
+            -0.2607
+          ],
+          "max": [
+            0.4179,
+            2.038,
+            0.3298
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/european/eu_plate_knight.png",
+        "sheet_path": "assets/sprites/characters/european/eu_plate_knight_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#94A3B8",
+        "secondary": "#B91C1C",
+        "accent": "#F8FAFC"
+      }
+    },
+    {
+      "id": "eu_monastic_friar",
+      "style": "european",
+      "style_zh": "欧洲风格",
+      "name_zh": "修道院修士",
+      "name_en": "Monastic Friar",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "eu_monastic_friar",
+        "npz_path": "assets/elements/eu_monastic_friar.npz",
+        "point_count": 3590,
+        "bounds": {
+          "min": [
+            -0.4096,
+            0.0,
+            -0.2592
+          ],
+          "max": [
+            0.4047,
+            1.8547,
+            0.2849
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/european/eu_monastic_friar.png",
+        "sheet_path": "assets/sprites/characters/european/eu_monastic_friar_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#5C4033",
+        "secondary": "#3E2723",
+        "accent": "#FCD34D"
+      }
+    },
+    {
+      "id": "eu_renaissance_alchemist",
+      "style": "european",
+      "style_zh": "欧洲风格",
+      "name_zh": "文艺复兴炼金术士",
+      "name_en": "Renaissance Alchemist",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "eu_renaissance_alchemist",
+        "npz_path": "assets/elements/eu_renaissance_alchemist.npz",
+        "point_count": 3650,
+        "bounds": {
+          "min": [
+            -0.3879,
+            0.0,
+            -0.2969
+          ],
+          "max": [
+            0.4278,
+            1.843,
+            0.3086
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/european/eu_renaissance_alchemist.png",
+        "sheet_path": "assets/sprites/characters/european/eu_renaissance_alchemist_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#312E81",
+        "secondary": "#B45309",
+        "accent": "#34D399"
+      }
+    },
+    {
+      "id": "eu_celtic_druid",
+      "style": "european",
+      "style_zh": "欧洲风格",
+      "name_zh": "凯尔特德鲁伊",
+      "name_en": "Celtic Druid",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "eu_celtic_druid",
+        "npz_path": "assets/elements/eu_celtic_druid.npz",
+        "point_count": 4070,
+        "bounds": {
+          "min": [
+            -0.3637,
+            0.0,
+            -0.2575
+          ],
+          "max": [
+            0.4634,
+            2.1176,
+            0.3034
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/european/eu_celtic_druid.png",
+        "sheet_path": "assets/sprites/characters/european/eu_celtic_druid_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#166534",
+        "secondary": "#D6D3D1",
+        "accent": "#86EFAC"
+      }
+    },
+    {
+      "id": "eu_greco_philosopher",
+      "style": "european",
+      "style_zh": "欧洲风格",
+      "name_zh": "古希腊哲人",
+      "name_en": "Greco-Roman Philosopher",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "eu_greco_philosopher",
+        "npz_path": "assets/elements/eu_greco_philosopher.npz",
+        "point_count": 3460,
+        "bounds": {
+          "min": [
+            -0.3463,
+            0.0,
+            -0.2574
+          ],
+          "max": [
+            0.3507,
+            1.7966,
+            0.2679
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/european/eu_greco_philosopher.png",
+        "sheet_path": "assets/sprites/characters/european/eu_greco_philosopher_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#F8FAFC",
+        "secondary": "#CBD5E1",
+        "accent": "#FBBF24"
+      }
+    },
+    {
+      "id": "eu_byzantine_empress",
+      "style": "european",
+      "style_zh": "欧洲风格",
+      "name_zh": "拜占庭皇室圣像",
+      "name_en": "Byzantine Imperial Noble",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "eu_byzantine_empress",
+        "npz_path": "assets/elements/eu_byzantine_empress.npz",
+        "point_count": 3840,
+        "bounds": {
+          "min": [
+            -0.3762,
+            0.0,
+            -0.2579
+          ],
+          "max": [
+            0.4294,
+            2.0531,
+            0.3075
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/european/eu_byzantine_empress.png",
+        "sheet_path": "assets/sprites/characters/european/eu_byzantine_empress_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#581C87",
+        "secondary": "#F59E0B",
+        "accent": "#FDE68A"
+      }
+    },
+    {
+      "id": "eu_nordic_skald",
+      "style": "european",
+      "style_zh": "欧洲风格",
+      "name_zh": "北欧维京战士",
+      "name_en": "Nordic Viking Warrior",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "eu_nordic_skald",
+        "npz_path": "assets/elements/eu_nordic_skald.npz",
+        "point_count": 4740,
+        "bounds": {
+          "min": [
+            -0.7115,
+            0.0,
+            -0.2457
+          ],
+          "max": [
+            0.7893,
+            2.1765,
+            0.3173
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/european/eu_nordic_skald.png",
+        "sheet_path": "assets/sprites/characters/european/eu_nordic_skald_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#334155",
+        "secondary": "#78350F",
+        "accent": "#38BDF8"
+      }
+    },
+    {
+      "id": "ea_daoist_immortal",
+      "style": "east_asian",
+      "style_zh": "东亚风格",
+      "name_zh": "道家清修仙师",
+      "name_en": "Daoist Immortal",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "ea_daoist_immortal",
+        "npz_path": "assets/elements/ea_daoist_immortal.npz",
+        "point_count": 3960,
+        "bounds": {
+          "min": [
+            -0.4573,
+            0.0,
+            -0.2912
+          ],
+          "max": [
+            0.8053,
+            2.1382,
+            0.28
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/east_asian/ea_daoist_immortal.png",
+        "sheet_path": "assets/sprites/characters/east_asian/ea_daoist_immortal_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#E0F2FE",
+        "secondary": "#0284C7",
+        "accent": "#38BDF8"
+      }
+    },
+    {
+      "id": "ea_chan_monk",
+      "style": "east_asian",
+      "style_zh": "东亚风格",
+      "name_zh": "禅宗行脚僧",
+      "name_en": "Chan Zen Monk",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "ea_chan_monk",
+        "npz_path": "assets/elements/ea_chan_monk.npz",
+        "point_count": 3360,
+        "bounds": {
+          "min": [
+            -0.3631,
+            0.0,
+            -0.2561
+          ],
+          "max": [
+            0.4823,
+            2.1247,
+            0.2734
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/east_asian/ea_chan_monk.png",
+        "sheet_path": "assets/sprites/characters/east_asian/ea_chan_monk_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#D97706",
+        "secondary": "#64748B",
+        "accent": "#FDE047"
+      }
+    },
+    {
+      "id": "ea_tang_scholar",
+      "style": "east_asian",
+      "style_zh": "东亚风格",
+      "name_zh": "盛唐文士",
+      "name_en": "Tang Dynasty Scholar",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "ea_tang_scholar",
+        "npz_path": "assets/elements/ea_tang_scholar.npz",
+        "point_count": 3660,
+        "bounds": {
+          "min": [
+            -0.3707,
+            0.0,
+            -0.2946
+          ],
+          "max": [
+            0.5538,
+            1.8484,
+            0.2964
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/east_asian/ea_tang_scholar.png",
+        "sheet_path": "assets/sprites/characters/east_asian/ea_tang_scholar_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#0F766E",
+        "secondary": "#F1F5F9",
+        "accent": "#FBBF24"
+      }
+    },
+    {
+      "id": "ea_samurai_ronin",
+      "style": "east_asian",
+      "style_zh": "东亚风格",
+      "name_zh": "东瀛武士浪人",
+      "name_en": "Samurai Ronin",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "ea_samurai_ronin",
+        "npz_path": "assets/elements/ea_samurai_ronin.npz",
+        "point_count": 3380,
+        "bounds": {
+          "min": [
+            -0.4141,
+            0.0,
+            -0.4118
+          ],
+          "max": [
+            0.9172,
+            1.9181,
+            0.4147
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/east_asian/ea_samurai_ronin.png",
+        "sheet_path": "assets/sprites/characters/east_asian/ea_samurai_ronin_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#1E293B",
+        "secondary": "#991B1B",
+        "accent": "#E2E8F0"
+      }
+    },
+    {
+      "id": "ea_hanfu_celestial",
+      "style": "east_asian",
+      "style_zh": "东亚风格",
+      "name_zh": "飞天广袖仙女",
+      "name_en": "Celestial Hanfu Maiden",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "ea_hanfu_celestial",
+        "npz_path": "assets/elements/ea_hanfu_celestial.npz",
+        "point_count": 3620,
+        "bounds": {
+          "min": [
+            -0.6737,
+            0.0,
+            -0.2834
+          ],
+          "max": [
+            0.6661,
+            1.9067,
+            0.3102
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/east_asian/ea_hanfu_celestial.png",
+        "sheet_path": "assets/sprites/characters/east_asian/ea_hanfu_celestial_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#EC4899",
+        "secondary": "#FDF2F8",
+        "accent": "#FDE047"
+      }
+    },
+    {
+      "id": "ea_imperial_general",
+      "style": "east_asian",
+      "style_zh": "东亚风格",
+      "name_zh": "明光铠大将",
+      "name_en": "Imperial General",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "ea_imperial_general",
+        "npz_path": "assets/elements/ea_imperial_general.npz",
+        "point_count": 4550,
+        "bounds": {
+          "min": [
+            -0.4144,
+            0.0,
+            -0.2464
+          ],
+          "max": [
+            0.6096,
+            2.2168,
+            0.2619
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/east_asian/ea_imperial_general.png",
+        "sheet_path": "assets/sprites/characters/east_asian/ea_imperial_general_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#B91C1C",
+        "secondary": "#F59E0B",
+        "accent": "#FEF08A"
+      }
+    },
+    {
+      "id": "ea_joseon_seonbi",
+      "style": "east_asian",
+      "style_zh": "东亚风格",
+      "name_zh": "朝鲜儒生雅士",
+      "name_en": "Joseon Seonbi Scholar",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "ea_joseon_seonbi",
+        "npz_path": "assets/elements/ea_joseon_seonbi.npz",
+        "point_count": 3770,
+        "bounds": {
+          "min": [
+            -0.3767,
+            0.0,
+            -0.3534
+          ],
+          "max": [
+            0.355,
+            1.96,
+            0.3535
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/east_asian/ea_joseon_seonbi.png",
+        "sheet_path": "assets/sprites/characters/east_asian/ea_joseon_seonbi_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#F8FAFC",
+        "secondary": "#93C5FD",
+        "accent": "#1E293B"
+      }
+    },
+    {
+      "id": "in_vedic_rishi",
+      "style": "indian",
+      "style_zh": "印度风格",
+      "name_zh": "吠陀圣仙苦行者",
+      "name_en": "Vedic Rishi Sage",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "in_vedic_rishi",
+        "npz_path": "assets/elements/in_vedic_rishi.npz",
+        "point_count": 3520,
+        "bounds": {
+          "min": [
+            -0.467,
+            0.0,
+            -0.2207
+          ],
+          "max": [
+            0.4206,
+            2.0165,
+            0.3297
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/indian/in_vedic_rishi.png",
+        "sheet_path": "assets/sprites/characters/indian/in_vedic_rishi_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#EA580C",
+        "secondary": "#FDE68A",
+        "accent": "#FBBF24"
+      }
+    },
+    {
+      "id": "in_temple_dancer",
+      "style": "indian",
+      "style_zh": "印度风格",
+      "name_zh": "神庙婆罗多舞者",
+      "name_en": "Bharatanatyam Dancer",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "in_temple_dancer",
+        "npz_path": "assets/elements/in_temple_dancer.npz",
+        "point_count": 3170,
+        "bounds": {
+          "min": [
+            -0.5614,
+            0.0,
+            -0.3052
+          ],
+          "max": [
+            0.5235,
+            1.9981,
+            0.3018
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/indian/in_temple_dancer.png",
+        "sheet_path": "assets/sprites/characters/indian/in_temple_dancer_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#DC2626",
+        "secondary": "#F59E0B",
+        "accent": "#FDE047"
+      }
+    },
+    {
+      "id": "in_rajput_warrior",
+      "style": "indian",
+      "style_zh": "印度风格",
+      "name_zh": "拉杰普特武士",
+      "name_en": "Rajput Warrior",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "in_rajput_warrior",
+        "npz_path": "assets/elements/in_rajput_warrior.npz",
+        "point_count": 4240,
+        "bounds": {
+          "min": [
+            -0.6545,
+            0.0,
+            -0.2958
+          ],
+          "max": [
+            0.7488,
+            2.1743,
+            0.3172
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/indian/in_rajput_warrior.png",
+        "sheet_path": "assets/sprites/characters/indian/in_rajput_warrior_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#E11D48",
+        "secondary": "#FBBF24",
+        "accent": "#E2E8F0"
+      }
+    },
+    {
+      "id": "in_mughal_emperor",
+      "style": "indian",
+      "style_zh": "印度风格",
+      "name_zh": "莫卧儿宫廷贵族",
+      "name_en": "Mughal Royal Courtier",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "in_mughal_emperor",
+        "npz_path": "assets/elements/in_mughal_emperor.npz",
+        "point_count": 4020,
+        "bounds": {
+          "min": [
+            -0.3635,
+            0.0,
+            -0.2982
+          ],
+          "max": [
+            0.4281,
+            2.0816,
+            0.3075
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/indian/in_mughal_emperor.png",
+        "sheet_path": "assets/sprites/characters/indian/in_mughal_emperor_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#047857",
+        "secondary": "#F59E0B",
+        "accent": "#FEF3C7"
+      }
+    },
+    {
+      "id": "in_buddhist_bodhisattva",
+      "style": "indian",
+      "style_zh": "印度风格",
+      "name_zh": "印度菩萨圣像",
+      "name_en": "Indian Bodhisattva",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "in_buddhist_bodhisattva",
+        "npz_path": "assets/elements/in_buddhist_bodhisattva.npz",
+        "point_count": 3880,
+        "bounds": {
+          "min": [
+            -0.4543,
+            0.0,
+            -0.2615
+          ],
+          "max": [
+            0.4571,
+            2.1342,
+            0.335
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/indian/in_buddhist_bodhisattva.png",
+        "sheet_path": "assets/sprites/characters/indian/in_buddhist_bodhisattva_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#F59E0B",
+        "secondary": "#FEF3C7",
+        "accent": "#F472B6"
+      }
+    },
+    {
+      "id": "in_sitar_musician",
+      "style": "indian",
+      "style_zh": "印度风格",
+      "name_zh": "古典西塔琴乐师",
+      "name_en": "Classical Sitar Musician",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "in_sitar_musician",
+        "npz_path": "assets/elements/in_sitar_musician.npz",
+        "point_count": 3650,
+        "bounds": {
+          "min": [
+            -0.3749,
+            0.0,
+            -0.3042
+          ],
+          "max": [
+            0.3722,
+            1.7928,
+            0.3465
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/indian/in_sitar_musician.png",
+        "sheet_path": "assets/sprites/characters/indian/in_sitar_musician_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#7E22CE",
+        "secondary": "#F59E0B",
+        "accent": "#FDE047"
+      }
+    },
+    {
+      "id": "in_tantric_yogi",
+      "style": "indian",
+      "style_zh": "印度风格",
+      "name_zh": "脉轮冥想瑜伽师",
+      "name_en": "Tantric Chakra Yogi",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "in_tantric_yogi",
+        "npz_path": "assets/elements/in_tantric_yogi.npz",
+        "point_count": 3794,
+        "bounds": {
+          "min": [
+            -0.4599,
+            0.0,
+            -0.3565
+          ],
+          "max": [
+            0.446,
+            1.5458,
+            0.4367
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/characters/indian/in_tantric_yogi.png",
+        "sheet_path": "assets/sprites/characters/indian/in_tantric_yogi_sheet.png",
+        "frame_size": [
+          32,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#F97316",
+        "secondary": "#38BDF8",
+        "accent": "#FDE047"
+      }
+    }
+  ]
+}

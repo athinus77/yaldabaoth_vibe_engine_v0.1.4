@@ -1,0 +1,29 @@
+{
+  "element_id": "faravahar_ring_core",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "center",
+  "point_count": 900,
+  "bounds_min": [
+    -0.2282,
+    -0.2344,
+    -0.079
+  ],
+  "bounds_max": [
+    0.2494,
+    0.2353,
+    0.0818
+  ],
+  "encoding": "q16_u8",
+  "description": "法拉瓦哈中心永恒之环（独立悬浮部件，搭配 faravahar_wings 拼装）",
+  "tags": [
+    "ring",
+    "faravahar",
+    "symbol",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

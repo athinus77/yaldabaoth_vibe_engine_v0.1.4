@@ -1,0 +1,32 @@
+{
+  "element_id": "in_mughal_emperor",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 4020,
+  "bounds_min": [
+    -0.3635,
+    0.0,
+    -0.2982
+  ],
+  "bounds_max": [
+    0.4281,
+    2.0816,
+    0.3075
+  ],
+  "encoding": "q16_u8",
+  "description": "印度风格人物点云模型：莫卧儿宫廷贵族 (Mughal Royal Courtier)",
+  "tags": [
+    "character",
+    "humanoid",
+    "indian",
+    "印度风格",
+    "mughal_turban",
+    "sherwani_coat",
+    "orb_hold"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

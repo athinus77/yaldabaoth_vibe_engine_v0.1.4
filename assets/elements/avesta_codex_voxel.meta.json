@@ -1,0 +1,31 @@
+{
+  "element_id": "avesta_codex_voxel",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2600,
+  "bounds_min": [
+    -0.7326,
+    0.0014,
+    -0.4708
+  ],
+  "bounds_max": [
+    0.7326,
+    0.84,
+    0.4602
+  ],
+  "encoding": "q16_u8",
+  "description": "摊开于铜木经架上的鎏金《阿维斯塔》典籍点云道具",
+  "tags": [
+    "avesta",
+    "codex",
+    "book",
+    "prop",
+    "point_cloud",
+    "static"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

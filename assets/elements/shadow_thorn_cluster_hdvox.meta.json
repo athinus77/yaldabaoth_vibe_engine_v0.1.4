@@ -1,0 +1,29 @@
+{
+  "element_id": "shadow_thorn_cluster_hdvox",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_quake_shift",
+  "pivot": "bottom_center",
+  "point_count": 1216,
+  "bounds_min": [
+    -0.3375,
+    0.0125,
+    -0.3375
+  ],
+  "bounds_max": [
+    0.3375,
+    0.3375,
+    0.3375
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝暗红荆棘裂隙体素簇",
+  "tags": [
+    "shadow",
+    "thorn",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

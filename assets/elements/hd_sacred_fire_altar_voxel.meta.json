@@ -1,0 +1,29 @@
+{
+  "element_id": "hd_sacred_fire_altar_voxel",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 13535,
+  "bounds_min": [
+    -0.52,
+    0.0,
+    -0.52
+  ],
+  "bounds_max": [
+    0.52,
+    1.5851,
+    0.52
+  ],
+  "encoding": "q16_u8",
+  "description": "v6.2 Minecraft级高清无缝圣火祭坛示例（含石台、青铜盆与层跃圣火）",
+  "tags": [
+    "sacred_fire",
+    "hd_voxel",
+    "watertight",
+    "demo"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

@@ -1,0 +1,30 @@
+{
+  "element_id": "persepolis_column",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2200,
+  "bounds_min": [
+    -0.22,
+    0.0,
+    -0.2
+  ],
+  "bounds_max": [
+    0.22,
+    1.3,
+    0.2
+  ],
+  "encoding": "q16_u8",
+  "description": "波斯波利斯神殿石柱（纯静态建筑元件，可多实例阵列摆放）",
+  "tags": [
+    "column",
+    "pillar",
+    "temple",
+    "static",
+    "architecture"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

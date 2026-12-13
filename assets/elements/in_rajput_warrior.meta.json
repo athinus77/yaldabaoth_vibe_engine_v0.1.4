@@ -1,0 +1,32 @@
+{
+  "element_id": "in_rajput_warrior",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 4240,
+  "bounds_min": [
+    -0.6545,
+    0.0,
+    -0.2958
+  ],
+  "bounds_max": [
+    0.7488,
+    2.1743,
+    0.3172
+  ],
+  "encoding": "q16_u8",
+  "description": "印度风格人物点云模型：拉杰普特武士 (Rajput Warrior)",
+  "tags": [
+    "character",
+    "humanoid",
+    "indian",
+    "印度风格",
+    "rajput_pagri",
+    "flared_jama",
+    "sword_shield"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

@@ -1,0 +1,29 @@
+{
+  "element_id": "floating_embers",
+  "version": "1.0.0",
+  "category": "fx_particle",
+  "model_type": "point_cloud",
+  "default_motion": "ascend_shimmer",
+  "pivot": "bottom_center",
+  "point_count": 950,
+  "bounds_min": [
+    -0.8464,
+    0.0511,
+    -0.8378
+  ],
+  "bounds_max": [
+    0.8379,
+    1.1493,
+    0.8185
+  ],
+  "encoding": "q16_u8",
+  "description": "升腾火星与余烬微尘层（搭配 ascend_shimmer 独立飘散）",
+  "tags": [
+    "embers",
+    "sparks",
+    "particles",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

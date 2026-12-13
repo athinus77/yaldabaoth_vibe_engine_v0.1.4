@@ -1,0 +1,29 @@
+{
+  "element_id": "eight_metal_strata_block",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1920,
+  "bounds_min": [
+    -0.92,
+    0.005,
+    -0.65
+  ],
+  "bounds_max": [
+    0.92,
+    0.885,
+    0.65
+  ],
+  "encoding": "q16_u8",
+  "description": "八大金属彩色矿脉立体地质剖面（静态岩层）",
+  "tags": [
+    "strata",
+    "metals",
+    "static",
+    "terrain"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

@@ -1,0 +1,13 @@
+# Vibe Engine v7.0 — Dual-Mode 2D/3D Game & Beat-Sync Video Engine Dependencies
+numpy>=1.24.0
+Pillow>=10.0.0
+pycairo>=1.24.0
+moderngl>=5.10.0
+glfw>=2.7.0
+PyGLM>=2.7.1
+pygame>=2.5.2
+pytest>=8.0.0
+# Optional high-precision 3D rigid-body physics (falls back to built-in LitePhysicsBackend if omitted)
+# pybullet>=3.2.6
+# Optional standalone Windows .exe packaging
+# pyinstaller>=6.0.0

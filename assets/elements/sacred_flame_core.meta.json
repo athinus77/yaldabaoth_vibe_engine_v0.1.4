@@ -1,0 +1,29 @@
+{
+  "element_id": "sacred_flame_core",
+  "version": "1.0.0",
+  "category": "fx_fire",
+  "model_type": "point_cloud",
+  "default_motion": "flame_rise",
+  "pivot": "bottom_center",
+  "point_count": 2600,
+  "bounds_min": [
+    -0.1877,
+    0.0005,
+    -0.2128
+  ],
+  "bounds_max": [
+    0.2218,
+    0.9199,
+    0.2056
+  ],
+  "encoding": "q16_u8",
+  "description": "独立圣火核心火舌（仅火焰本身动效，搭配 flame_rise，底座 y=0）",
+  "tags": [
+    "flame",
+    "fire",
+    "dynamic",
+    "fx_fire"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

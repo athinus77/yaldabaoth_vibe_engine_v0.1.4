@@ -1,0 +1,29 @@
+{
+  "element_id": "obsidian_crag_ring_hdvox",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1876,
+  "bounds_min": [
+    -0.45,
+    0.0125,
+    -0.425
+  ],
+  "bounds_max": [
+    0.45,
+    0.3625,
+    0.425
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝黑曜石断崖石环",
+  "tags": [
+    "crag",
+    "terrain",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

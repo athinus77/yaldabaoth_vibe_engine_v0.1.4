@@ -1,0 +1,24 @@
+{
+  "element_id": "golden_sacred_tree",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "ascend_shimmer",
+  "pivot": "bottom_center",
+  "point_count": 3420,
+  "bounds_min": [
+    -0.88,
+    0.0006,
+    -0.88
+  ],
+  "bounds_max": [
+    0.88,
+    2.4576,
+    0.88
+  ],
+  "encoding": "q16_u8",
+  "description": "Luminous mythical tree with golden fruits (reusable prop)",
+  "tags": [],
+  "author": "engine",
+  "updated_at": "2026-12-13T05:02:21Z"
+}

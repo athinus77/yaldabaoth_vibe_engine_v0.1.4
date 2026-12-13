@@ -1,0 +1,24 @@
+{
+  "element_id": "radiant_chimera_beast",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3360,
+  "bounds_min": [
+    -1.1969,
+    0.0001,
+    -0.3997
+  ],
+  "bounds_max": [
+    1.1985,
+    2.006,
+    0.3559
+  ],
+  "encoding": "q16_u8",
+  "description": "Horned and winged luminous chimera creature (reusable creature)",
+  "tags": [],
+  "author": "engine",
+  "updated_at": "2026-12-13T05:02:21Z"
+}

@@ -1,0 +1,32 @@
+{
+  "element_id": "me_palace_dancer",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3500,
+  "bounds_min": [
+    -0.6565,
+    0.0,
+    -0.2853
+  ],
+  "bounds_max": [
+    0.6671,
+    1.9412,
+    0.2899
+  ],
+  "encoding": "q16_u8",
+  "description": "中东风格人物点云模型：宫廷纱幔舞者 (Palace Veil Dancer)",
+  "tags": [
+    "character",
+    "humanoid",
+    "middle_eastern",
+    "中东风格",
+    "crescent_diadem",
+    "harem_veil",
+    "dance_sway"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

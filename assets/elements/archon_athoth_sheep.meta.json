@@ -1,0 +1,30 @@
+{
+  "element_id": "archon_athoth_sheep",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3140,
+  "bounds_min": [
+    -0.6291,
+    0.0,
+    -0.659
+  ],
+  "bounds_max": [
+    0.6202,
+    1.8571,
+    0.5347
+  ],
+  "encoding": "q16_u8",
+  "description": "七执政官 · Seven Archons：阿托斯·绵羊首 (Athoth (Sheep-Faced))",
+  "tags": [
+    "gnostic",
+    "seven_archons",
+    "七执政官 · Seven Archons",
+    "character_part",
+    "archon_athoth_sheep"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

@@ -1,0 +1,30 @@
+{
+  "element_id": "solar_halo_ring",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "solar_precession",
+  "pivot": "center",
+  "point_count": 1400,
+  "bounds_min": [
+    -0.8317,
+    -0.8271,
+    -0.0599
+  ],
+  "bounds_max": [
+    0.8395,
+    0.8502,
+    0.0553
+  ],
+  "encoding": "q16_u8",
+  "description": "太阳星环光轮（独立天体进动旋转，可悬浮于神明或祭坛后方）",
+  "tags": [
+    "halo",
+    "ring",
+    "solar",
+    "dynamic",
+    "fx_energy"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

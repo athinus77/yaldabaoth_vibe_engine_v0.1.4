@@ -1,0 +1,29 @@
+{
+  "element_id": "seven_creations_ring",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "vortex_spin",
+  "pivot": "center",
+  "point_count": 2100,
+  "bounds_min": [
+    -1.17,
+    -0.3889,
+    -1.0918
+  ],
+  "bounds_max": [
+    1.0764,
+    0.3659,
+    1.1611
+  ],
+  "encoding": "q16_u8",
+  "description": "七大原初善造与七圣灵七色星座公转环",
+  "tags": [
+    "seven",
+    "mandala",
+    "amesha",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

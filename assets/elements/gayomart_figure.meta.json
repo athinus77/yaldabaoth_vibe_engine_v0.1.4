@@ -1,0 +1,29 @@
+{
+  "element_id": "gayomart_figure",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 2600,
+  "bounds_min": [
+    -0.7026,
+    0.0,
+    -0.745
+  ],
+  "bounds_max": [
+    0.7026,
+    1.15,
+    0.745
+  ],
+  "encoding": "q16_u8",
+  "description": "光之原人/救世主雕塑级纯点云人物主体",
+  "tags": [
+    "figure",
+    "gayomart",
+    "humanoid",
+    "point_cloud"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

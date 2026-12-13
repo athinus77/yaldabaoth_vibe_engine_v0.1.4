@@ -1,0 +1,31 @@
+{
+  "element_id": "xian_character_stele_voxel",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2770,
+  "bounds_min": [
+    -0.4621,
+    0.0,
+    -0.2675
+  ],
+  "bounds_max": [
+    0.4621,
+    1.22,
+    0.2675
+  ],
+  "encoding": "q16_u8",
+  "description": "盛唐石碑正面鎏金浮雕汉字“祆”（示+天）点云纪念碑",
+  "tags": [
+    "xian",
+    "stele",
+    "tang",
+    "architecture",
+    "point_cloud",
+    "static"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

@@ -1,0 +1,29 @@
+{
+  "element_id": "ahriman_abyss_vortex",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "seismic_tremor",
+  "pivot": "center",
+  "point_count": 1900,
+  "bounds_min": [
+    -1.0101,
+    -0.4534,
+    -1.024
+  ],
+  "bounds_max": [
+    1.0235,
+    0.1461,
+    1.0116
+  ],
+  "encoding": "q16_u8",
+  "description": "安格拉·曼纽暗红深渊黑洞漩涡核",
+  "tags": [
+    "abyss",
+    "ahriman",
+    "vortex",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

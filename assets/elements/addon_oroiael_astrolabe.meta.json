@@ -1,0 +1,27 @@
+{
+  "element_id": "addon_oroiael_astrolabe",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 440,
+  "bounds_min": [
+    -0.5214,
+    0.0,
+    -0.6233
+  ],
+  "bounds_max": [
+    0.5197,
+    0.6345,
+    0.3022
+  ],
+  "encoding": "q16_u8",
+  "description": "奥罗伊艾尔双星盘光环配件",
+  "tags": [
+    "addon",
+    "gnostic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

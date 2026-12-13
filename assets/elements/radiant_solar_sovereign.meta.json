@@ -1,0 +1,24 @@
+{
+  "element_id": "radiant_solar_sovereign",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "solar_precession",
+  "pivot": "bottom_center",
+  "point_count": 3720,
+  "bounds_min": [
+    -1.38,
+    0.0008,
+    -1.0093
+  ],
+  "bounds_max": [
+    1.38,
+    3.3,
+    1.0093
+  ],
+  "encoding": "q16_u8",
+  "description": "Radiant solar disc sovereign deity (reusable deity)",
+  "tags": [],
+  "author": "engine",
+  "updated_at": "2026-12-13T05:02:21Z"
+}

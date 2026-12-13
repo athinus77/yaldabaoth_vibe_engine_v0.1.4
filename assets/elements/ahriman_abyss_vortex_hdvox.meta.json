@@ -1,0 +1,29 @@
+{
+  "element_id": "ahriman_abyss_vortex_hdvox",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_quake_shift",
+  "pivot": "center",
+  "point_count": 830,
+  "bounds_min": [
+    -0.3375,
+    -0.025,
+    -0.3875
+  ],
+  "bounds_max": [
+    0.3375,
+    0.025,
+    0.3875
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝深渊暗红旋涡体素核",
+  "tags": [
+    "abyss",
+    "vortex",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

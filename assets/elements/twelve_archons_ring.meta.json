@@ -1,0 +1,30 @@
+{
+  "element_id": "twelve_archons_ring",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "vortex_spin",
+  "pivot": "center",
+  "point_count": 2978,
+  "bounds_min": [
+    -0.6504,
+    -0.0553,
+    -0.6588
+  ],
+  "bounds_max": [
+    0.6504,
+    0.0553,
+    0.6588
+  ],
+  "encoding": "q16_u8",
+  "description": "正在合拢补齐第十二位的旋转星环",
+  "tags": [
+    "judas",
+    "archons",
+    "twelve",
+    "zodiac",
+    "ring"
+  ],
+  "author": "vibe_v7_judas_seeder",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

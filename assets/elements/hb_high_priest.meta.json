@@ -1,0 +1,32 @@
+{
+  "element_id": "hb_high_priest",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3986,
+  "bounds_min": [
+    -0.4222,
+    0.0,
+    -0.2522
+  ],
+  "bounds_max": [
+    0.4243,
+    2.0557,
+    0.2837
+  ],
+  "encoding": "q16_u8",
+  "description": "希伯来风格人物点云模型：圣殿大祭司 (Temple High Priest)",
+  "tags": [
+    "character",
+    "humanoid",
+    "hebrew",
+    "希伯来风格",
+    "priest_mitre",
+    "ephod_breastplate",
+    "priestly_blessing"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

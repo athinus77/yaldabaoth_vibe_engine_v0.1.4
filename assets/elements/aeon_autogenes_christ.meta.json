@@ -1,0 +1,30 @@
+{
+  "element_id": "aeon_autogenes_christ",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 3340,
+  "bounds_min": [
+    -0.8399,
+    0.0,
+    -0.3021
+  ],
+  "bounds_max": [
+    0.8316,
+    2.376,
+    0.3077
+  ],
+  "encoding": "q16_u8",
+  "description": "圆满界太一与诺斯替发光体：自生者·纯光圣子 (Autogenes Christ)",
+  "tags": [
+    "gnostic",
+    "pleroma_deities",
+    "圆满界太一与诺斯替发光体",
+    "character_part",
+    "aeon_autogenes_christ"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

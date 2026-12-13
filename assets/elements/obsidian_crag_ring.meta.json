@@ -1,0 +1,29 @@
+{
+  "element_id": "obsidian_crag_ring",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1800,
+  "bounds_min": [
+    -1.1707,
+    0.0003,
+    -1.1679
+  ],
+  "bounds_max": [
+    1.1735,
+    0.6237,
+    1.1484
+  ],
+  "encoding": "q16_u8",
+  "description": "深渊与荒漠锯齿状黑曜石环形岩脊（静态地形）",
+  "tags": [
+    "crag",
+    "mountain",
+    "static",
+    "terrain"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

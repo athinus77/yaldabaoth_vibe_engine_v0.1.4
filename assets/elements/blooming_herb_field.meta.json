@@ -1,0 +1,29 @@
+{
+  "element_id": "blooming_herb_field",
+  "version": "1.0.0",
+  "category": "fx_fluid",
+  "model_type": "point_cloud",
+  "default_motion": "harmonic_wave",
+  "pivot": "bottom_center",
+  "point_count": 1800,
+  "bounds_min": [
+    -1.0494,
+    0.0203,
+    -1.0498
+  ],
+  "bounds_max": [
+    1.0471,
+    0.3398,
+    1.0487
+  ],
+  "encoding": "q16_u8",
+  "description": "随风起伏摇曳的百草药植、麦浪与春分花海",
+  "tags": [
+    "herbs",
+    "wheat",
+    "flowers",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

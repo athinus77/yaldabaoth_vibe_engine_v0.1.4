@@ -1,0 +1,28 @@
+{
+  "element_id": "immortal_tree_canopy",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "harmonic_wave",
+  "pivot": "bottom_center",
+  "point_count": 2000,
+  "bounds_min": [
+    -0.6313,
+    0.0001,
+    -0.643
+  ],
+  "bounds_max": [
+    0.6152,
+    1.1321,
+    0.6145
+  ],
+  "encoding": "q16_u8",
+  "description": "枝繁叶茂的翡翠不朽生命之树与文明之树",
+  "tags": [
+    "tree",
+    "immortal",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

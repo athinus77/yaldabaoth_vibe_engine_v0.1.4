@@ -1,0 +1,29 @@
+{
+  "element_id": "stone_altar_base_hdvox",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 4298,
+  "bounds_min": [
+    -0.425,
+    0.0125,
+    -0.425
+  ],
+  "bounds_max": [
+    0.425,
+    0.4375,
+    0.425
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝阶梯石质圣火祭坛底座",
+  "tags": [
+    "altar",
+    "stone",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

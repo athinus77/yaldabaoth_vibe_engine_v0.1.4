@@ -1,0 +1,32 @@
+{
+  "element_id": "hb_levite_harpist",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3670,
+  "bounds_min": [
+    -0.3379,
+    0.0,
+    -0.2565
+  ],
+  "bounds_max": [
+    0.3465,
+    1.7932,
+    0.3028
+  ],
+  "encoding": "q16_u8",
+  "description": "希伯来风格人物点云模型：利未竖琴乐师 (Levite Harpist)",
+  "tags": [
+    "character",
+    "humanoid",
+    "hebrew",
+    "希伯来风格",
+    "headband",
+    "linen_tunic",
+    "harp_play"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

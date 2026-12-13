@@ -1,0 +1,29 @@
+{
+  "element_id": "persian_dhow_ship_hdvox",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2847,
+  "bounds_min": [
+    -0.525,
+    0.0125,
+    -0.2
+  ],
+  "bounds_max": [
+    0.525,
+    0.9625,
+    0.2
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝阿拉伯海波斯三角帆古船",
+  "tags": [
+    "dhow",
+    "ship",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

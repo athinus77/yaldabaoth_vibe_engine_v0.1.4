@@ -1,0 +1,29 @@
+{
+  "element_id": "faravahar_wings",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "wing_flap",
+  "pivot": "center",
+  "point_count": 1800,
+  "bounds_min": [
+    -1.0489,
+    -0.0517,
+    -0.0941
+  ],
+  "bounds_max": [
+    1.0492,
+    0.22,
+    0.1029
+  ],
+  "encoding": "q16_u8",
+  "description": "法拉瓦哈三层羽翼（独立振翅部件，与中心圆环分离建模）",
+  "tags": [
+    "wings",
+    "faravahar",
+    "dynamic",
+    "character_part"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

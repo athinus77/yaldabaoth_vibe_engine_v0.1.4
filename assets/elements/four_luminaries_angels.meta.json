@@ -1,0 +1,30 @@
+{
+  "element_id": "four_luminaries_angels",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "center",
+  "point_count": 3000,
+  "bounds_min": [
+    -0.8433,
+    -0.4174,
+    -0.8436
+  ],
+  "bounds_max": [
+    0.8427,
+    0.4174,
+    0.8394
+  ],
+  "encoding": "q16_u8",
+  "description": "圣典与圣殿元素：四光侍从天使阵 (Four Luminary Angels)",
+  "tags": [
+    "gnostic",
+    "sacred_elements",
+    "圣典与圣殿元素",
+    "fx_energy",
+    "four_luminaries_angels"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

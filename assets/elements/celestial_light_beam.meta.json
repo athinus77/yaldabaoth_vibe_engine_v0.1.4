@@ -1,0 +1,30 @@
+{
+  "element_id": "celestial_light_beam",
+  "version": "1.0.0",
+  "category": "fx_particle",
+  "model_type": "point_cloud",
+  "default_motion": "ascend_shimmer",
+  "pivot": "bottom_center",
+  "point_count": 3360,
+  "bounds_min": [
+    -0.6697,
+    0.0,
+    -0.6796
+  ],
+  "bounds_max": [
+    0.678,
+    2.3994,
+    0.6748
+  ],
+  "encoding": "q16_u8",
+  "description": "圣典与圣殿元素：垂直破云天光柱 (Celestial Light Beam)",
+  "tags": [
+    "gnostic",
+    "sacred_elements",
+    "圣典与圣殿元素",
+    "fx_particle",
+    "celestial_light_beam"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

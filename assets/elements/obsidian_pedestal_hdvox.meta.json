@@ -1,0 +1,29 @@
+{
+  "element_id": "obsidian_pedestal_hdvox",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 3090,
+  "bounds_min": [
+    -0.4,
+    0.0125,
+    -0.4
+  ],
+  "bounds_max": [
+    0.4,
+    0.2875,
+    0.4
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝黑曜石鎏金展台底座",
+  "tags": [
+    "pedestal",
+    "obsidian",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

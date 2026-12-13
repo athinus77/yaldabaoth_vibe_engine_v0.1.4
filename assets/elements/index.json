@@ -1,0 +1,5136 @@
+{
+  "schema_version": "1.1",
+  "total_elements": 170,
+  "updated_at": "2026-12-13T05:35:07Z",
+  "elements": [
+    {
+      "element_id": "abyssal_crimson_serpent",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "vortex_spin",
+      "pivot": "bottom_center",
+      "point_count": 3840,
+      "bounds_min": [
+        -0.9793,
+        -0.1055,
+        -0.7237
+      ],
+      "bounds_max": [
+        1.0136,
+        2.1624,
+        1.0566
+      ],
+      "encoding": "q16_u8",
+      "description": "Coiling crimson-obsidian abyssal serpent (reusable boss/creature)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z"
+    },
+    {
+      "element_id": "addon_daveithai_seed",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 390,
+      "bounds_min": [
+        -0.4334,
+        0.0,
+        -0.1789
+      ],
+      "bounds_max": [
+        0.4359,
+        1.1777,
+        0.3767
+      ],
+      "encoding": "q16_u8",
+      "description": "达维泰塞特光种与光环配件",
+      "tags": [
+        "addon",
+        "gnostic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "addon_eleleth_star",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 330,
+      "bounds_min": [
+        -0.4998,
+        0.0,
+        -0.1835
+      ],
+      "bounds_max": [
+        0.4997,
+        1.0932,
+        0.0966
+      ],
+      "encoding": "q16_u8",
+      "description": "埃莱莱斯智慧之星与光环配件",
+      "tags": [
+        "addon",
+        "gnostic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "addon_harmozel_scepter",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 400,
+      "bounds_min": [
+        -0.4528,
+        0.0,
+        -0.1813
+      ],
+      "bounds_max": [
+        0.601,
+        2.0095,
+        0.2004
+      ],
+      "encoding": "q16_u8",
+      "description": "哈莫泽尔太阳光环与权杖配件",
+      "tags": [
+        "addon",
+        "gnostic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "addon_oroiael_astrolabe",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 440,
+      "bounds_min": [
+        -0.5214,
+        0.0,
+        -0.6233
+      ],
+      "bounds_max": [
+        0.5197,
+        0.6345,
+        0.3022
+      ],
+      "encoding": "q16_u8",
+      "description": "奥罗伊艾尔双星盘光环配件",
+      "tags": [
+        "addon",
+        "gnostic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "aeon_autogenes_christ",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3340,
+      "bounds_min": [
+        -0.8399,
+        0.0,
+        -0.3021
+      ],
+      "bounds_max": [
+        0.8316,
+        2.376,
+        0.3077
+      ],
+      "encoding": "q16_u8",
+      "description": "圆满界太一与诺斯替发光体：自生者·纯光圣子 (Autogenes Christ)",
+      "tags": [
+        "gnostic",
+        "pleroma_deities",
+        "圆满界太一与诺斯替发光体",
+        "character_part",
+        "aeon_autogenes_christ"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "aeon_barbelo_mother",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3480,
+      "bounds_min": [
+        -0.7344,
+        0.0,
+        -0.3222
+      ],
+      "bounds_max": [
+        0.7229,
+        1.9948,
+        0.3111
+      ],
+      "encoding": "q16_u8",
+      "description": "圆满界太一与诺斯替发光体：巴贝罗·圣母元灵 (Barbelo First Thought)",
+      "tags": [
+        "gnostic",
+        "pleroma_deities",
+        "圆满界太一与诺斯替发光体",
+        "character_part",
+        "aeon_barbelo_mother"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ahriman_abyss_vortex",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "seismic_tremor",
+      "pivot": "center",
+      "point_count": 1900,
+      "bounds_min": [
+        -1.0101,
+        -0.4534,
+        -1.024
+      ],
+      "bounds_max": [
+        1.0235,
+        0.1461,
+        1.0116
+      ],
+      "encoding": "q16_u8",
+      "description": "安格拉·曼纽暗红深渊黑洞漩涡核",
+      "tags": [
+        "abyss",
+        "ahriman",
+        "vortex",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ahriman_abyss_vortex_hdvox",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_quake_shift",
+      "pivot": "center",
+      "point_count": 830,
+      "bounds_min": [
+        -0.3375,
+        -0.025,
+        -0.3875
+      ],
+      "bounds_max": [
+        0.3375,
+        0.025,
+        0.3875
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝深渊暗红旋涡体素核",
+      "tags": [
+        "abyss",
+        "vortex",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ahura_mazda_sun_core",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "heartbeat_pulse",
+      "pivot": "center",
+      "point_count": 2200,
+      "bounds_min": [
+        -0.895,
+        -0.9353,
+        -0.3294
+      ],
+      "bounds_max": [
+        0.9234,
+        0.9057,
+        0.3358
+      ],
+      "encoding": "q16_u8",
+      "description": "阿胡拉·马兹达十二芒至高太阳光核",
+      "tags": [
+        "sun",
+        "mazda",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "archon_adonin_ape",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3050,
+      "bounds_min": [
+        -0.6208,
+        0.0,
+        -0.6227
+      ],
+      "bounds_max": [
+        0.627,
+        1.8047,
+        0.6243
+      ],
+      "encoding": "q16_u8",
+      "description": "七执政官 · Seven Archons：阿多宁·猿首 (Adonin (Ape-Faced))",
+      "tags": [
+        "gnostic",
+        "seven_archons",
+        "七执政官 · Seven Archons",
+        "character_part",
+        "archon_adonin_ape"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "archon_astaphaios_hyena",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3115,
+      "bounds_min": [
+        -0.5148,
+        0.0,
+        -0.314
+      ],
+      "bounds_max": [
+        0.6796,
+        2.1541,
+        0.2942
+      ],
+      "encoding": "q16_u8",
+      "description": "七执政官 · Seven Archons：阿斯塔菲奥斯·鬣狗首 (Astaphaios (Hyena-Faced))",
+      "tags": [
+        "gnostic",
+        "seven_archons",
+        "七执政官 · Seven Archons",
+        "character_part",
+        "archon_astaphaios_hyena"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "archon_athoth_sheep",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3140,
+      "bounds_min": [
+        -0.6291,
+        0.0,
+        -0.659
+      ],
+      "bounds_max": [
+        0.6202,
+        1.8571,
+        0.5347
+      ],
+      "encoding": "q16_u8",
+      "description": "七执政官 · Seven Archons：阿托斯·绵羊首 (Athoth (Sheep-Faced))",
+      "tags": [
+        "gnostic",
+        "seven_archons",
+        "七执政官 · Seven Archons",
+        "character_part",
+        "archon_athoth_sheep"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "archon_eloaios_donkey",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 2940,
+      "bounds_min": [
+        -0.5154,
+        0.0,
+        -0.2213
+      ],
+      "bounds_max": [
+        0.5234,
+        2.1769,
+        0.2446
+      ],
+      "encoding": "q16_u8",
+      "description": "七执政官 · Seven Archons：埃洛艾奥斯·驴首 (Eloaios (Donkey-Faced))",
+      "tags": [
+        "gnostic",
+        "seven_archons",
+        "七执政官 · Seven Archons",
+        "character_part",
+        "archon_eloaios_donkey"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "archon_sabaoth_dragon",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3130,
+      "bounds_min": [
+        -0.9397,
+        0.0,
+        -0.5269
+      ],
+      "bounds_max": [
+        0.9393,
+        2.0295,
+        0.5258
+      ],
+      "encoding": "q16_u8",
+      "description": "七执政官 · Seven Archons：萨巴奥斯·龙首火轮座 (Sabaoth (Dragon Throne))",
+      "tags": [
+        "gnostic",
+        "seven_archons",
+        "七执政官 · Seven Archons",
+        "character_part",
+        "archon_sabaoth_dragon"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "archon_sabbataios_flame",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "flame_rise",
+      "pivot": "bottom_center",
+      "point_count": 2980,
+      "bounds_min": [
+        -0.5204,
+        0.0,
+        -0.2262
+      ],
+      "bounds_max": [
+        0.5155,
+        2.2419,
+        0.2229
+      ],
+      "encoding": "q16_u8",
+      "description": "七执政官 · Seven Archons：萨巴泰奥斯·烈焰面 (Sabbataios (Flaming Face))",
+      "tags": [
+        "gnostic",
+        "seven_archons",
+        "七执政官 · Seven Archons",
+        "character_part",
+        "archon_sabbataios_flame"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "archon_yao_serpent",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "harmonic_wave",
+      "pivot": "bottom_center",
+      "point_count": 3245,
+      "bounds_min": [
+        -0.5387,
+        0.0,
+        -0.4881
+      ],
+      "bounds_max": [
+        0.6079,
+        2.2225,
+        0.5702
+      ],
+      "encoding": "q16_u8",
+      "description": "七执政官 · Seven Archons：亚奥·七首蛇身 (Yao (Seven-Headed Serpent))",
+      "tags": [
+        "gnostic",
+        "seven_archons",
+        "七执政官 · Seven Archons",
+        "character_part",
+        "archon_yao_serpent"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "armaiti_terraced_island",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1680,
+      "bounds_min": [
+        -0.9475,
+        0.0,
+        -0.9494
+      ],
+      "bounds_max": [
+        0.9476,
+        0.55,
+        0.9487
+      ],
+      "encoding": "q16_u8",
+      "description": "层叠沃土梯田与永恒乐园浮岛（静态地形）",
+      "tags": [
+        "terrace",
+        "earth",
+        "static",
+        "terrain"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "armaiti_terraced_island_hdvox",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2598,
+      "bounds_min": [
+        -0.5,
+        0.0125,
+        -0.5
+      ],
+      "bounds_max": [
+        0.5,
+        0.2625,
+        0.5
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝阶梯绿洲圣山浮岛",
+      "tags": [
+        "island",
+        "mountain",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "astrolabe_dial_base",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1500,
+      "bounds_min": [
+        -1.0181,
+        0.0001,
+        -1.0134
+      ],
+      "bounds_max": [
+        1.013,
+        0.05,
+        1.0187
+      ],
+      "encoding": "q16_u8",
+      "description": "四象限/六季节宇宙星盘静态刻度基盘",
+      "tags": [
+        "astrolabe",
+        "clock",
+        "static",
+        "prop"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "astrolabe_dial_base_hdvox",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1422,
+      "bounds_min": [
+        -0.375,
+        0.0125,
+        -0.375
+      ],
+      "bounds_max": [
+        0.375,
+        0.1125,
+        0.375
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝波斯青铜星盘底座",
+      "tags": [
+        "astrolabe",
+        "dial",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "avesta_codex_hdvox",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2558,
+      "bounds_min": [
+        -0.4,
+        0.0125,
+        -0.25
+      ],
+      "bounds_max": [
+        0.4,
+        0.5375,
+        0.25
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝鎏金《阿维斯塔》经卷典籍",
+      "tags": [
+        "avesta",
+        "codex",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "avesta_codex_voxel",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2600,
+      "bounds_min": [
+        -0.7326,
+        0.0014,
+        -0.4708
+      ],
+      "bounds_max": [
+        0.7326,
+        0.84,
+        0.4602
+      ],
+      "encoding": "q16_u8",
+      "description": "摊开于铜木经架上的鎏金《阿维斯塔》典籍点云道具",
+      "tags": [
+        "avesta",
+        "codex",
+        "book",
+        "prop",
+        "point_cloud",
+        "static"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "avesta_light_scroll",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "ribbon_flow",
+      "pivot": "center",
+      "point_count": 1400,
+      "bounds_min": [
+        -0.4495,
+        -0.2193,
+        -0.08
+      ],
+      "bounds_max": [
+        0.4498,
+        0.2197,
+        0.08
+      ],
+      "encoding": "q16_u8",
+      "description": "悬浮展开的《阿维斯塔》发光圣卷",
+      "tags": [
+        "scroll",
+        "avesta",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "avesta_light_scroll_hdvox",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_block_levitate",
+      "pivot": "center",
+      "point_count": 754,
+      "bounds_min": [
+        -0.375,
+        -0.15,
+        -0.05
+      ],
+      "bounds_max": [
+        0.375,
+        0.15,
+        0.05
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝悬浮鎏金圣卷",
+      "tags": [
+        "scroll",
+        "avesta",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "behistun_cliff_hdvox",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 6485,
+      "bounds_min": [
+        -0.6,
+        0.0125,
+        -0.3
+      ],
+      "bounds_max": [
+        0.6,
+        1.0625,
+        0.3
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝贝希斯敦三语铭文绝壁崖体",
+      "tags": [
+        "behistun",
+        "cliff",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "behistun_cliff_voxel",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2800,
+      "bounds_min": [
+        -0.7363,
+        0.0,
+        -0.3629
+      ],
+      "bounds_max": [
+        0.7363,
+        1.18,
+        0.3605
+      ],
+      "encoding": "q16_u8",
+      "description": "贝希斯敦三语铭文绝壁点云崖体（含鎏金楔形文浮雕面）",
+      "tags": [
+        "behistun",
+        "cliff",
+        "terrain",
+        "point_cloud",
+        "static"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "blooming_herb_field",
+      "version": "1.0.0",
+      "category": "fx_fluid",
+      "model_type": "point_cloud",
+      "default_motion": "harmonic_wave",
+      "pivot": "bottom_center",
+      "point_count": 1800,
+      "bounds_min": [
+        -1.0494,
+        0.0203,
+        -1.0498
+      ],
+      "bounds_max": [
+        1.0471,
+        0.3398,
+        1.0487
+      ],
+      "encoding": "q16_u8",
+      "description": "随风起伏摇曳的百草药植、麦浪与春分花海",
+      "tags": [
+        "herbs",
+        "wheat",
+        "flowers",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "blooming_herb_field_hdvox",
+      "version": "1.0.0",
+      "category": "fx_fluid",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_piston_build",
+      "pivot": "bottom_center",
+      "point_count": 748,
+      "bounds_min": [
+        -0.3625,
+        0.0125,
+        -0.3625
+      ],
+      "bounds_max": [
+        0.3625,
+        0.1125,
+        0.3625
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝生机草木体素丛",
+      "tags": [
+        "herbs",
+        "garden",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "bronze_fire_bowl",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1650,
+      "bounds_min": [
+        -0.3884,
+        0.0001,
+        -0.3886
+      ],
+      "bounds_max": [
+        0.3708,
+        0.2708,
+        0.3818
+      ],
+      "encoding": "q16_u8",
+      "description": "青铜圣火盆（静态器皿，可叠放于任意祭坛底座上方）",
+      "tags": [
+        "bowl",
+        "bronze",
+        "static",
+        "prop",
+        "fire_vessel"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "bronze_fire_bowl_hdvox",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 970,
+      "bounds_min": [
+        -0.275,
+        0.0125,
+        -0.275
+      ],
+      "bounds_max": [
+        0.275,
+        0.2875,
+        0.275
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝青铜圣火盆",
+      "tags": [
+        "bowl",
+        "bronze",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "celestial_golden_serpent",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 5240,
+      "bounds_min": [
+        -0.9793,
+        -0.1055,
+        -0.7237
+      ],
+      "bounds_max": [
+        1.0136,
+        2.1624,
+        1.0566
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "abyssal_crimson_serpent",
+      "description": "Radiant golden celestial serpent (zero-.npz variant of abyssal_crimson_serpent)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z",
+      "palette_remap": {
+        "target_hex": "#FFF2C6",
+        "strength": 0.85,
+        "bright_scale": 1.35
+      },
+      "addons": [
+        {
+          "element_id": "solar_halo_ring",
+          "pos": [
+            0.0,
+            1.95,
+            0.0
+          ],
+          "scale": 0.42
+        }
+      ]
+    },
+    {
+      "element_id": "celestial_light_beam",
+      "version": "1.0.0",
+      "category": "fx_particle",
+      "model_type": "point_cloud",
+      "default_motion": "ascend_shimmer",
+      "pivot": "bottom_center",
+      "point_count": 3360,
+      "bounds_min": [
+        -0.6697,
+        0.0,
+        -0.6796
+      ],
+      "bounds_max": [
+        0.678,
+        2.3994,
+        0.6748
+      ],
+      "encoding": "q16_u8",
+      "description": "圣典与圣殿元素：垂直破云天光柱 (Celestial Light Beam)",
+      "tags": [
+        "gnostic",
+        "sacred_elements",
+        "圣典与圣殿元素",
+        "fx_particle",
+        "celestial_light_beam"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "chinvat_bridge_span",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2000,
+      "bounds_min": [
+        -0.37,
+        0.0,
+        -1.25
+      ],
+      "bounds_max": [
+        0.37,
+        0.24,
+        1.25
+      ],
+      "encoding": "q16_u8",
+      "description": "横跨无底深渊的青金钦瓦特清算长桥（静态建筑）",
+      "tags": [
+        "bridge",
+        "chinvat",
+        "static",
+        "architecture"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "coptic_codex_fragment",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 3390,
+      "bounds_min": [
+        -0.6793,
+        0.0,
+        -0.4389
+      ],
+      "bounds_max": [
+        0.6795,
+        0.3949,
+        0.4397
+      ],
+      "encoding": "q16_u8",
+      "description": "圣典与圣殿元素：科普特残页古抄本 (Coptic Codex Fragment)",
+      "tags": [
+        "gnostic",
+        "sacred_elements",
+        "圣典与圣殿元素",
+        "prop",
+        "coptic_codex_fragment"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "cosmic_hourglass_frame",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2000,
+      "bounds_min": [
+        -0.46,
+        0.0,
+        -0.46
+      ],
+      "bounds_max": [
+        0.46,
+        1.2,
+        0.46
+      ],
+      "encoding": "q16_u8",
+      "description": "九千年契约双锥宇宙沙漏静态外壳",
+      "tags": [
+        "hourglass",
+        "static",
+        "prop"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "cosmic_hourglass_frame_hdvox",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 3290,
+      "bounds_min": [
+        -0.3,
+        0.0125,
+        -0.3
+      ],
+      "bounds_max": [
+        0.3,
+        0.8125,
+        0.3
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝鎏金历史时间沙漏",
+      "tags": [
+        "hourglass",
+        "time",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "cosmic_scales_beam",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "center",
+      "point_count": 1500,
+      "bounds_min": [
+        -0.9393,
+        -0.1796,
+        -0.2187
+      ],
+      "bounds_max": [
+        0.9393,
+        0.255,
+        0.2169
+      ],
+      "encoding": "q16_u8",
+      "description": "宇宙正义与善恶天平横梁及双托盘",
+      "tags": [
+        "scales",
+        "justice",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "crystal_horizon_plane",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "center",
+      "point_count": 1400,
+      "bounds_min": [
+        -1.3493,
+        -0.0218,
+        -1.3499
+      ],
+      "bounds_max": [
+        1.348,
+        0.0288,
+        1.3441
+      ],
+      "encoding": "q16_u8",
+      "description": "光暗两界透明真空晶界平面",
+      "tags": [
+        "plane",
+        "crystal",
+        "horizon"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ctesiphon_giant_arch_hdvox",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 7418,
+      "bounds_min": [
+        -0.65,
+        0.0125,
+        -0.275
+      ],
+      "bounds_max": [
+        0.65,
+        1.0375,
+        0.275
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝萨珊泰西封单跨抛物线巨拱",
+      "tags": [
+        "ctesiphon",
+        "arch",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ctesiphon_giant_arch_voxel",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2800,
+      "bounds_min": [
+        -0.8475,
+        0.0017,
+        -0.3664
+      ],
+      "bounds_max": [
+        0.8516,
+        1.12,
+        0.3664
+      ],
+      "encoding": "q16_u8",
+      "description": "萨珊泰西封王宫单跨抛物线巨拱（Taq Kasra）点云建筑",
+      "tags": [
+        "ctesiphon",
+        "arch",
+        "sasanian",
+        "architecture",
+        "point_cloud",
+        "static"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "dakhma_stone_tower",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1850,
+      "bounds_min": [
+        -0.72,
+        0.0005,
+        -0.72
+      ],
+      "bounds_max": [
+        0.72,
+        0.4396,
+        0.72
+      ],
+      "encoding": "q16_u8",
+      "description": "三层同心圆露天砂岩寂静塔本体（静态建筑）",
+      "tags": [
+        "dakhma",
+        "tower",
+        "static",
+        "architecture"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "deity_azure_sovereign",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3240,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "luminary_base_deity",
+      "description": "Azure-gold sovereign deity archetype (zero-.npz variant)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z",
+      "palette_remap": {
+        "target_hex": "#4AA8FF",
+        "strength": 0.72,
+        "bright_scale": 1.15
+      }
+    },
+    {
+      "element_id": "deity_cyan_wisdom",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3240,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "luminary_base_deity",
+      "description": "Cyan-gold wisdom deity archetype (zero-.npz variant)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z",
+      "palette_remap": {
+        "target_hex": "#66F0D8",
+        "strength": 0.72,
+        "bright_scale": 1.15
+      }
+    },
+    {
+      "element_id": "deity_ember_courage",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3240,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "luminary_base_deity",
+      "description": "Ember-gold courage deity archetype (zero-.npz variant)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z",
+      "palette_remap": {
+        "target_hex": "#FF7E38",
+        "strength": 0.72,
+        "bright_scale": 1.15
+      }
+    },
+    {
+      "element_id": "deity_emerald_justice",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3240,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "luminary_base_deity",
+      "description": "Emerald-gold justice deity archetype (zero-.npz variant)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z",
+      "palette_remap": {
+        "target_hex": "#42C88A",
+        "strength": 0.72,
+        "bright_scale": 1.15
+      }
+    },
+    {
+      "element_id": "deity_obsidian_vitality",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3240,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "luminary_base_deity",
+      "description": "Obsidian-gold vitality deity archetype (zero-.npz variant)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z",
+      "palette_remap": {
+        "target_hex": "#8E78D8",
+        "strength": 0.72,
+        "bright_scale": 1.15
+      }
+    },
+    {
+      "element_id": "deity_sapphire_insight",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3240,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "luminary_base_deity",
+      "description": "Sapphire-silver insight deity archetype (zero-.npz variant)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z",
+      "palette_remap": {
+        "target_hex": "#52D2FF",
+        "strength": 0.72,
+        "bright_scale": 1.15
+      }
+    },
+    {
+      "element_id": "deity_violet_truth",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3240,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "luminary_base_deity",
+      "description": "Violet-silver truth deity archetype (zero-.npz variant)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z",
+      "palette_remap": {
+        "target_hex": "#B88CFF",
+        "strength": 0.72,
+        "bright_scale": 1.15
+      }
+    },
+    {
+      "element_id": "demiurge_lion_serpent",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "harmonic_wave",
+      "pivot": "bottom_center",
+      "point_count": 2900,
+      "bounds_min": [
+        -0.6012,
+        0.0,
+        -0.5574
+      ],
+      "bounds_max": [
+        0.6744,
+        2.1457,
+        0.6549
+      ],
+      "encoding": "q16_u8",
+      "description": "圣典与圣殿元素：狮面蛇身造物主 (Demiurge Lion-Serpent)",
+      "tags": [
+        "gnostic",
+        "sacred_elements",
+        "圣典与圣殿元素",
+        "character_part",
+        "demiurge_lion_serpent"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "double_helix_rhubarb",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "vortex_spin",
+      "pivot": "bottom_center",
+      "point_count": 1700,
+      "bounds_min": [
+        -0.2769,
+        0.0006,
+        -0.2563
+      ],
+      "bounds_max": [
+        0.2596,
+        1.1498,
+        0.2494
+      ],
+      "encoding": "q16_u8",
+      "description": "双茎缠绕破土而出的神圣大黄草",
+      "tags": [
+        "rhubarb",
+        "helix",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ea_chan_monk",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3360,
+      "bounds_min": [
+        -0.3631,
+        0.0,
+        -0.2561
+      ],
+      "bounds_max": [
+        0.4823,
+        2.1247,
+        0.2734
+      ],
+      "encoding": "q16_u8",
+      "description": "东亚风格人物点云模型：禅宗行脚僧 (Chan Zen Monk)",
+      "tags": [
+        "character",
+        "humanoid",
+        "east_asian",
+        "东亚风格",
+        "shaved_head",
+        "kasaya_robe",
+        "staff_stride"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ea_daoist_immortal",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3960,
+      "bounds_min": [
+        -0.4573,
+        0.0,
+        -0.2912
+      ],
+      "bounds_max": [
+        0.8053,
+        2.1382,
+        0.28
+      ],
+      "encoding": "q16_u8",
+      "description": "东亚风格人物点云模型：道家清修仙师 (Daoist Immortal)",
+      "tags": [
+        "character",
+        "humanoid",
+        "east_asian",
+        "东亚风格",
+        "daoist_topknot",
+        "wide_daopao",
+        "whisk_grace"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ea_hanfu_celestial",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3620,
+      "bounds_min": [
+        -0.6737,
+        0.0,
+        -0.2834
+      ],
+      "bounds_max": [
+        0.6661,
+        1.9067,
+        0.3102
+      ],
+      "encoding": "q16_u8",
+      "description": "东亚风格人物点云模型：飞天广袖仙女 (Celestial Hanfu Maiden)",
+      "tags": [
+        "character",
+        "humanoid",
+        "east_asian",
+        "东亚风格",
+        "phoenix_hairbun",
+        "ruqun_dress",
+        "dance_sway"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ea_imperial_general",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 4550,
+      "bounds_min": [
+        -0.4144,
+        0.0,
+        -0.2464
+      ],
+      "bounds_max": [
+        0.6096,
+        2.2168,
+        0.2619
+      ],
+      "encoding": "q16_u8",
+      "description": "东亚风格人物点云模型：明光铠大将 (Imperial General)",
+      "tags": [
+        "character",
+        "humanoid",
+        "east_asian",
+        "东亚风格",
+        "general_helm",
+        "mingguang_armor",
+        "halberd_guard"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ea_joseon_seonbi",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3770,
+      "bounds_min": [
+        -0.3767,
+        0.0,
+        -0.3534
+      ],
+      "bounds_max": [
+        0.355,
+        1.96,
+        0.3535
+      ],
+      "encoding": "q16_u8",
+      "description": "东亚风格人物点云模型：朝鲜儒生雅士 (Joseon Seonbi Scholar)",
+      "tags": [
+        "character",
+        "humanoid",
+        "east_asian",
+        "东亚风格",
+        "joseon_gat",
+        "dopo_coat",
+        "scroll_read"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ea_samurai_ronin",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3380,
+      "bounds_min": [
+        -0.4141,
+        0.0,
+        -0.4118
+      ],
+      "bounds_max": [
+        0.9172,
+        1.9181,
+        0.4147
+      ],
+      "encoding": "q16_u8",
+      "description": "东亚风格人物点云模型：东瀛武士浪人 (Samurai Ronin)",
+      "tags": [
+        "character",
+        "humanoid",
+        "east_asian",
+        "东亚风格",
+        "kasa_hat",
+        "samurai_hakama",
+        "katana_draw"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "ea_tang_scholar",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3660,
+      "bounds_min": [
+        -0.3707,
+        0.0,
+        -0.2946
+      ],
+      "bounds_max": [
+        0.5538,
+        1.8484,
+        0.2964
+      ],
+      "encoding": "q16_u8",
+      "description": "东亚风格人物点云模型：盛唐文士 (Tang Dynasty Scholar)",
+      "tags": [
+        "character",
+        "humanoid",
+        "east_asian",
+        "东亚风格",
+        "futou_cap",
+        "yuanlingpao",
+        "fan_poise"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "eight_metal_strata_block",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1920,
+      "bounds_min": [
+        -0.92,
+        0.005,
+        -0.65
+      ],
+      "bounds_max": [
+        0.92,
+        0.885,
+        0.65
+      ],
+      "encoding": "q16_u8",
+      "description": "八大金属彩色矿脉立体地质剖面（静态岩层）",
+      "tags": [
+        "strata",
+        "metals",
+        "static",
+        "terrain"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "eu_byzantine_empress",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3840,
+      "bounds_min": [
+        -0.3762,
+        0.0,
+        -0.2579
+      ],
+      "bounds_max": [
+        0.4294,
+        2.0531,
+        0.3075
+      ],
+      "encoding": "q16_u8",
+      "description": "欧洲风格人物点云模型：拜占庭皇室圣像 (Byzantine Imperial Noble)",
+      "tags": [
+        "character",
+        "humanoid",
+        "european",
+        "欧洲风格",
+        "byzantine_crown",
+        "imperial_loros",
+        "orb_hold"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "eu_celtic_druid",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 4070,
+      "bounds_min": [
+        -0.3637,
+        0.0,
+        -0.2575
+      ],
+      "bounds_max": [
+        0.4634,
+        2.1176,
+        0.3034
+      ],
+      "encoding": "q16_u8",
+      "description": "欧洲风格人物点云模型：凯尔特德鲁伊 (Celtic Druid)",
+      "tags": [
+        "character",
+        "humanoid",
+        "european",
+        "欧洲风格",
+        "antler_crown",
+        "druid_cloak",
+        "staff_stride"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "eu_greco_philosopher",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3460,
+      "bounds_min": [
+        -0.3463,
+        0.0,
+        -0.2574
+      ],
+      "bounds_max": [
+        0.3507,
+        1.7966,
+        0.2679
+      ],
+      "encoding": "q16_u8",
+      "description": "欧洲风格人物点云模型：古希腊哲人 (Greco-Roman Philosopher)",
+      "tags": [
+        "character",
+        "humanoid",
+        "european",
+        "欧洲风格",
+        "laurel_wreath",
+        "toga_drape",
+        "plato_point"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "eu_monastic_friar",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3590,
+      "bounds_min": [
+        -0.4096,
+        0.0,
+        -0.2592
+      ],
+      "bounds_max": [
+        0.4047,
+        1.8547,
+        0.2849
+      ],
+      "encoding": "q16_u8",
+      "description": "欧洲风格人物点云模型：修道院修士 (Monastic Friar)",
+      "tags": [
+        "character",
+        "humanoid",
+        "european",
+        "欧洲风格",
+        "monk_cowl",
+        "monastic_robe",
+        "lantern_codex"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "eu_nordic_skald",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 4740,
+      "bounds_min": [
+        -0.7115,
+        0.0,
+        -0.2457
+      ],
+      "bounds_max": [
+        0.7893,
+        2.1765,
+        0.3173
+      ],
+      "encoding": "q16_u8",
+      "description": "欧洲风格人物点云模型：北欧维京战士 (Nordic Viking Warrior)",
+      "tags": [
+        "character",
+        "humanoid",
+        "european",
+        "欧洲风格",
+        "nordic_helm",
+        "fur_tunic",
+        "axe_shield"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "eu_plate_knight",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 4455,
+      "bounds_min": [
+        -0.4167,
+        0.0,
+        -0.2607
+      ],
+      "bounds_max": [
+        0.4179,
+        2.038,
+        0.3298
+      ],
+      "encoding": "q16_u8",
+      "description": "欧洲风格人物点云模型：哥特板甲骑士 (Gothic Plate Knight)",
+      "tags": [
+        "character",
+        "humanoid",
+        "european",
+        "欧洲风格",
+        "plumed_helm",
+        "plate_armor",
+        "greatsword_ready"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "eu_renaissance_alchemist",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3650,
+      "bounds_min": [
+        -0.3879,
+        0.0,
+        -0.2969
+      ],
+      "bounds_max": [
+        0.4278,
+        1.843,
+        0.3086
+      ],
+      "encoding": "q16_u8",
+      "description": "欧洲风格人物点云模型：文艺复兴炼金术士 (Renaissance Alchemist)",
+      "tags": [
+        "character",
+        "humanoid",
+        "european",
+        "欧洲风格",
+        "velvet_beret",
+        "scholar_gown",
+        "flask_raise"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "eucharist_chalice_bread",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 3220,
+      "bounds_min": [
+        -0.5655,
+        0.0,
+        -0.3323
+      ],
+      "bounds_max": [
+        0.7312,
+        1.0471,
+        0.4139
+      ],
+      "encoding": "q16_u8",
+      "description": "圣典与圣殿元素：圣餐圣杯与无酵饼 (Eucharist Chalice & Bread)",
+      "tags": [
+        "gnostic",
+        "sacred_elements",
+        "圣典与圣殿元素",
+        "prop",
+        "eucharist_chalice_bread"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "faravahar_ring_core",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "center",
+      "point_count": 900,
+      "bounds_min": [
+        -0.2282,
+        -0.2344,
+        -0.079
+      ],
+      "bounds_max": [
+        0.2494,
+        0.2353,
+        0.0818
+      ],
+      "encoding": "q16_u8",
+      "description": "法拉瓦哈中心永恒之环（独立悬浮部件，搭配 faravahar_wings 拼装）",
+      "tags": [
+        "ring",
+        "faravahar",
+        "symbol",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "faravahar_ring_core_hdvox",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_turntable_gear",
+      "pivot": "center",
+      "point_count": 496,
+      "bounds_min": [
+        -0.225,
+        -0.275,
+        -0.025
+      ],
+      "bounds_max": [
+        0.225,
+        0.275,
+        0.025
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝法拉瓦哈中心圣环",
+      "tags": [
+        "faravahar",
+        "ring",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "faravahar_wings",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "wing_flap",
+      "pivot": "center",
+      "point_count": 1800,
+      "bounds_min": [
+        -1.0489,
+        -0.0517,
+        -0.0941
+      ],
+      "bounds_max": [
+        1.0492,
+        0.22,
+        0.1029
+      ],
+      "encoding": "q16_u8",
+      "description": "法拉瓦哈三层羽翼（独立振翅部件，与中心圆环分离建模）",
+      "tags": [
+        "wings",
+        "faravahar",
+        "dynamic",
+        "character_part"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "faravahar_wings_hdvox",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_wing_articulate",
+      "pivot": "center",
+      "point_count": 968,
+      "bounds_min": [
+        -0.6,
+        -0.1375,
+        -0.025
+      ],
+      "bounds_max": [
+        0.6,
+        0.1375,
+        0.025
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝法拉瓦哈三层羽翼",
+      "tags": [
+        "faravahar",
+        "wings",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "floating_embers",
+      "version": "1.0.0",
+      "category": "fx_particle",
+      "model_type": "point_cloud",
+      "default_motion": "ascend_shimmer",
+      "pivot": "bottom_center",
+      "point_count": 950,
+      "bounds_min": [
+        -0.8464,
+        0.0511,
+        -0.8378
+      ],
+      "bounds_max": [
+        0.8379,
+        1.1493,
+        0.8185
+      ],
+      "encoding": "q16_u8",
+      "description": "升腾火星与余烬微尘层（搭配 ascend_shimmer 独立飘散）",
+      "tags": [
+        "embers",
+        "sparks",
+        "particles",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "floating_embers_hdvox",
+      "version": "1.0.0",
+      "category": "fx_particle",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_ember_ascend",
+      "pivot": "bottom_center",
+      "point_count": 38,
+      "bounds_min": [
+        -0.4,
+        0.0125,
+        -0.425
+      ],
+      "bounds_max": [
+        0.4,
+        0.6125,
+        0.425
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝升腾体素火星块层",
+      "tags": [
+        "embers",
+        "fx",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "four_luminaries_angels",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "center",
+      "point_count": 3000,
+      "bounds_min": [
+        -0.8433,
+        -0.4174,
+        -0.8436
+      ],
+      "bounds_max": [
+        0.8427,
+        0.4174,
+        0.8394
+      ],
+      "encoding": "q16_u8",
+      "description": "圣典与圣殿元素：四光侍从天使阵 (Four Luminary Angels)",
+      "tags": [
+        "gnostic",
+        "sacred_elements",
+        "圣典与圣殿元素",
+        "fx_energy",
+        "four_luminaries_angels"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "gayomart_figure",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 2600,
+      "bounds_min": [
+        -0.7026,
+        0.0,
+        -0.745
+      ],
+      "bounds_max": [
+        0.7026,
+        1.15,
+        0.745
+      ],
+      "encoding": "q16_u8",
+      "description": "光之原人/救世主雕塑级纯点云人物主体",
+      "tags": [
+        "figure",
+        "gayomart",
+        "humanoid",
+        "point_cloud"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "gayomart_figure_hdvox",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_figure_march",
+      "pivot": "bottom_center",
+      "point_count": 1677,
+      "bounds_min": [
+        -0.25,
+        0.0125,
+        -0.125
+      ],
+      "bounds_max": [
+        0.25,
+        0.9625,
+        0.125
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝金辉圣王/守护者体素人物",
+      "tags": [
+        "figure",
+        "king",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "getig_voxel_planet",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "center",
+      "point_count": 2100,
+      "bounds_min": [
+        -0.6198,
+        -0.6197,
+        -0.6191
+      ],
+      "bounds_max": [
+        0.62,
+        0.6188,
+        0.6197
+      ],
+      "encoding": "q16_u8",
+      "description": "物质创世翡翠山河与海洋星球主体",
+      "tags": [
+        "planet",
+        "getig",
+        "static",
+        "terrain"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "golden_sacred_tree",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "ascend_shimmer",
+      "pivot": "bottom_center",
+      "point_count": 3420,
+      "bounds_min": [
+        -0.88,
+        0.0006,
+        -0.88
+      ],
+      "bounds_max": [
+        0.88,
+        2.4576,
+        0.88
+      ],
+      "encoding": "q16_u8",
+      "description": "Luminous mythical tree with golden fruits (reusable prop)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z"
+    },
+    {
+      "element_id": "guest_chamber_table",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 3060,
+      "bounds_min": [
+        -1.0898,
+        0.0,
+        -0.5598
+      ],
+      "bounds_max": [
+        1.0947,
+        1.9794,
+        0.4595
+      ],
+      "encoding": "q16_u8",
+      "description": "圣典与圣殿元素：逾越节长桌与石室 (Guest Chamber Table)",
+      "tags": [
+        "gnostic",
+        "sacred_elements",
+        "圣典与圣殿元素",
+        "architecture",
+        "guest_chamber_table"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "hb_essene_mystic",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3760,
+      "bounds_min": [
+        -0.3615,
+        0.0,
+        -0.2591
+      ],
+      "bounds_max": [
+        0.4374,
+        1.8527,
+        0.2783
+      ],
+      "encoding": "q16_u8",
+      "description": "希伯来风格人物点云模型：艾赛尼苦修隐士 (Essene Mystic)",
+      "tags": [
+        "character",
+        "humanoid",
+        "hebrew",
+        "希伯来风格",
+        "white_hood",
+        "ascetic_robe",
+        "lamp_hold"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "hb_high_priest",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3986,
+      "bounds_min": [
+        -0.4222,
+        0.0,
+        -0.2522
+      ],
+      "bounds_max": [
+        0.4243,
+        2.0557,
+        0.2837
+      ],
+      "encoding": "q16_u8",
+      "description": "希伯来风格人物点云模型：圣殿大祭司 (Temple High Priest)",
+      "tags": [
+        "character",
+        "humanoid",
+        "hebrew",
+        "希伯来风格",
+        "priest_mitre",
+        "ephod_breastplate",
+        "priestly_blessing"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "hb_levite_harpist",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3670,
+      "bounds_min": [
+        -0.3379,
+        0.0,
+        -0.2565
+      ],
+      "bounds_max": [
+        0.3465,
+        1.7932,
+        0.3028
+      ],
+      "encoding": "q16_u8",
+      "description": "希伯来风格人物点云模型：利未竖琴乐师 (Levite Harpist)",
+      "tags": [
+        "character",
+        "humanoid",
+        "hebrew",
+        "希伯来风格",
+        "headband",
+        "linen_tunic",
+        "harp_play"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "hb_maccabee_sentinel",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 4560,
+      "bounds_min": [
+        -0.6312,
+        0.0,
+        -0.2489
+      ],
+      "bounds_max": [
+        0.4165,
+        2.2985,
+        0.2636
+      ],
+      "encoding": "q16_u8",
+      "description": "希伯来风格人物点云模型：马加比圣殿卫士 (Maccabee Sentinel)",
+      "tags": [
+        "character",
+        "humanoid",
+        "hebrew",
+        "希伯来风格",
+        "bronze_helm",
+        "scale_cuirass",
+        "spear_guard"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "hb_shofar_herald",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3660,
+      "bounds_min": [
+        -0.344,
+        0.0,
+        -0.266
+      ],
+      "bounds_max": [
+        0.5737,
+        2.2265,
+        0.5914
+      ],
+      "encoding": "q16_u8",
+      "description": "希伯来风格人物点云模型：羊角号传令官 (Shofar Herald)",
+      "tags": [
+        "character",
+        "humanoid",
+        "hebrew",
+        "希伯来风格",
+        "headband",
+        "fringed_mantle",
+        "horn_blow"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "hb_torah_scribe",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 4020,
+      "bounds_min": [
+        -0.3282,
+        0.0,
+        -0.2602
+      ],
+      "bounds_max": [
+        0.3436,
+        1.8568,
+        0.3416
+      ],
+      "encoding": "q16_u8",
+      "description": "希伯来风格人物点云模型：律法经文抄写士 (Torah Scribe)",
+      "tags": [
+        "character",
+        "humanoid",
+        "hebrew",
+        "希伯来风格",
+        "tallit_hood",
+        "tallit_robe",
+        "scroll_read"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "hb_wilderness_prophet",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3700,
+      "bounds_min": [
+        -0.3829,
+        0.0,
+        -0.2581
+      ],
+      "bounds_max": [
+        0.5015,
+        1.9771,
+        0.2609
+      ],
+      "encoding": "q16_u8",
+      "description": "希伯来风格人物点云模型：旷野先知 (Wilderness Prophet)",
+      "tags": [
+        "character",
+        "humanoid",
+        "hebrew",
+        "希伯来风格",
+        "wild_hair",
+        "camel_mantle",
+        "prophecy_point"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "hd_sacred_fire_altar_voxel",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 13535,
+      "bounds_min": [
+        -0.52,
+        0.0,
+        -0.52
+      ],
+      "bounds_max": [
+        0.52,
+        1.5851,
+        0.52
+      ],
+      "encoding": "q16_u8",
+      "description": "v6.2 Minecraft级高清无缝圣火祭坛示例（含石台、青铜盆与层跃圣火）",
+      "tags": [
+        "sacred_fire",
+        "hd_voxel",
+        "watertight",
+        "demo"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "hex_energy_shield_dome",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "center",
+      "point_count": 1700,
+      "bounds_min": [
+        -0.8793,
+        -0.2191,
+        -0.8791
+      ],
+      "bounds_max": [
+        0.8793,
+        0.6599,
+        0.8799
+      ],
+      "encoding": "q16_u8",
+      "description": "六边形冰蓝能量护盾与真理晶格穹顶",
+      "tags": [
+        "shield",
+        "dome",
+        "hex",
+        "architecture"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "immortal_tree_canopy",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "harmonic_wave",
+      "pivot": "bottom_center",
+      "point_count": 2000,
+      "bounds_min": [
+        -0.6313,
+        0.0001,
+        -0.643
+      ],
+      "bounds_max": [
+        0.6152,
+        1.1321,
+        0.6145
+      ],
+      "encoding": "q16_u8",
+      "description": "枝繁叶茂的翡翠不朽生命之树与文明之树",
+      "tags": [
+        "tree",
+        "immortal",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "immortal_tree_canopy_hdvox",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_block_levitate",
+      "pivot": "bottom_center",
+      "point_count": 1286,
+      "bounds_min": [
+        -0.275,
+        0.0125,
+        -0.275
+      ],
+      "bounds_max": [
+        0.275,
+        0.7625,
+        0.275
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝不朽圣树冠盖",
+      "tags": [
+        "tree",
+        "cypress",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "in_buddhist_bodhisattva",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3880,
+      "bounds_min": [
+        -0.4543,
+        0.0,
+        -0.2615
+      ],
+      "bounds_max": [
+        0.4571,
+        2.1342,
+        0.335
+      ],
+      "encoding": "q16_u8",
+      "description": "印度风格人物点云模型：印度菩萨圣像 (Indian Bodhisattva)",
+      "tags": [
+        "character",
+        "humanoid",
+        "indian",
+        "印度风格",
+        "bodhisattva_crown",
+        "uttariya_drape",
+        "lotus_mudra"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "in_mughal_emperor",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 4020,
+      "bounds_min": [
+        -0.3635,
+        0.0,
+        -0.2982
+      ],
+      "bounds_max": [
+        0.4281,
+        2.0816,
+        0.3075
+      ],
+      "encoding": "q16_u8",
+      "description": "印度风格人物点云模型：莫卧儿宫廷贵族 (Mughal Royal Courtier)",
+      "tags": [
+        "character",
+        "humanoid",
+        "indian",
+        "印度风格",
+        "mughal_turban",
+        "sherwani_coat",
+        "orb_hold"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "in_rajput_warrior",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 4240,
+      "bounds_min": [
+        -0.6545,
+        0.0,
+        -0.2958
+      ],
+      "bounds_max": [
+        0.7488,
+        2.1743,
+        0.3172
+      ],
+      "encoding": "q16_u8",
+      "description": "印度风格人物点云模型：拉杰普特武士 (Rajput Warrior)",
+      "tags": [
+        "character",
+        "humanoid",
+        "indian",
+        "印度风格",
+        "rajput_pagri",
+        "flared_jama",
+        "sword_shield"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "in_sitar_musician",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3650,
+      "bounds_min": [
+        -0.3749,
+        0.0,
+        -0.3042
+      ],
+      "bounds_max": [
+        0.3722,
+        1.7928,
+        0.3465
+      ],
+      "encoding": "q16_u8",
+      "description": "印度风格人物点云模型：古典西塔琴乐师 (Classical Sitar Musician)",
+      "tags": [
+        "character",
+        "humanoid",
+        "indian",
+        "印度风格",
+        "headband",
+        "kurta_dupatta",
+        "sitar_play"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "in_tantric_yogi",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3794,
+      "bounds_min": [
+        -0.4599,
+        0.0,
+        -0.3565
+      ],
+      "bounds_max": [
+        0.446,
+        1.5458,
+        0.4367
+      ],
+      "encoding": "q16_u8",
+      "description": "印度风格人物点云模型：脉轮冥想瑜伽师 (Tantric Chakra Yogi)",
+      "tags": [
+        "character",
+        "humanoid",
+        "indian",
+        "印度风格",
+        "jata_bun",
+        "lotus_seated",
+        "meditation_lotus"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "in_temple_dancer",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3170,
+      "bounds_min": [
+        -0.5614,
+        0.0,
+        -0.3052
+      ],
+      "bounds_max": [
+        0.5235,
+        1.9981,
+        0.3018
+      ],
+      "encoding": "q16_u8",
+      "description": "印度风格人物点云模型：神庙婆罗多舞者 (Bharatanatyam Dancer)",
+      "tags": [
+        "character",
+        "humanoid",
+        "indian",
+        "印度风格",
+        "temple_crown",
+        "pleated_sari",
+        "tribhanga_dance"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "in_vedic_rishi",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3520,
+      "bounds_min": [
+        -0.467,
+        0.0,
+        -0.2207
+      ],
+      "bounds_max": [
+        0.4206,
+        2.0165,
+        0.3297
+      ],
+      "encoding": "q16_u8",
+      "description": "印度风格人物点云模型：吠陀圣仙苦行者 (Vedic Rishi Sage)",
+      "tags": [
+        "character",
+        "humanoid",
+        "indian",
+        "印度风格",
+        "jata_bun",
+        "dhoti_thread",
+        "priestly_blessing"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "infinite_light_canopy",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "ascend_shimmer",
+      "pivot": "center",
+      "point_count": 1800,
+      "bounds_min": [
+        -1.2437,
+        -0.0029,
+        -1.2458
+      ],
+      "bounds_max": [
+        1.2177,
+        0.4308,
+        1.2331
+      ],
+      "encoding": "q16_u8",
+      "description": "至高无尽光明白金星穹穹顶",
+      "tags": [
+        "light",
+        "canopy",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "judean_temple_arch",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 3600,
+      "bounds_min": [
+        -1.0879,
+        0.0,
+        -0.2399
+      ],
+      "bounds_max": [
+        1.0898,
+        2.4992,
+        0.24
+      ],
+      "encoding": "q16_u8",
+      "description": "圣典与圣殿元素：犹太石砌圣殿圆拱 (Judean Temple Arch)",
+      "tags": [
+        "gnostic",
+        "sacred_elements",
+        "圣典与圣殿元素",
+        "architecture",
+        "judean_temple_arch"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "layered_cosmos_spire",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "solar_precession",
+      "pivot": "bottom_center",
+      "point_count": 3370,
+      "bounds_min": [
+        -1.15,
+        -1.25,
+        -1.1498
+      ],
+      "bounds_max": [
+        1.15,
+        2.2855,
+        1.1498
+      ],
+      "encoding": "q16_u8",
+      "description": "Multi-tier vertical cosmological spire with upper and lower rings (reusable architecture)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z"
+    },
+    {
+      "element_id": "living_diorama_cube",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1800,
+      "bounds_min": [
+        -0.52,
+        0.0,
+        -0.52
+      ],
+      "bounds_max": [
+        0.52,
+        0.62,
+        0.52
+      ],
+      "encoding": "q16_u8",
+      "description": "丰饶立体生态体素微缩世界立方体",
+      "tags": [
+        "diorama",
+        "cube",
+        "static",
+        "terrain"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "luminary_base_deity",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3240,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "q16_u8",
+      "description": "诺斯替发光体共享基础骨架（供四发光体及未来发光神明变体复用）",
+      "tags": [
+        "gnostic",
+        "pleroma_deities",
+        "base_template",
+        "reusable"
+      ],
+      "author": "vibe_v7_3_optimizer",
+      "updated_at": "2026-12-12T12:37:20Z"
+    },
+    {
+      "element_id": "luminary_daveithai",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3630,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "luminary_base_deity",
+      "description": "圆满界太一与诺斯替发光体：第三发光体·达维泰 (Luminary Daveithai)",
+      "tags": [
+        "gnostic",
+        "pleroma_deities",
+        "variant_reuse",
+        "luminary_daveithai"
+      ],
+      "author": "vibe_v7_3_optimizer",
+      "updated_at": "2026-12-12T12:37:20Z",
+      "palette_remap": {
+        "pairs": [
+          [
+            "#F59E0B",
+            "#059669"
+          ],
+          [
+            "#FFFBEB",
+            "#ECFDF5"
+          ]
+        ],
+        "preserve_white": true
+      },
+      "addons": [
+        {
+          "element_id": "addon_daveithai_seed",
+          "offset": [
+            0.0,
+            0.92,
+            0.0
+          ],
+          "scale": 1.0
+        }
+      ]
+    },
+    {
+      "element_id": "luminary_eleleth",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3570,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "luminary_base_deity",
+      "description": "圆满界太一与诺斯替发光体：第四发光体·埃莱莱斯 (Luminary Eleleth)",
+      "tags": [
+        "gnostic",
+        "pleroma_deities",
+        "variant_reuse",
+        "luminary_eleleth"
+      ],
+      "author": "vibe_v7_3_optimizer",
+      "updated_at": "2026-12-12T12:37:20Z",
+      "palette_remap": {
+        "pairs": [
+          [
+            "#F59E0B",
+            "#7C3AED"
+          ],
+          [
+            "#FFFBEB",
+            "#FDE68A"
+          ]
+        ],
+        "preserve_white": true
+      },
+      "addons": [
+        {
+          "element_id": "addon_eleleth_star",
+          "offset": [
+            0.0,
+            1.24,
+            0.0
+          ],
+          "scale": 1.0
+        }
+      ]
+    },
+    {
+      "element_id": "luminary_harmozel",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3640,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "luminary_base_deity",
+      "description": "圆满界太一与诺斯替发光体：第一发光体·哈莫泽尔 (Luminary Harmozel)",
+      "tags": [
+        "gnostic",
+        "pleroma_deities",
+        "variant_reuse",
+        "luminary_harmozel"
+      ],
+      "author": "vibe_v7_3_optimizer",
+      "updated_at": "2026-12-12T12:37:20Z",
+      "addons": [
+        {
+          "element_id": "addon_harmozel_scepter",
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 1.0
+        }
+      ]
+    },
+    {
+      "element_id": "luminary_oroiael",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 3680,
+      "bounds_min": [
+        -0.9197,
+        0.0,
+        -0.3843
+      ],
+      "bounds_max": [
+        0.9194,
+        1.9231,
+        0.3033
+      ],
+      "encoding": "variant_ref",
+      "variant_of": "luminary_base_deity",
+      "description": "圆满界太一与诺斯替发光体：第二发光体·奥罗伊艾尔 (Luminary Oroiael)",
+      "tags": [
+        "gnostic",
+        "pleroma_deities",
+        "variant_reuse",
+        "luminary_oroiael"
+      ],
+      "author": "vibe_v7_3_optimizer",
+      "updated_at": "2026-12-12T12:37:20Z",
+      "palette_remap": {
+        "pairs": [
+          [
+            "#F59E0B",
+            "#0284C7"
+          ],
+          [
+            "#FFFBEB",
+            "#E0F2FE"
+          ]
+        ],
+        "preserve_white": true
+      },
+      "addons": [
+        {
+          "element_id": "addon_oroiael_astrolabe",
+          "offset": [
+            0.0,
+            1.05,
+            0.0
+          ],
+          "scale": 1.0
+        }
+      ]
+    },
+    {
+      "element_id": "luminous_cloud_canopy",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "magnetic_swirl",
+      "pivot": "center",
+      "point_count": 3800,
+      "bounds_min": [
+        -0.7592,
+        -0.2835,
+        -0.6252
+      ],
+      "bounds_max": [
+        0.7592,
+        0.2835,
+        0.6252
+      ],
+      "encoding": "q16_u8",
+      "description": "随耶稣降临缓缓散开的淡蓝发光圣云",
+      "tags": [
+        "judas",
+        "cloud",
+        "sacred",
+        "point_cloud",
+        "gnostic"
+      ],
+      "author": "vibe_v7_judas_seeder",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "me_caliphate_scholar",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3980,
+      "bounds_min": [
+        -0.3779,
+        0.0,
+        -0.2872
+      ],
+      "bounds_max": [
+        0.5349,
+        1.8852,
+        0.3018
+      ],
+      "encoding": "q16_u8",
+      "description": "中东风格人物点云模型：智慧宫天文学者 (House of Wisdom Scholar)",
+      "tags": [
+        "character",
+        "humanoid",
+        "middle_eastern",
+        "中东风格",
+        "turban_large",
+        "wide_kaftan",
+        "astrolabe_gaze"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "me_caravan_merchant",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3930,
+      "bounds_min": [
+        -0.3621,
+        0.0,
+        -0.2565
+      ],
+      "bounds_max": [
+        0.5769,
+        1.8868,
+        0.2913
+      ],
+      "encoding": "q16_u8",
+      "description": "中东风格人物点云模型：丝路驼队商主 (Silk Road Merchant)",
+      "tags": [
+        "character",
+        "humanoid",
+        "middle_eastern",
+        "中东风格",
+        "turban_wide",
+        "fur_mantle",
+        "scales_hold"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "me_desert_nomad",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 4020,
+      "bounds_min": [
+        -0.3619,
+        0.0,
+        -0.2614
+      ],
+      "bounds_max": [
+        0.4015,
+        1.9637,
+        0.2608
+      ],
+      "encoding": "q16_u8",
+      "description": "中东风格人物点云模型：沙漠游牧行者 (Desert Nomad)",
+      "tags": [
+        "character",
+        "humanoid",
+        "middle_eastern",
+        "中东风格",
+        "keffiyeh",
+        "desert_cloak",
+        "staff_stride"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "me_mamluk_warrior",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 4540,
+      "bounds_min": [
+        -0.6596,
+        0.0,
+        -0.2492
+      ],
+      "bounds_max": [
+        0.7481,
+        2.1974,
+        0.3174
+      ],
+      "encoding": "q16_u8",
+      "description": "中东风格人物点云模型：马穆鲁克弯刀武士 (Mamluk Scimitar Warrior)",
+      "tags": [
+        "character",
+        "humanoid",
+        "middle_eastern",
+        "中东风格",
+        "spired_helm",
+        "lamellar_armor",
+        "sword_shield"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "me_palace_dancer",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3500,
+      "bounds_min": [
+        -0.6565,
+        0.0,
+        -0.2853
+      ],
+      "bounds_max": [
+        0.6671,
+        1.9412,
+        0.2899
+      ],
+      "encoding": "q16_u8",
+      "description": "中东风格人物点云模型：宫廷纱幔舞者 (Palace Veil Dancer)",
+      "tags": [
+        "character",
+        "humanoid",
+        "middle_eastern",
+        "中东风格",
+        "crescent_diadem",
+        "harem_veil",
+        "dance_sway"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "me_persian_magi",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3825,
+      "bounds_min": [
+        -0.3592,
+        0.0,
+        -0.2594
+      ],
+      "bounds_max": [
+        0.423,
+        1.9785,
+        0.3073
+      ],
+      "encoding": "q16_u8",
+      "description": "中东风格人物点云模型：波斯祆教祭司 (Persian Magi)",
+      "tags": [
+        "character",
+        "humanoid",
+        "middle_eastern",
+        "中东风格",
+        "persian_tiara",
+        "ceremonial_robe",
+        "censer_hold"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "me_sufi_dervish",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "vortex_spin",
+      "pivot": "bottom_center",
+      "point_count": 3890,
+      "bounds_min": [
+        -0.7515,
+        0.0,
+        -0.7603
+      ],
+      "bounds_max": [
+        0.7606,
+        2.0774,
+        0.7516
+      ],
+      "encoding": "q16_u8",
+      "description": "中东风格人物点云模型：苏菲旋转托钵僧 (Sufi Whirling Dervish)",
+      "tags": [
+        "character",
+        "humanoid",
+        "middle_eastern",
+        "中东风格",
+        "sikke_hat",
+        "whirling_skirt",
+        "whirling_arms"
+      ],
+      "author": "vibe_character_library_v1",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "menog_crystal_landscape",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1900,
+      "bounds_min": [
+        -1.15,
+        0.0,
+        -1.1498
+      ],
+      "bounds_max": [
+        1.1495,
+        0.5301,
+        1.1492
+      ],
+      "encoding": "q16_u8",
+      "description": "灵界水晶山河与翡翠山谷静态地形基底",
+      "tags": [
+        "landscape",
+        "valley",
+        "static",
+        "terrain"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "menorah_seven_lamp",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 3330,
+      "bounds_min": [
+        -0.7913,
+        0.0,
+        -0.3987
+      ],
+      "bounds_max": [
+        0.7912,
+        1.8395,
+        0.3959
+      ],
+      "encoding": "q16_u8",
+      "description": "圣典与圣殿元素：圣殿七枝金灯台 (Seven-Branch Menorah)",
+      "tags": [
+        "gnostic",
+        "sacred_elements",
+        "圣典与圣殿元素",
+        "prop",
+        "menorah_seven_lamp"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "milk_bowl_hdvox",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2175,
+      "bounds_min": [
+        -0.425,
+        0.0125,
+        -0.4
+      ],
+      "bounds_max": [
+        0.425,
+        0.6375,
+        0.4
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝古吉拉特满碗鲜乳与鎏金糖匙",
+      "tags": [
+        "milk",
+        "bowl",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "milk_bowl_voxel",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2430,
+      "bounds_min": [
+        -0.4926,
+        0.0,
+        -0.4656
+      ],
+      "bounds_max": [
+        0.4926,
+        0.68,
+        0.4656
+      ],
+      "encoding": "q16_u8",
+      "description": "古吉拉特满碗鲜乳与鎏金糖匙（“满碗牛奶与一匙白糖”典故）点云器皿",
+      "tags": [
+        "milk",
+        "bowl",
+        "parsi",
+        "prop",
+        "point_cloud",
+        "static"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "mirror_water_plane",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "harmonic_wave",
+      "pivot": "bottom_center",
+      "point_count": 3940,
+      "bounds_min": [
+        -2.3749,
+        -0.0227,
+        -2.3713
+      ],
+      "bounds_max": [
+        2.3853,
+        0.0274,
+        2.3947
+      ],
+      "encoding": "q16_u8",
+      "description": "Tranquil reflective mirror water plane (reusable environment)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z"
+    },
+    {
+      "element_id": "mortal_shell_husk",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "seismic_tremor",
+      "pivot": "bottom_center",
+      "point_count": 3000,
+      "bounds_min": [
+        -0.4118,
+        0.0,
+        -0.4012
+      ],
+      "bounds_max": [
+        0.4118,
+        1.1531,
+        0.4012
+      ],
+      "encoding": "q16_u8",
+      "description": "由执政官捏塑而成的沉重暗灰肉身外壳点云",
+      "tags": [
+        "judas",
+        "husk",
+        "mortal",
+        "shell",
+        "point_cloud"
+      ],
+      "author": "vibe_v7_judas_seeder",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "obsidian_crag_ring",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1800,
+      "bounds_min": [
+        -1.1707,
+        0.0003,
+        -1.1679
+      ],
+      "bounds_max": [
+        1.1735,
+        0.6237,
+        1.1484
+      ],
+      "encoding": "q16_u8",
+      "description": "深渊与荒漠锯齿状黑曜石环形岩脊（静态地形）",
+      "tags": [
+        "crag",
+        "mountain",
+        "static",
+        "terrain"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "obsidian_crag_ring_hdvox",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1876,
+      "bounds_min": [
+        -0.45,
+        0.0125,
+        -0.425
+      ],
+      "bounds_max": [
+        0.45,
+        0.3625,
+        0.425
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝黑曜石断崖石环",
+      "tags": [
+        "crag",
+        "terrain",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "obsidian_pedestal",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1000,
+      "bounds_min": [
+        -0.36,
+        0.0,
+        -0.36
+      ],
+      "bounds_max": [
+        0.36,
+        0.42,
+        0.36
+      ],
+      "encoding": "q16_u8",
+      "description": "黑曜石展台底座（通用静态底座，适配科技/历史/宗教任意展品）",
+      "tags": [
+        "pedestal",
+        "obsidian",
+        "static",
+        "prop"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "obsidian_pedestal_hdvox",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 3090,
+      "bounds_min": [
+        -0.4,
+        0.0125,
+        -0.4
+      ],
+      "bounds_max": [
+        0.4,
+        0.2875,
+        0.4
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝黑曜石鎏金展台底座",
+      "tags": [
+        "pedestal",
+        "obsidian",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "persepolis_column",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2200,
+      "bounds_min": [
+        -0.22,
+        0.0,
+        -0.2
+      ],
+      "bounds_max": [
+        0.22,
+        1.3,
+        0.2
+      ],
+      "encoding": "q16_u8",
+      "description": "波斯波利斯神殿石柱（纯静态建筑元件，可多实例阵列摆放）",
+      "tags": [
+        "column",
+        "pillar",
+        "temple",
+        "static",
+        "architecture"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "persepolis_column_hdvox",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1346,
+      "bounds_min": [
+        -0.2,
+        0.0125,
+        -0.15
+      ],
+      "bounds_max": [
+        0.2,
+        1.1125,
+        0.15
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝波斯波利斯双牛柱头石柱",
+      "tags": [
+        "column",
+        "persepolis",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "persian_courtyard_walls",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1950,
+      "bounds_min": [
+        -0.86,
+        0.0,
+        -0.8
+      ],
+      "bounds_max": [
+        0.86,
+        0.48,
+        0.75
+      ],
+      "encoding": "q16_u8",
+      "description": "波斯传统雕花中庭宅院与中央水池（静态建筑）",
+      "tags": [
+        "courtyard",
+        "persian",
+        "static",
+        "architecture"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "persian_courtyard_walls_hdvox",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 3494,
+      "bounds_min": [
+        -0.55,
+        0.0125,
+        -0.375
+      ],
+      "bounds_max": [
+        0.55,
+        0.4125,
+        0.375
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝古波斯圣火殿城垣院墙",
+      "tags": [
+        "courtyard",
+        "wall",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "persian_dhow_ship_hdvox",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2847,
+      "bounds_min": [
+        -0.525,
+        0.0125,
+        -0.2
+      ],
+      "bounds_max": [
+        0.525,
+        0.9625,
+        0.2
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝阿拉伯海波斯三角帆古船",
+      "tags": [
+        "dhow",
+        "ship",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "persian_dhow_ship_voxel",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2460,
+      "bounds_min": [
+        -0.7024,
+        0.0,
+        -0.2361
+      ],
+      "bounds_max": [
+        0.7024,
+        1.18,
+        0.2361
+      ],
+      "encoding": "q16_u8",
+      "description": "阿拉伯海波斯传统三角帆木船（Dhow）点云海船",
+      "tags": [
+        "dhow",
+        "ship",
+        "maritime",
+        "prop",
+        "point_cloud",
+        "static"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "persian_inscription_obelisk",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1950,
+      "bounds_min": [
+        -0.1765,
+        0.0,
+        -0.1719
+      ],
+      "bounds_max": [
+        0.1777,
+        1.1798,
+        0.166
+      ],
+      "encoding": "q16_u8",
+      "description": "古波斯鎏金楔形文铭文碑（静态建筑）",
+      "tags": [
+        "obelisk",
+        "static",
+        "architecture"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "persian_inscription_obelisk_hdvox",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1842,
+      "bounds_min": [
+        -0.2,
+        0.0125,
+        -0.2
+      ],
+      "bounds_max": [
+        0.2,
+        1.0375,
+        0.2
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝波斯鎏金楔形文方尖碑",
+      "tags": [
+        "obelisk",
+        "stele",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "pleroma_monad_one",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "solar_precession",
+      "pivot": "center",
+      "point_count": 3660,
+      "bounds_min": [
+        -1.175,
+        -1.1662,
+        -0.9198
+      ],
+      "bounds_max": [
+        1.1196,
+        1.1662,
+        0.9163
+      ],
+      "encoding": "q16_u8",
+      "description": "圆满界太一与诺斯替发光体：圆满界太一 (The Pleroma Monad)",
+      "tags": [
+        "gnostic",
+        "pleroma_deities",
+        "圆满界太一与诺斯替发光体",
+        "symbol",
+        "pleroma_monad_one"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "primordial_ox_figure",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 2050,
+      "bounds_min": [
+        -0.36,
+        0.0001,
+        -0.2193
+      ],
+      "bounds_max": [
+        0.54,
+        0.82,
+        0.2196
+      ],
+      "encoding": "q16_u8",
+      "description": "白玉点云原初神牛雕像主体",
+      "tags": [
+        "ox",
+        "gavaevodata",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "radiant_chimera_beast",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 3360,
+      "bounds_min": [
+        -1.1969,
+        0.0001,
+        -0.3997
+      ],
+      "bounds_max": [
+        1.1985,
+        2.006,
+        0.3559
+      ],
+      "encoding": "q16_u8",
+      "description": "Horned and winged luminous chimera creature (reusable creature)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z"
+    },
+    {
+      "element_id": "radiant_solar_sovereign",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "solar_precession",
+      "pivot": "bottom_center",
+      "point_count": 3720,
+      "bounds_min": [
+        -1.38,
+        0.0008,
+        -1.0093
+      ],
+      "bounds_max": [
+        1.38,
+        3.3,
+        1.0093
+      ],
+      "encoding": "q16_u8",
+      "description": "Radiant solar disc sovereign deity (reusable deity)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z"
+    },
+    {
+      "element_id": "razor_bridge_blade",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1300,
+      "bounds_min": [
+        -0.025,
+        0.0,
+        -1.25
+      ],
+      "bounds_max": [
+        0.025,
+        0.28,
+        1.25
+      ],
+      "encoding": "q16_u8",
+      "description": "侧翻收窄如剃刀锋刃的单列赤红断桥（静态建筑）",
+      "tags": [
+        "razor",
+        "bridge",
+        "static",
+        "architecture"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "rock_mic_stand_hdvox",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 738,
+      "bounds_min": [
+        -0.25,
+        0.0125,
+        -0.2
+      ],
+      "bounds_max": [
+        0.25,
+        1.1125,
+        0.2
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝鎏金摇滚立式麦克风架",
+      "tags": [
+        "mic",
+        "rock",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "rock_mic_stand_voxel",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1710,
+      "bounds_min": [
+        -0.2865,
+        0.0,
+        -0.2358
+      ],
+      "bounds_max": [
+        0.2865,
+        1.22,
+        0.2358
+      ],
+      "encoding": "q16_u8",
+      "description": "弗雷迪·默丘里标志性鎏金摇滚立式麦克风架点云道具",
+      "tags": [
+        "mic",
+        "rock",
+        "freddie",
+        "prop",
+        "point_cloud",
+        "static"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "ruby_forbidden_berry",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "heartbeat_pulse",
+      "pivot": "bottom_center",
+      "point_count": 2170,
+      "bounds_min": [
+        -0.5587,
+        0.064,
+        -0.6418
+      ],
+      "bounds_max": [
+        0.62,
+        0.7736,
+        0.6014
+      ],
+      "encoding": "q16_u8",
+      "description": "Glowing ruby-gold enchanted berry on emerald leaves (reusable prop)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z"
+    },
+    {
+      "element_id": "sacred_flame_core",
+      "version": "1.0.0",
+      "category": "fx_fire",
+      "model_type": "point_cloud",
+      "default_motion": "flame_rise",
+      "pivot": "bottom_center",
+      "point_count": 2600,
+      "bounds_min": [
+        -0.1877,
+        0.0005,
+        -0.2128
+      ],
+      "bounds_max": [
+        0.2218,
+        0.9199,
+        0.2056
+      ],
+      "encoding": "q16_u8",
+      "description": "独立圣火核心火舌（仅火焰本身动效，搭配 flame_rise，底座 y=0）",
+      "tags": [
+        "flame",
+        "fire",
+        "dynamic",
+        "fx_fire"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "sacred_flame_core_hdvox",
+      "version": "1.0.0",
+      "category": "fx_fire",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_flame_flicker",
+      "pivot": "bottom_center",
+      "point_count": 588,
+      "bounds_min": [
+        -0.175,
+        0.0125,
+        -0.1625
+      ],
+      "bounds_max": [
+        0.175,
+        0.5875,
+        0.1625
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝分层体素圣火核心",
+      "tags": [
+        "flame",
+        "fire",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "seven_creations_ring",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "vortex_spin",
+      "pivot": "center",
+      "point_count": 2100,
+      "bounds_min": [
+        -1.17,
+        -0.3889,
+        -1.0918
+      ],
+      "bounds_max": [
+        1.0764,
+        0.3659,
+        1.1611
+      ],
+      "encoding": "q16_u8",
+      "description": "七大原初善造与七圣灵七色星座公转环",
+      "tags": [
+        "seven",
+        "mandala",
+        "amesha",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "seven_creations_ring_hdvox",
+      "version": "1.0.0",
+      "category": "symbol",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_turntable_gear",
+      "pivot": "center",
+      "point_count": 686,
+      "bounds_min": [
+        -0.3625,
+        -0.05,
+        -0.375
+      ],
+      "bounds_max": [
+        0.3625,
+        0.05,
+        0.375
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝七大创造星环",
+      "tags": [
+        "seven_creations",
+        "ring",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "shadow_thorn_cluster",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "seismic_tremor",
+      "pivot": "center",
+      "point_count": 1700,
+      "bounds_min": [
+        -0.8819,
+        -0.2493,
+        -0.8766
+      ],
+      "bounds_max": [
+        0.8954,
+        0.4693,
+        0.8762
+      ],
+      "encoding": "q16_u8",
+      "description": "暗红毒刺军团、群魔与天雷尖刺簇",
+      "tags": [
+        "shadow",
+        "thorns",
+        "daeva",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "shadow_thorn_cluster_hdvox",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_quake_shift",
+      "pivot": "bottom_center",
+      "point_count": 1216,
+      "bounds_min": [
+        -0.3375,
+        0.0125,
+        -0.3375
+      ],
+      "bounds_max": [
+        0.3375,
+        0.3375,
+        0.3375
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝暗红荆棘裂隙体素簇",
+      "tags": [
+        "shadow",
+        "thorn",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "silver_coins_stack",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2880,
+      "bounds_min": [
+        -0.418,
+        0.0,
+        -0.2943
+      ],
+      "bounds_max": [
+        0.418,
+        0.2773,
+        0.2943
+      ],
+      "encoding": "q16_u8",
+      "description": "堆叠齐整的古代银币点云，冰冷无情",
+      "tags": [
+        "judas",
+        "silver",
+        "coins",
+        "prop",
+        "static"
+      ],
+      "author": "vibe_v7_judas_seeder",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "sogdian_sarcophagus_hdvox",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 5038,
+      "bounds_min": [
+        -0.475,
+        0.0125,
+        -0.3
+      ],
+      "bounds_max": [
+        0.475,
+        0.8125,
+        0.3
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝粟特殿堂式石椁文物",
+      "tags": [
+        "sogdian",
+        "sarcophagus",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "sogdian_sarcophagus_voxel",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2580,
+      "bounds_min": [
+        -0.565,
+        0.0,
+        -0.3471
+      ],
+      "bounds_max": [
+        0.565,
+        0.95,
+        0.3471
+      ],
+      "encoding": "q16_u8",
+      "description": "北周至隋唐粟特殿堂式石椁/围屏石榻（史君/安伽/虞弘墓）点云文物",
+      "tags": [
+        "sogdian",
+        "sarcophagus",
+        "archaeology",
+        "prop",
+        "point_cloud",
+        "static"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "solar_halo_ring",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "solar_precession",
+      "pivot": "center",
+      "point_count": 1400,
+      "bounds_min": [
+        -0.8317,
+        -0.8271,
+        -0.0599
+      ],
+      "bounds_max": [
+        0.8395,
+        0.8502,
+        0.0553
+      ],
+      "encoding": "q16_u8",
+      "description": "太阳星环光轮（独立天体进动旋转，可悬浮于神明或祭坛后方）",
+      "tags": [
+        "halo",
+        "ring",
+        "solar",
+        "dynamic",
+        "fx_energy"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "solar_halo_ring_hdvox",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_turntable_gear",
+      "pivot": "center",
+      "point_count": 880,
+      "bounds_min": [
+        -0.425,
+        -0.425,
+        -0.025
+      ],
+      "bounds_max": [
+        0.425,
+        0.425,
+        0.025
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝太阳光轮星环",
+      "tags": [
+        "halo",
+        "solar",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "soul_spark_vessel",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "heartbeat_pulse",
+      "pivot": "bottom_center",
+      "point_count": 3440,
+      "bounds_min": [
+        -0.4644,
+        0.0,
+        -0.4823
+      ],
+      "bounds_max": [
+        0.4598,
+        1.6471,
+        0.4679
+      ],
+      "encoding": "q16_u8",
+      "description": "圣典与圣殿元素：尘土容器灵魂光核 (Soul Spark Vessel)",
+      "tags": [
+        "gnostic",
+        "sacred_elements",
+        "圣典与圣殿元素",
+        "fx_energy",
+        "soul_spark_vessel"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "stardust_vortex",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "vortex_spin",
+      "pivot": "center",
+      "point_count": 1500,
+      "bounds_min": [
+        -1.1398,
+        -0.1392,
+        -1.1104
+      ],
+      "bounds_max": [
+        1.0382,
+        0.1688,
+        1.1058
+      ],
+      "encoding": "q16_u8",
+      "description": "三旋臂星尘旋涡（独立宇宙漩涡背景层，搭配 vortex_spin）",
+      "tags": [
+        "vortex",
+        "galaxy",
+        "stardust",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "stardust_vortex_hdvox",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_turntable_gear",
+      "pivot": "center",
+      "point_count": 784,
+      "bounds_min": [
+        -0.3625,
+        -0.025,
+        -0.4
+      ],
+      "bounds_max": [
+        0.3625,
+        0.025,
+        0.4
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝星尘金色旋涡环",
+      "tags": [
+        "stardust",
+        "vortex",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "stone_altar_base",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 3400,
+      "bounds_min": [
+        -0.58,
+        0.0,
+        -0.58
+      ],
+      "bounds_max": [
+        0.58,
+        0.56,
+        0.58
+      ],
+      "encoding": "q16_u8",
+      "description": "阶梯石质祭坛底座（纯静态建筑基底，y=0 贴地，顶部承托面 y=0.56）",
+      "tags": [
+        "altar",
+        "stone",
+        "static",
+        "architecture",
+        "base"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "stone_altar_base_hdvox",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 4298,
+      "bounds_min": [
+        -0.425,
+        0.0125,
+        -0.425
+      ],
+      "bounds_max": [
+        0.425,
+        0.4375,
+        0.425
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝阶梯石质圣火祭坛底座",
+      "tags": [
+        "altar",
+        "stone",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "tang_sabao_seal_hdvox",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 3184,
+      "bounds_min": [
+        -0.3,
+        0.0125,
+        -0.3
+      ],
+      "bounds_max": [
+        0.3,
+        0.8375,
+        0.3
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝盛唐正五品“萨保”青铜官印",
+      "tags": [
+        "sabao",
+        "seal",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "tang_sabao_seal_voxel",
+      "version": "1.0.0",
+      "category": "prop",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2380,
+      "bounds_min": [
+        -0.345,
+        0.0,
+        -0.3444
+      ],
+      "bounds_max": [
+        0.345,
+        0.88,
+        0.3444
+      ],
+      "encoding": "q16_u8",
+      "description": "北朝至盛唐“萨保”正五品鎏金青铜官印点云道具",
+      "tags": [
+        "sabao",
+        "seal",
+        "tang",
+        "prop",
+        "point_cloud",
+        "static"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "temple_floor_grid",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 1200,
+      "bounds_min": [
+        -1.5977,
+        0.0,
+        -1.5949
+      ],
+      "bounds_max": [
+        1.5974,
+        0.0,
+        1.5963
+      ],
+      "encoding": "q16_u8",
+      "description": "全息圣殿地面网格（纯静态地形基底，y=0）",
+      "tags": [
+        "floor",
+        "grid",
+        "terrain",
+        "static"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "temple_floor_grid_hdvox",
+      "version": "1.0.0",
+      "category": "terrain",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2025,
+      "bounds_min": [
+        -0.55,
+        0.0125,
+        -0.55
+      ],
+      "bounds_max": [
+        0.55,
+        0.0125,
+        0.55
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝圣殿棋盘石砖地板",
+      "tags": [
+        "floor",
+        "terrain",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "thirteenth_star_core",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "heartbeat_pulse",
+      "pivot": "center",
+      "point_count": 3170,
+      "bounds_min": [
+        -0.6896,
+        -0.2289,
+        -0.63
+      ],
+      "bounds_max": [
+        0.6896,
+        0.2289,
+        0.63
+      ],
+      "encoding": "q16_u8",
+      "description": "于犹大头顶悄然浮现的靛紫第十三星核",
+      "tags": [
+        "judas",
+        "star",
+        "thirteenth",
+        "daimon",
+        "point_cloud"
+      ],
+      "author": "vibe_v7_judas_seeder",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "twelve_archons_ring",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "vortex_spin",
+      "pivot": "center",
+      "point_count": 2978,
+      "bounds_min": [
+        -0.6504,
+        -0.0553,
+        -0.6588
+      ],
+      "bounds_max": [
+        0.6504,
+        0.0553,
+        0.6588
+      ],
+      "encoding": "q16_u8",
+      "description": "正在合拢补齐第十二位的旋转星环",
+      "tags": [
+        "judas",
+        "archons",
+        "twelve",
+        "zodiac",
+        "ring"
+      ],
+      "author": "vibe_v7_judas_seeder",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "water_cascade_stream",
+      "version": "1.0.0",
+      "category": "fx_fluid",
+      "model_type": "point_cloud",
+      "default_motion": "ribbon_flow",
+      "pivot": "bottom_center",
+      "point_count": 1500,
+      "bounds_min": [
+        -0.569,
+        -0.04,
+        -0.8991
+      ],
+      "bounds_max": [
+        0.5608,
+        0.04,
+        0.8971
+      ],
+      "encoding": "q16_u8",
+      "description": "流动圣河水波带（搭配 ribbon_flow，独立于静态河岸）",
+      "tags": [
+        "water",
+        "river",
+        "fluid",
+        "dynamic"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "water_cascade_stream_hdvox",
+      "version": "1.0.0",
+      "category": "fx_fluid",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_column_ripple",
+      "pivot": "bottom_center",
+      "point_count": 1408,
+      "bounds_min": [
+        -0.45,
+        0.0125,
+        -0.45
+      ],
+      "bounds_max": [
+        0.45,
+        0.0375,
+        0.45
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝圣水阶梯流瀑环",
+      "tags": [
+        "water",
+        "river",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "winged_balance_guardian",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "levitate_orbit",
+      "pivot": "bottom_center",
+      "point_count": 4080,
+      "bounds_min": [
+        -1.648,
+        0.0005,
+        -0.3711
+      ],
+      "bounds_max": [
+        1.649,
+        2.2749,
+        0.5399
+      ],
+      "encoding": "q16_u8",
+      "description": "Symmetrical winged guardian with cosmic scales (reusable deity)",
+      "tags": [],
+      "author": "engine",
+      "updated_at": "2026-12-13T05:02:21Z"
+    },
+    {
+      "element_id": "xian_character_stele_hdvox",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 4066,
+      "bounds_min": [
+        -0.4,
+        0.0125,
+        -0.225
+      ],
+      "bounds_max": [
+        0.4,
+        1.1125,
+        0.225
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝盛唐鎏金汉字“祆”石碑",
+      "tags": [
+        "xian",
+        "stele",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "xian_character_stele_voxel",
+      "version": "1.0.0",
+      "category": "architecture",
+      "model_type": "point_cloud",
+      "default_motion": "static",
+      "pivot": "bottom_center",
+      "point_count": 2770,
+      "bounds_min": [
+        -0.4621,
+        0.0,
+        -0.2675
+      ],
+      "bounds_max": [
+        0.4621,
+        1.22,
+        0.2675
+      ],
+      "encoding": "q16_u8",
+      "description": "盛唐石碑正面鎏金浮雕汉字“祆”（示+天）点云纪念碑",
+      "tags": [
+        "xian",
+        "stele",
+        "tang",
+        "architecture",
+        "point_cloud",
+        "static"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "zarathustra_figure",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "figure_walk_sway",
+      "pivot": "bottom_center",
+      "point_count": 2600,
+      "bounds_min": [
+        -0.7058,
+        0.0,
+        -0.6769
+      ],
+      "bounds_max": [
+        0.7058,
+        1.05,
+        0.6769
+      ],
+      "encoding": "q16_u8",
+      "description": "先知/祭司/行者雕塑级纯点云人物主体",
+      "tags": [
+        "figure",
+        "prophet",
+        "humanoid",
+        "point_cloud"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "zarathustra_figure_hdvox",
+      "version": "1.0.0",
+      "category": "character_part",
+      "model_type": "point_cloud",
+      "default_motion": "voxel_figure_march",
+      "pivot": "bottom_center",
+      "point_count": 1677,
+      "bounds_min": [
+        -0.25,
+        0.0125,
+        -0.125
+      ],
+      "bounds_max": [
+        0.25,
+        0.9625,
+        0.125
+      ],
+      "encoding": "q16_u8",
+      "description": "高清无缝我的世界风格白袍祭司/先知体素人物",
+      "tags": [
+        "figure",
+        "prophet",
+        "hd_voxel",
+        "watertight"
+      ],
+      "author": "engine",
+      "updated_at": "2026-12-12T12:37:21Z"
+    },
+    {
+      "element_id": "zodiac_fate_cage",
+      "version": "1.0.0",
+      "category": "fx_energy",
+      "model_type": "point_cloud",
+      "default_motion": "vortex_spin",
+      "pivot": "center",
+      "point_count": 3150,
+      "bounds_min": [
+        -0.9813,
+        -0.8258,
+        -0.9828
+      ],
+      "bounds_max": [
+        0.9822,
+        0.8258,
+        0.9815
+      ],
+      "encoding": "q16_u8",
+      "description": "圣典与圣殿元素：黄道宿命星轨球笼 (Zodiac Fate Cage)",
+      "tags": [
+        "gnostic",
+        "sacred_elements",
+        "圣典与圣殿元素",
+        "fx_energy",
+        "zodiac_fate_cage"
+      ],
+      "author": "vibe_gnostic_pack_v7_2",
+      "updated_at": "2026-12-12T12:37:21Z"
+    }
+  ]
+}

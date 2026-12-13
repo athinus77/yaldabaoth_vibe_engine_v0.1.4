@@ -1,0 +1,28 @@
+{
+  "element_id": "ahura_mazda_sun_core",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "heartbeat_pulse",
+  "pivot": "center",
+  "point_count": 2200,
+  "bounds_min": [
+    -0.895,
+    -0.9353,
+    -0.3294
+  ],
+  "bounds_max": [
+    0.9234,
+    0.9057,
+    0.3358
+  ],
+  "encoding": "q16_u8",
+  "description": "阿胡拉·马兹达十二芒至高太阳光核",
+  "tags": [
+    "sun",
+    "mazda",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

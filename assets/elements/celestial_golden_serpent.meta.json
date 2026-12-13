@@ -1,0 +1,41 @@
+{
+  "element_id": "celestial_golden_serpent",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 5240,
+  "bounds_min": [
+    -0.9793,
+    -0.1055,
+    -0.7237
+  ],
+  "bounds_max": [
+    1.0136,
+    2.1624,
+    1.0566
+  ],
+  "encoding": "variant_ref",
+  "variant_of": "abyssal_crimson_serpent",
+  "description": "Radiant golden celestial serpent (zero-.npz variant of abyssal_crimson_serpent)",
+  "tags": [],
+  "author": "engine",
+  "updated_at": "2026-12-13T05:02:21Z",
+  "palette_remap": {
+    "target_hex": "#FFF2C6",
+    "strength": 0.85,
+    "bright_scale": 1.35
+  },
+  "addons": [
+    {
+      "element_id": "solar_halo_ring",
+      "pos": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "scale": 0.42
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "element_id": "milk_bowl_voxel",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2430,
+  "bounds_min": [
+    -0.4926,
+    0.0,
+    -0.4656
+  ],
+  "bounds_max": [
+    0.4926,
+    0.68,
+    0.4656
+  ],
+  "encoding": "q16_u8",
+  "description": "古吉拉特满碗鲜乳与鎏金糖匙（“满碗牛奶与一匙白糖”典故）点云器皿",
+  "tags": [
+    "milk",
+    "bowl",
+    "parsi",
+    "prop",
+    "point_cloud",
+    "static"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

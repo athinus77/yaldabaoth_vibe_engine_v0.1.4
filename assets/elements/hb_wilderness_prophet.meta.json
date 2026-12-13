@@ -1,0 +1,32 @@
+{
+  "element_id": "hb_wilderness_prophet",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3700,
+  "bounds_min": [
+    -0.3829,
+    0.0,
+    -0.2581
+  ],
+  "bounds_max": [
+    0.5015,
+    1.9771,
+    0.2609
+  ],
+  "encoding": "q16_u8",
+  "description": "希伯来风格人物点云模型：旷野先知 (Wilderness Prophet)",
+  "tags": [
+    "character",
+    "humanoid",
+    "hebrew",
+    "希伯来风格",
+    "wild_hair",
+    "camel_mantle",
+    "prophecy_point"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

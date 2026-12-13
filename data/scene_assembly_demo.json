@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "分层独立建模与独立动效示例（第一幕·圣火祭坛）",
+    "fps": 24,
+    "width": 1280,
+    "height": 720,
+    "bpm": 80.0,
+    "offsetSec": 0.0,
+    "bgmFile": "music/bgm.mp3",
+    "autoDetectBeats": false
+  },
+  "scenes": [
+    {
+      "id": "demo_composable_sacred_altar",
+      "sceneNum": 1,
+      "act": "第一幕 · 分层独立动效示例",
+      "beats": 9,
+      "origBeats": 9,
+      "buildEndBeat": 9.0,
+      "headline": "圣火祭坛：石台纹丝不动，唯圣火与火星跃动",
+      "subline": "4 个可复用独立元素装配：石台[static] + 火盆[static] + 圣火[flame_rise] + 火星[ascend_shimmer]",
+      "highlight": "动静分离",
+      "accent": "#F59E0B",
+      "transition": "平滑叠化",
+      "camera": "深空俯冲环绕",
+      "visual_type": "point_cloud",
+      "visual_params": {
+        "point_cloud": {
+          "pointSize": 4.0,
+          "feather": 2.0,
+          "glow": 0.4,
+          "transitionType": "flythrough",
+          "yawFrom": -28.0,
+          "yawTo": 24.0,
+          "pitchFrom": 16.0,
+          "pitchTo": 8.0,
+          "camDistFrom": 3.55,
+          "camDistTo": 2.45,
+          "layers": [
+            {
+              "layer_id": "floor_grid",
+              "element_id": "temple_floor_grid",
+              "motion": "static",
+              "transform": { "pos": [0.0, -0.62, 0.0], "rot_deg": [0, 0, 0], "scale": 1.0 }
+            },
+            {
+              "layer_id": "base_altar",
+              "element_id": "stone_altar_base",
+              "motion": "static",
+              "transform": { "pos": [0.0, -0.62, 0.0], "rot_deg": [0, 0, 0], "scale": 1.0 }
+            },
+            {
+              "layer_id": "bronze_bowl",
+              "element_id": "bronze_fire_bowl",
+              "motion": "static",
+              "transform": { "pos": [0.0, -0.06, 0.0], "rot_deg": [0, 0, 0], "scale": 1.0 }
+            },
+            {
+              "layer_id": "sacred_flame",
+              "element_id": "sacred_flame_core",
+              "motion": "flame_rise",
+              "motionStrength": 1.2,
+              "motionSpeed": 1.15,
+              "transform": { "pos": [0.0, 0.14, 0.0], "rot_deg": [0, 0, 0], "scale": 1.05 }
+            },
+            {
+              "layer_id": "embers_fx",
+              "element_id": "floating_embers",
+              "motion": "ascend_shimmer",
+              "motionStrength": 1.05,
+              "transform": { "pos": [0.0, 0.10, 0.0], "rot_deg": [0, 0, 0], "scale": 1.0 }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

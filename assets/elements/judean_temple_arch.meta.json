@@ -1,0 +1,30 @@
+{
+  "element_id": "judean_temple_arch",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 3600,
+  "bounds_min": [
+    -1.0879,
+    0.0,
+    -0.2399
+  ],
+  "bounds_max": [
+    1.0898,
+    2.4992,
+    0.24
+  ],
+  "encoding": "q16_u8",
+  "description": "圣典与圣殿元素：犹太石砌圣殿圆拱 (Judean Temple Arch)",
+  "tags": [
+    "gnostic",
+    "sacred_elements",
+    "圣典与圣殿元素",
+    "architecture",
+    "judean_temple_arch"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

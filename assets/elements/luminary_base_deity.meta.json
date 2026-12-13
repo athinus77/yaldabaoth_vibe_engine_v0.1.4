@@ -1,0 +1,29 @@
+{
+  "element_id": "luminary_base_deity",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 3240,
+  "bounds_min": [
+    -0.9197,
+    0.0,
+    -0.3843
+  ],
+  "bounds_max": [
+    0.9194,
+    1.9231,
+    0.3033
+  ],
+  "encoding": "q16_u8",
+  "description": "诺斯替发光体共享基础骨架（供四发光体及未来发光神明变体复用）",
+  "tags": [
+    "gnostic",
+    "pleroma_deities",
+    "base_template",
+    "reusable"
+  ],
+  "author": "vibe_v7_3_optimizer",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

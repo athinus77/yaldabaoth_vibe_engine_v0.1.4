@@ -1,0 +1,28 @@
+{
+  "element_id": "primordial_ox_figure",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 2050,
+  "bounds_min": [
+    -0.36,
+    0.0001,
+    -0.2193
+  ],
+  "bounds_max": [
+    0.54,
+    0.82,
+    0.2196
+  ],
+  "encoding": "q16_u8",
+  "description": "白玉点云原初神牛雕像主体",
+  "tags": [
+    "ox",
+    "gavaevodata",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

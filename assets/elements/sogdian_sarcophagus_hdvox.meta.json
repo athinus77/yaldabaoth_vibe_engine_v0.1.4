@@ -1,0 +1,29 @@
+{
+  "element_id": "sogdian_sarcophagus_hdvox",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 5038,
+  "bounds_min": [
+    -0.475,
+    0.0125,
+    -0.3
+  ],
+  "bounds_max": [
+    0.475,
+    0.8125,
+    0.3
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝粟特殿堂式石椁文物",
+  "tags": [
+    "sogdian",
+    "sarcophagus",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

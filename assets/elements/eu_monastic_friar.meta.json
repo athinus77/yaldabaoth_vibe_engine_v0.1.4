@@ -1,0 +1,32 @@
+{
+  "element_id": "eu_monastic_friar",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3590,
+  "bounds_min": [
+    -0.4096,
+    0.0,
+    -0.2592
+  ],
+  "bounds_max": [
+    0.4047,
+    1.8547,
+    0.2849
+  ],
+  "encoding": "q16_u8",
+  "description": "欧洲风格人物点云模型：修道院修士 (Monastic Friar)",
+  "tags": [
+    "character",
+    "humanoid",
+    "european",
+    "欧洲风格",
+    "monk_cowl",
+    "monastic_robe",
+    "lantern_codex"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

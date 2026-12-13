@@ -1,0 +1,28 @@
+{
+  "element_id": "cosmic_scales_beam",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "center",
+  "point_count": 1500,
+  "bounds_min": [
+    -0.9393,
+    -0.1796,
+    -0.2187
+  ],
+  "bounds_max": [
+    0.9393,
+    0.255,
+    0.2169
+  ],
+  "encoding": "q16_u8",
+  "description": "宇宙正义与善恶天平横梁及双托盘",
+  "tags": [
+    "scales",
+    "justice",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

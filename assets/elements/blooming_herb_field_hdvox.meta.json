@@ -1,0 +1,29 @@
+{
+  "element_id": "blooming_herb_field_hdvox",
+  "version": "1.0.0",
+  "category": "fx_fluid",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_piston_build",
+  "pivot": "bottom_center",
+  "point_count": 748,
+  "bounds_min": [
+    -0.3625,
+    0.0125,
+    -0.3625
+  ],
+  "bounds_max": [
+    0.3625,
+    0.1125,
+    0.3625
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝生机草木体素丛",
+  "tags": [
+    "herbs",
+    "garden",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

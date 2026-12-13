@@ -1,0 +1,29 @@
+{
+  "element_id": "menog_crystal_landscape",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1900,
+  "bounds_min": [
+    -1.15,
+    0.0,
+    -1.1498
+  ],
+  "bounds_max": [
+    1.1495,
+    0.5301,
+    1.1492
+  ],
+  "encoding": "q16_u8",
+  "description": "灵界水晶山河与翡翠山谷静态地形基底",
+  "tags": [
+    "landscape",
+    "valley",
+    "static",
+    "terrain"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

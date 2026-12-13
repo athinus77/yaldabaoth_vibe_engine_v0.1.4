@@ -1,0 +1,30 @@
+{
+  "element_id": "soul_spark_vessel",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "heartbeat_pulse",
+  "pivot": "bottom_center",
+  "point_count": 3440,
+  "bounds_min": [
+    -0.4644,
+    0.0,
+    -0.4823
+  ],
+  "bounds_max": [
+    0.4598,
+    1.6471,
+    0.4679
+  ],
+  "encoding": "q16_u8",
+  "description": "圣典与圣殿元素：尘土容器灵魂光核 (Soul Spark Vessel)",
+  "tags": [
+    "gnostic",
+    "sacred_elements",
+    "圣典与圣殿元素",
+    "fx_energy",
+    "soul_spark_vessel"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

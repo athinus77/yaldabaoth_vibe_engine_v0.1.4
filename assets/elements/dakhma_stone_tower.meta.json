@@ -1,0 +1,29 @@
+{
+  "element_id": "dakhma_stone_tower",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1850,
+  "bounds_min": [
+    -0.72,
+    0.0005,
+    -0.72
+  ],
+  "bounds_max": [
+    0.72,
+    0.4396,
+    0.72
+  ],
+  "encoding": "q16_u8",
+  "description": "三层同心圆露天砂岩寂静塔本体（静态建筑）",
+  "tags": [
+    "dakhma",
+    "tower",
+    "static",
+    "architecture"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

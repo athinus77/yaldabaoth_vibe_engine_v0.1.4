@@ -1,0 +1,29 @@
+{
+  "element_id": "getig_voxel_planet",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "center",
+  "point_count": 2100,
+  "bounds_min": [
+    -0.6198,
+    -0.6197,
+    -0.6191
+  ],
+  "bounds_max": [
+    0.62,
+    0.6188,
+    0.6197
+  ],
+  "encoding": "q16_u8",
+  "description": "物质创世翡翠山河与海洋星球主体",
+  "tags": [
+    "planet",
+    "getig",
+    "static",
+    "terrain"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

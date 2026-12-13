@@ -1,0 +1,31 @@
+{
+  "element_id": "tang_sabao_seal_voxel",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2380,
+  "bounds_min": [
+    -0.345,
+    0.0,
+    -0.3444
+  ],
+  "bounds_max": [
+    0.345,
+    0.88,
+    0.3444
+  ],
+  "encoding": "q16_u8",
+  "description": "北朝至盛唐“萨保”正五品鎏金青铜官印点云道具",
+  "tags": [
+    "sabao",
+    "seal",
+    "tang",
+    "prop",
+    "point_cloud",
+    "static"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

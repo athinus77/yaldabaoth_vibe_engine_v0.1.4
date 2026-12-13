@@ -1,0 +1,30 @@
+{
+  "element_id": "mortal_shell_husk",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "seismic_tremor",
+  "pivot": "bottom_center",
+  "point_count": 3000,
+  "bounds_min": [
+    -0.4118,
+    0.0,
+    -0.4012
+  ],
+  "bounds_max": [
+    0.4118,
+    1.1531,
+    0.4012
+  ],
+  "encoding": "q16_u8",
+  "description": "由执政官捏塑而成的沉重暗灰肉身外壳点云",
+  "tags": [
+    "judas",
+    "husk",
+    "mortal",
+    "shell",
+    "point_cloud"
+  ],
+  "author": "vibe_v7_judas_seeder",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

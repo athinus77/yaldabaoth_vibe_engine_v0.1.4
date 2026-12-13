@@ -1,0 +1,29 @@
+{
+  "element_id": "ctesiphon_giant_arch_hdvox",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 7418,
+  "bounds_min": [
+    -0.65,
+    0.0125,
+    -0.275
+  ],
+  "bounds_max": [
+    0.65,
+    1.0375,
+    0.275
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝萨珊泰西封单跨抛物线巨拱",
+  "tags": [
+    "ctesiphon",
+    "arch",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

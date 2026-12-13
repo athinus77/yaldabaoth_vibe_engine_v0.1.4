@@ -1,0 +1,30 @@
+{
+  "element_id": "aeon_barbelo_mother",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 3480,
+  "bounds_min": [
+    -0.7344,
+    0.0,
+    -0.3222
+  ],
+  "bounds_max": [
+    0.7229,
+    1.9948,
+    0.3111
+  ],
+  "encoding": "q16_u8",
+  "description": "圆满界太一与诺斯替发光体：巴贝罗·圣母元灵 (Barbelo First Thought)",
+  "tags": [
+    "gnostic",
+    "pleroma_deities",
+    "圆满界太一与诺斯替发光体",
+    "character_part",
+    "aeon_barbelo_mother"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

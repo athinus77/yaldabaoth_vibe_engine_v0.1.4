@@ -1,0 +1,30 @@
+{
+  "element_id": "silver_coins_stack",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2880,
+  "bounds_min": [
+    -0.418,
+    0.0,
+    -0.2943
+  ],
+  "bounds_max": [
+    0.418,
+    0.2773,
+    0.2943
+  ],
+  "encoding": "q16_u8",
+  "description": "堆叠齐整的古代银币点云，冰冷无情",
+  "tags": [
+    "judas",
+    "silver",
+    "coins",
+    "prop",
+    "static"
+  ],
+  "author": "vibe_v7_judas_seeder",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

@@ -1,0 +1,30 @@
+{
+  "element_id": "eucharist_chalice_bread",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 3220,
+  "bounds_min": [
+    -0.5655,
+    0.0,
+    -0.3323
+  ],
+  "bounds_max": [
+    0.7312,
+    1.0471,
+    0.4139
+  ],
+  "encoding": "q16_u8",
+  "description": "圣典与圣殿元素：圣餐圣杯与无酵饼 (Eucharist Chalice & Bread)",
+  "tags": [
+    "gnostic",
+    "sacred_elements",
+    "圣典与圣殿元素",
+    "prop",
+    "eucharist_chalice_bread"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

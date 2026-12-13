@@ -1,0 +1,30 @@
+{
+  "element_id": "archon_adonin_ape",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3050,
+  "bounds_min": [
+    -0.6208,
+    0.0,
+    -0.6227
+  ],
+  "bounds_max": [
+    0.627,
+    1.8047,
+    0.6243
+  ],
+  "encoding": "q16_u8",
+  "description": "七执政官 · Seven Archons：阿多宁·猿首 (Adonin (Ape-Faced))",
+  "tags": [
+    "gnostic",
+    "seven_archons",
+    "七执政官 · Seven Archons",
+    "character_part",
+    "archon_adonin_ape"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

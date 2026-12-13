@@ -1,0 +1,32 @@
+{
+  "element_id": "me_caravan_merchant",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3930,
+  "bounds_min": [
+    -0.3621,
+    0.0,
+    -0.2565
+  ],
+  "bounds_max": [
+    0.5769,
+    1.8868,
+    0.2913
+  ],
+  "encoding": "q16_u8",
+  "description": "中东风格人物点云模型：丝路驼队商主 (Silk Road Merchant)",
+  "tags": [
+    "character",
+    "humanoid",
+    "middle_eastern",
+    "中东风格",
+    "turban_wide",
+    "fur_mantle",
+    "scales_hold"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

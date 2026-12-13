@@ -1,0 +1,29 @@
+{
+  "element_id": "armaiti_terraced_island",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1680,
+  "bounds_min": [
+    -0.9475,
+    0.0,
+    -0.9494
+  ],
+  "bounds_max": [
+    0.9476,
+    0.55,
+    0.9487
+  ],
+  "encoding": "q16_u8",
+  "description": "层叠沃土梯田与永恒乐园浮岛（静态地形）",
+  "tags": [
+    "terrace",
+    "earth",
+    "static",
+    "terrain"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

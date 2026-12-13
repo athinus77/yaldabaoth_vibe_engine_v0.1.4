@@ -1,0 +1,32 @@
+{
+  "element_id": "hb_essene_mystic",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 3760,
+  "bounds_min": [
+    -0.3615,
+    0.0,
+    -0.2591
+  ],
+  "bounds_max": [
+    0.4374,
+    1.8527,
+    0.2783
+  ],
+  "encoding": "q16_u8",
+  "description": "希伯来风格人物点云模型：艾赛尼苦修隐士 (Essene Mystic)",
+  "tags": [
+    "character",
+    "humanoid",
+    "hebrew",
+    "希伯来风格",
+    "white_hood",
+    "ascetic_robe",
+    "lamp_hold"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

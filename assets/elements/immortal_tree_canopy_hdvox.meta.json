@@ -1,0 +1,29 @@
+{
+  "element_id": "immortal_tree_canopy_hdvox",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_block_levitate",
+  "pivot": "bottom_center",
+  "point_count": 1286,
+  "bounds_min": [
+    -0.275,
+    0.0125,
+    -0.275
+  ],
+  "bounds_max": [
+    0.275,
+    0.7625,
+    0.275
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝不朽圣树冠盖",
+  "tags": [
+    "tree",
+    "cypress",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

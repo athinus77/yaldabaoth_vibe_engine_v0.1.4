@@ -1,0 +1,29 @@
+{
+  "element_id": "faravahar_wings_hdvox",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_wing_articulate",
+  "pivot": "center",
+  "point_count": 968,
+  "bounds_min": [
+    -0.6,
+    -0.1375,
+    -0.025
+  ],
+  "bounds_max": [
+    0.6,
+    0.1375,
+    0.025
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝法拉瓦哈三层羽翼",
+  "tags": [
+    "faravahar",
+    "wings",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

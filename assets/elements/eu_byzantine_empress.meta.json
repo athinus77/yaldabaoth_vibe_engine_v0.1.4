@@ -1,0 +1,32 @@
+{
+  "element_id": "eu_byzantine_empress",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3840,
+  "bounds_min": [
+    -0.3762,
+    0.0,
+    -0.2579
+  ],
+  "bounds_max": [
+    0.4294,
+    2.0531,
+    0.3075
+  ],
+  "encoding": "q16_u8",
+  "description": "欧洲风格人物点云模型：拜占庭皇室圣像 (Byzantine Imperial Noble)",
+  "tags": [
+    "character",
+    "humanoid",
+    "european",
+    "欧洲风格",
+    "byzantine_crown",
+    "imperial_loros",
+    "orb_hold"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

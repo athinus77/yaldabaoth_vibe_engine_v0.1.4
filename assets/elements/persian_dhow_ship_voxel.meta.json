@@ -1,0 +1,31 @@
+{
+  "element_id": "persian_dhow_ship_voxel",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2460,
+  "bounds_min": [
+    -0.7024,
+    0.0,
+    -0.2361
+  ],
+  "bounds_max": [
+    0.7024,
+    1.18,
+    0.2361
+  ],
+  "encoding": "q16_u8",
+  "description": "阿拉伯海波斯传统三角帆木船（Dhow）点云海船",
+  "tags": [
+    "dhow",
+    "ship",
+    "maritime",
+    "prop",
+    "point_cloud",
+    "static"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

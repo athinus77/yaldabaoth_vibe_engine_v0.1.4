@@ -1,0 +1,32 @@
+{
+  "element_id": "ea_chan_monk",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3360,
+  "bounds_min": [
+    -0.3631,
+    0.0,
+    -0.2561
+  ],
+  "bounds_max": [
+    0.4823,
+    2.1247,
+    0.2734
+  ],
+  "encoding": "q16_u8",
+  "description": "东亚风格人物点云模型：禅宗行脚僧 (Chan Zen Monk)",
+  "tags": [
+    "character",
+    "humanoid",
+    "east_asian",
+    "东亚风格",
+    "shaved_head",
+    "kasaya_robe",
+    "staff_stride"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

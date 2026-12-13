@@ -1,0 +1,32 @@
+{
+  "element_id": "me_mamluk_warrior",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 4540,
+  "bounds_min": [
+    -0.6596,
+    0.0,
+    -0.2492
+  ],
+  "bounds_max": [
+    0.7481,
+    2.1974,
+    0.3174
+  ],
+  "encoding": "q16_u8",
+  "description": "中东风格人物点云模型：马穆鲁克弯刀武士 (Mamluk Scimitar Warrior)",
+  "tags": [
+    "character",
+    "humanoid",
+    "middle_eastern",
+    "中东风格",
+    "spired_helm",
+    "lamellar_armor",
+    "sword_shield"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

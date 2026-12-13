@@ -1,0 +1,30 @@
+{
+  "actions": {
+    "move_forward": ["W", "UP"],
+    "move_backward": ["S", "DOWN"],
+    "move_left": ["A", "LEFT"],
+    "move_right": ["D", "RIGHT"],
+    "jump": ["SPACE"],
+    "sprint": ["LEFT_SHIFT", "RIGHT_SHIFT"],
+    "interact": ["E"],
+    "rotate_left": ["Q"],
+    "rotate_right": ["E"],
+    "record_keyframe": ["K"],
+    "toggle_pause": ["ESCAPE"],
+    "toggle_mode": ["F5"],
+    "quick_save": ["F6"],
+    "quick_load": ["F7"],
+    "toggle_colliders": ["F8"],
+    "record_video": ["F9"],
+    "toggle_inspector": ["F12"],
+    "style_1": ["1"],
+    "style_2": ["2"],
+    "style_3": ["3"],
+    "style_4": ["4"],
+    "style_5": ["5"],
+    "ctrl_1": ["F1"],
+    "ctrl_2": ["F2"],
+    "ctrl_3": ["F3"],
+    "ctrl_4": ["F4"]
+  }
+}

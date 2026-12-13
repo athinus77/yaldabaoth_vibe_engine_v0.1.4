@@ -1,0 +1,32 @@
+{
+  "element_id": "ea_tang_scholar",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3660,
+  "bounds_min": [
+    -0.3707,
+    0.0,
+    -0.2946
+  ],
+  "bounds_max": [
+    0.5538,
+    1.8484,
+    0.2964
+  ],
+  "encoding": "q16_u8",
+  "description": "东亚风格人物点云模型：盛唐文士 (Tang Dynasty Scholar)",
+  "tags": [
+    "character",
+    "humanoid",
+    "east_asian",
+    "东亚风格",
+    "futou_cap",
+    "yuanlingpao",
+    "fan_poise"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

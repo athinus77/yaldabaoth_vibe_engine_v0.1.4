@@ -1,0 +1,29 @@
+{
+  "element_id": "behistun_cliff_hdvox",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 6485,
+  "bounds_min": [
+    -0.6,
+    0.0125,
+    -0.3
+  ],
+  "bounds_max": [
+    0.6,
+    1.0625,
+    0.3
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝贝希斯敦三语铭文绝壁崖体",
+  "tags": [
+    "behistun",
+    "cliff",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

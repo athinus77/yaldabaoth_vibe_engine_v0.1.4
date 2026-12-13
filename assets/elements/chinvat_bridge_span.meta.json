@@ -1,0 +1,29 @@
+{
+  "element_id": "chinvat_bridge_span",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2000,
+  "bounds_min": [
+    -0.37,
+    0.0,
+    -1.25
+  ],
+  "bounds_max": [
+    0.37,
+    0.24,
+    1.25
+  ],
+  "encoding": "q16_u8",
+  "description": "横跨无底深渊的青金钦瓦特清算长桥（静态建筑）",
+  "tags": [
+    "bridge",
+    "chinvat",
+    "static",
+    "architecture"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

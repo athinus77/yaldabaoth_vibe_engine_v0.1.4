@@ -1,0 +1,30 @@
+{
+  "element_id": "menorah_seven_lamp",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 3330,
+  "bounds_min": [
+    -0.7913,
+    0.0,
+    -0.3987
+  ],
+  "bounds_max": [
+    0.7912,
+    1.8395,
+    0.3959
+  ],
+  "encoding": "q16_u8",
+  "description": "圣典与圣殿元素：圣殿七枝金灯台 (Seven-Branch Menorah)",
+  "tags": [
+    "gnostic",
+    "sacred_elements",
+    "圣典与圣殿元素",
+    "prop",
+    "menorah_seven_lamp"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

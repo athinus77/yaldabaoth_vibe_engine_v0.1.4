@@ -1,0 +1,32 @@
+{
+  "element_id": "eu_renaissance_alchemist",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3650,
+  "bounds_min": [
+    -0.3879,
+    0.0,
+    -0.2969
+  ],
+  "bounds_max": [
+    0.4278,
+    1.843,
+    0.3086
+  ],
+  "encoding": "q16_u8",
+  "description": "欧洲风格人物点云模型：文艺复兴炼金术士 (Renaissance Alchemist)",
+  "tags": [
+    "character",
+    "humanoid",
+    "european",
+    "欧洲风格",
+    "velvet_beret",
+    "scholar_gown",
+    "flask_raise"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

@@ -1,0 +1,29 @@
+{
+  "element_id": "astrolabe_dial_base",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1500,
+  "bounds_min": [
+    -1.0181,
+    0.0001,
+    -1.0134
+  ],
+  "bounds_max": [
+    1.013,
+    0.05,
+    1.0187
+  ],
+  "encoding": "q16_u8",
+  "description": "四象限/六季节宇宙星盘静态刻度基盘",
+  "tags": [
+    "astrolabe",
+    "clock",
+    "static",
+    "prop"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

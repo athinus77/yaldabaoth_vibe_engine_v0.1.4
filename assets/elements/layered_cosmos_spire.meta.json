@@ -1,0 +1,24 @@
+{
+  "element_id": "layered_cosmos_spire",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "solar_precession",
+  "pivot": "bottom_center",
+  "point_count": 3370,
+  "bounds_min": [
+    -1.15,
+    -1.25,
+    -1.1498
+  ],
+  "bounds_max": [
+    1.15,
+    2.2855,
+    1.1498
+  ],
+  "encoding": "q16_u8",
+  "description": "Multi-tier vertical cosmological spire with upper and lower rings (reusable architecture)",
+  "tags": [],
+  "author": "engine",
+  "updated_at": "2026-12-13T05:02:21Z"
+}

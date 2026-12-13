@@ -1,0 +1,29 @@
+{
+  "element_id": "sacred_flame_core_hdvox",
+  "version": "1.0.0",
+  "category": "fx_fire",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_flame_flicker",
+  "pivot": "bottom_center",
+  "point_count": 588,
+  "bounds_min": [
+    -0.175,
+    0.0125,
+    -0.1625
+  ],
+  "bounds_max": [
+    0.175,
+    0.5875,
+    0.1625
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝分层体素圣火核心",
+  "tags": [
+    "flame",
+    "fire",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

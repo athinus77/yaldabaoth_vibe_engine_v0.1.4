@@ -1,0 +1,30 @@
+{
+  "element_id": "archon_sabbataios_flame",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "flame_rise",
+  "pivot": "bottom_center",
+  "point_count": 2980,
+  "bounds_min": [
+    -0.5204,
+    0.0,
+    -0.2262
+  ],
+  "bounds_max": [
+    0.5155,
+    2.2419,
+    0.2229
+  ],
+  "encoding": "q16_u8",
+  "description": "七执政官 · Seven Archons：萨巴泰奥斯·烈焰面 (Sabbataios (Flaming Face))",
+  "tags": [
+    "gnostic",
+    "seven_archons",
+    "七执政官 · Seven Archons",
+    "character_part",
+    "archon_sabbataios_flame"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

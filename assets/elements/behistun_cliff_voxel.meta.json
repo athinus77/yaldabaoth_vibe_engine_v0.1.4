@@ -1,0 +1,30 @@
+{
+  "element_id": "behistun_cliff_voxel",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 2800,
+  "bounds_min": [
+    -0.7363,
+    0.0,
+    -0.3629
+  ],
+  "bounds_max": [
+    0.7363,
+    1.18,
+    0.3605
+  ],
+  "encoding": "q16_u8",
+  "description": "贝希斯敦三语铭文绝壁点云崖体（含鎏金楔形文浮雕面）",
+  "tags": [
+    "behistun",
+    "cliff",
+    "terrain",
+    "point_cloud",
+    "static"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

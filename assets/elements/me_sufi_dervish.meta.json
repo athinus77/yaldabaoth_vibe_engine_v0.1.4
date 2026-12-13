@@ -1,0 +1,32 @@
+{
+  "element_id": "me_sufi_dervish",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "vortex_spin",
+  "pivot": "bottom_center",
+  "point_count": 3890,
+  "bounds_min": [
+    -0.7515,
+    0.0,
+    -0.7603
+  ],
+  "bounds_max": [
+    0.7606,
+    2.0774,
+    0.7516
+  ],
+  "encoding": "q16_u8",
+  "description": "中东风格人物点云模型：苏菲旋转托钵僧 (Sufi Whirling Dervish)",
+  "tags": [
+    "character",
+    "humanoid",
+    "middle_eastern",
+    "中东风格",
+    "sikke_hat",
+    "whirling_skirt",
+    "whirling_arms"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

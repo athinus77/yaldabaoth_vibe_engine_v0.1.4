@@ -1,0 +1,30 @@
+{
+  "element_id": "archon_astaphaios_hyena",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3115,
+  "bounds_min": [
+    -0.5148,
+    0.0,
+    -0.314
+  ],
+  "bounds_max": [
+    0.6796,
+    2.1541,
+    0.2942
+  ],
+  "encoding": "q16_u8",
+  "description": "七执政官 · Seven Archons：阿斯塔菲奥斯·鬣狗首 (Astaphaios (Hyena-Faced))",
+  "tags": [
+    "gnostic",
+    "seven_archons",
+    "七执政官 · Seven Archons",
+    "character_part",
+    "archon_astaphaios_hyena"
+  ],
+  "author": "vibe_gnostic_pack_v7_2",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

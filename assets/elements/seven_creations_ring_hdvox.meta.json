@@ -1,0 +1,29 @@
+{
+  "element_id": "seven_creations_ring_hdvox",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_turntable_gear",
+  "pivot": "center",
+  "point_count": 686,
+  "bounds_min": [
+    -0.3625,
+    -0.05,
+    -0.375
+  ],
+  "bounds_max": [
+    0.3625,
+    0.05,
+    0.375
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝七大创造星环",
+  "tags": [
+    "seven_creations",
+    "ring",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

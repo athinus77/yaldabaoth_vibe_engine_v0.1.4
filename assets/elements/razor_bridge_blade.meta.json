@@ -1,0 +1,29 @@
+{
+  "element_id": "razor_bridge_blade",
+  "version": "1.0.0",
+  "category": "architecture",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 1300,
+  "bounds_min": [
+    -0.025,
+    0.0,
+    -1.25
+  ],
+  "bounds_max": [
+    0.025,
+    0.28,
+    1.25
+  ],
+  "encoding": "q16_u8",
+  "description": "侧翻收窄如剃刀锋刃的单列赤红断桥（静态建筑）",
+  "tags": [
+    "razor",
+    "bridge",
+    "static",
+    "architecture"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

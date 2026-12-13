@@ -1,0 +1,32 @@
+{
+  "element_id": "ea_joseon_seonbi",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "figure_walk_sway",
+  "pivot": "bottom_center",
+  "point_count": 3770,
+  "bounds_min": [
+    -0.3767,
+    0.0,
+    -0.3534
+  ],
+  "bounds_max": [
+    0.355,
+    1.96,
+    0.3535
+  ],
+  "encoding": "q16_u8",
+  "description": "东亚风格人物点云模型：朝鲜儒生雅士 (Joseon Seonbi Scholar)",
+  "tags": [
+    "character",
+    "humanoid",
+    "east_asian",
+    "东亚风格",
+    "joseon_gat",
+    "dopo_coat",
+    "scroll_read"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

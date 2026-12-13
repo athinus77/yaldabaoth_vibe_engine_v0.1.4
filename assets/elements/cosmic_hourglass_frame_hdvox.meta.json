@@ -1,0 +1,29 @@
+{
+  "element_id": "cosmic_hourglass_frame_hdvox",
+  "version": "1.0.0",
+  "category": "prop",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "bottom_center",
+  "point_count": 3290,
+  "bounds_min": [
+    -0.3,
+    0.0125,
+    -0.3
+  ],
+  "bounds_max": [
+    0.3,
+    0.8125,
+    0.3
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝鎏金历史时间沙漏",
+  "tags": [
+    "hourglass",
+    "time",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

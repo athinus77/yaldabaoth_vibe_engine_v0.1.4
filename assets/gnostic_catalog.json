@@ -1,0 +1,971 @@
+{
+  "schema_version": "1.0",
+  "total_assets": 24,
+  "groups": [
+    "sacred_elements",
+    "pleroma_deities",
+    "seven_archons"
+  ],
+  "assets": [
+    {
+      "id": "eucharist_chalice_bread",
+      "group": "sacred_elements",
+      "group_zh": "圣典与圣殿元素",
+      "name_zh": "圣餐圣杯与无酵饼",
+      "name_en": "Eucharist Chalice & Bread",
+      "category": "prop",
+      "default_motion": "static",
+      "point_cloud": {
+        "element_id": "eucharist_chalice_bread",
+        "npz_path": "assets/elements/eucharist_chalice_bread.npz",
+        "point_count": 3220,
+        "bounds": {
+          "min": [
+            -0.5655,
+            0.0,
+            -0.3323
+          ],
+          "max": [
+            0.7312,
+            1.0471,
+            0.4139
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/sacred_elements/eucharist_chalice_bread.png",
+        "sheet_path": "assets/sprites/gnostic/sacred_elements/eucharist_chalice_bread_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#D97706",
+        "secondary": "#991B1B",
+        "accent": "#F59E0B"
+      }
+    },
+    {
+      "id": "coptic_codex_fragment",
+      "group": "sacred_elements",
+      "group_zh": "圣典与圣殿元素",
+      "name_zh": "科普特残页古抄本",
+      "name_en": "Coptic Codex Fragment",
+      "category": "prop",
+      "default_motion": "static",
+      "point_cloud": {
+        "element_id": "coptic_codex_fragment",
+        "npz_path": "assets/elements/coptic_codex_fragment.npz",
+        "point_count": 3390,
+        "bounds": {
+          "min": [
+            -0.6793,
+            0.0,
+            -0.4389
+          ],
+          "max": [
+            0.6795,
+            0.3949,
+            0.4397
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/sacred_elements/coptic_codex_fragment.png",
+        "sheet_path": "assets/sprites/gnostic/sacred_elements/coptic_codex_fragment_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#C29B61",
+        "secondary": "#78350F",
+        "accent": "#FDE68A"
+      }
+    },
+    {
+      "id": "menorah_seven_lamp",
+      "group": "sacred_elements",
+      "group_zh": "圣典与圣殿元素",
+      "name_zh": "圣殿七枝金灯台",
+      "name_en": "Seven-Branch Menorah",
+      "category": "prop",
+      "default_motion": "static",
+      "point_cloud": {
+        "element_id": "menorah_seven_lamp",
+        "npz_path": "assets/elements/menorah_seven_lamp.npz",
+        "point_count": 3330,
+        "bounds": {
+          "min": [
+            -0.7913,
+            0.0,
+            -0.3987
+          ],
+          "max": [
+            0.7912,
+            1.8395,
+            0.3959
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/sacred_elements/menorah_seven_lamp.png",
+        "sheet_path": "assets/sprites/gnostic/sacred_elements/menorah_seven_lamp_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#F59E0B",
+        "secondary": "#FF6B00",
+        "accent": "#FBBF24"
+      }
+    },
+    {
+      "id": "demiurge_lion_serpent",
+      "group": "sacred_elements",
+      "group_zh": "圣典与圣殿元素",
+      "name_zh": "狮面蛇身造物主",
+      "name_en": "Demiurge Lion-Serpent",
+      "category": "character_part",
+      "default_motion": "harmonic_wave",
+      "point_cloud": {
+        "element_id": "demiurge_lion_serpent",
+        "npz_path": "assets/elements/demiurge_lion_serpent.npz",
+        "point_count": 2900,
+        "bounds": {
+          "min": [
+            -0.6012,
+            0.0,
+            -0.5574
+          ],
+          "max": [
+            0.6744,
+            2.1457,
+            0.6549
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/sacred_elements/demiurge_lion_serpent.png",
+        "sheet_path": "assets/sprites/gnostic/sacred_elements/demiurge_lion_serpent_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#B91C1C",
+        "secondary": "#F59E0B",
+        "accent": "#EF4444"
+      }
+    },
+    {
+      "id": "four_luminaries_angels",
+      "group": "sacred_elements",
+      "group_zh": "圣典与圣殿元素",
+      "name_zh": "四光侍从天使阵",
+      "name_en": "Four Luminary Angels",
+      "category": "fx_energy",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "four_luminaries_angels",
+        "npz_path": "assets/elements/four_luminaries_angels.npz",
+        "point_count": 3000,
+        "bounds": {
+          "min": [
+            -0.8433,
+            -0.4174,
+            -0.8436
+          ],
+          "max": [
+            0.8427,
+            0.4174,
+            0.8394
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/sacred_elements/four_luminaries_angels.png",
+        "sheet_path": "assets/sprites/gnostic/sacred_elements/four_luminaries_angels_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#38BDF8",
+        "secondary": "#FDE047",
+        "accent": "#E0F2FE"
+      }
+    },
+    {
+      "id": "soul_spark_vessel",
+      "group": "sacred_elements",
+      "group_zh": "圣典与圣殿元素",
+      "name_zh": "尘土容器灵魂光核",
+      "name_en": "Soul Spark Vessel",
+      "category": "fx_energy",
+      "default_motion": "heartbeat_pulse",
+      "point_cloud": {
+        "element_id": "soul_spark_vessel",
+        "npz_path": "assets/elements/soul_spark_vessel.npz",
+        "point_count": 3440,
+        "bounds": {
+          "min": [
+            -0.4644,
+            0.0,
+            -0.4823
+          ],
+          "max": [
+            0.4598,
+            1.6471,
+            0.4679
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/sacred_elements/soul_spark_vessel.png",
+        "sheet_path": "assets/sprites/gnostic/sacred_elements/soul_spark_vessel_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#78533A",
+        "secondary": "#FBBF24",
+        "accent": "#FEF08A"
+      }
+    },
+    {
+      "id": "judean_temple_arch",
+      "group": "sacred_elements",
+      "group_zh": "圣典与圣殿元素",
+      "name_zh": "犹太石砌圣殿圆拱",
+      "name_en": "Judean Temple Arch",
+      "category": "architecture",
+      "default_motion": "static",
+      "point_cloud": {
+        "element_id": "judean_temple_arch",
+        "npz_path": "assets/elements/judean_temple_arch.npz",
+        "point_count": 3600,
+        "bounds": {
+          "min": [
+            -1.0879,
+            0.0,
+            -0.2399
+          ],
+          "max": [
+            1.0898,
+            2.4992,
+            0.24
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/sacred_elements/judean_temple_arch.png",
+        "sheet_path": "assets/sprites/gnostic/sacred_elements/judean_temple_arch_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#D6D3D1",
+        "secondary": "#A8A29E",
+        "accent": "#E7E5E4"
+      }
+    },
+    {
+      "id": "guest_chamber_table",
+      "group": "sacred_elements",
+      "group_zh": "圣典与圣殿元素",
+      "name_zh": "逾越节长桌与石室",
+      "name_en": "Guest Chamber Table",
+      "category": "architecture",
+      "default_motion": "static",
+      "point_cloud": {
+        "element_id": "guest_chamber_table",
+        "npz_path": "assets/elements/guest_chamber_table.npz",
+        "point_count": 3060,
+        "bounds": {
+          "min": [
+            -1.0898,
+            0.0,
+            -0.5598
+          ],
+          "max": [
+            1.0947,
+            1.9794,
+            0.4595
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/sacred_elements/guest_chamber_table.png",
+        "sheet_path": "assets/sprites/gnostic/sacred_elements/guest_chamber_table_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#92400E",
+        "secondary": "#A8A29E",
+        "accent": "#D97706"
+      }
+    },
+    {
+      "id": "celestial_light_beam",
+      "group": "sacred_elements",
+      "group_zh": "圣典与圣殿元素",
+      "name_zh": "垂直破云天光柱",
+      "name_en": "Celestial Light Beam",
+      "category": "fx_particle",
+      "default_motion": "ascend_shimmer",
+      "point_cloud": {
+        "element_id": "celestial_light_beam",
+        "npz_path": "assets/elements/celestial_light_beam.npz",
+        "point_count": 3360,
+        "bounds": {
+          "min": [
+            -0.6697,
+            0.0,
+            -0.6796
+          ],
+          "max": [
+            0.678,
+            2.3994,
+            0.6748
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/sacred_elements/celestial_light_beam.png",
+        "sheet_path": "assets/sprites/gnostic/sacred_elements/celestial_light_beam_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#FDE047",
+        "secondary": "#93C5FD",
+        "accent": "#FEF9C3"
+      }
+    },
+    {
+      "id": "zodiac_fate_cage",
+      "group": "sacred_elements",
+      "group_zh": "圣典与圣殿元素",
+      "name_zh": "黄道宿命星轨球笼",
+      "name_en": "Zodiac Fate Cage",
+      "category": "fx_energy",
+      "default_motion": "vortex_spin",
+      "point_cloud": {
+        "element_id": "zodiac_fate_cage",
+        "npz_path": "assets/elements/zodiac_fate_cage.npz",
+        "point_count": 3150,
+        "bounds": {
+          "min": [
+            -0.9813,
+            -0.8258,
+            -0.9828
+          ],
+          "max": [
+            0.9822,
+            0.8258,
+            0.9815
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/sacred_elements/zodiac_fate_cage.png",
+        "sheet_path": "assets/sprites/gnostic/sacred_elements/zodiac_fate_cage_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#6366F1",
+        "secondary": "#FBBF24",
+        "accent": "#A78BFA"
+      }
+    },
+    {
+      "id": "pleroma_monad_one",
+      "group": "pleroma_deities",
+      "group_zh": "圆满界太一与诺斯替发光体",
+      "name_zh": "圆满界太一",
+      "name_en": "The Pleroma Monad",
+      "category": "symbol",
+      "default_motion": "solar_precession",
+      "point_cloud": {
+        "element_id": "pleroma_monad_one",
+        "npz_path": "assets/elements/pleroma_monad_one.npz",
+        "point_count": 3660,
+        "bounds": {
+          "min": [
+            -1.175,
+            -1.1662,
+            -0.9198
+          ],
+          "max": [
+            1.1196,
+            1.1662,
+            0.9163
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/pleroma_deities/pleroma_monad_one.png",
+        "sheet_path": "assets/sprites/gnostic/pleroma_deities/pleroma_monad_one_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#FEF08A",
+        "secondary": "#60A5FA",
+        "accent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "aeon_barbelo_mother",
+      "group": "pleroma_deities",
+      "group_zh": "圆满界太一与诺斯替发光体",
+      "name_zh": "巴贝罗·圣母元灵",
+      "name_en": "Barbelo First Thought",
+      "category": "character_part",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "aeon_barbelo_mother",
+        "npz_path": "assets/elements/aeon_barbelo_mother.npz",
+        "point_count": 3480,
+        "bounds": {
+          "min": [
+            -0.7344,
+            0.0,
+            -0.3222
+          ],
+          "max": [
+            0.7229,
+            1.9948,
+            0.3111
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/pleroma_deities/aeon_barbelo_mother.png",
+        "sheet_path": "assets/sprites/gnostic/pleroma_deities/aeon_barbelo_mother_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#C084FC",
+        "secondary": "#F8FAFC",
+        "accent": "#E9D5FF"
+      }
+    },
+    {
+      "id": "aeon_autogenes_christ",
+      "group": "pleroma_deities",
+      "group_zh": "圆满界太一与诺斯替发光体",
+      "name_zh": "自生者·纯光圣子",
+      "name_en": "Autogenes Christ",
+      "category": "character_part",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "aeon_autogenes_christ",
+        "npz_path": "assets/elements/aeon_autogenes_christ.npz",
+        "point_count": 3340,
+        "bounds": {
+          "min": [
+            -0.8399,
+            0.0,
+            -0.3021
+          ],
+          "max": [
+            0.8316,
+            2.376,
+            0.3077
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/pleroma_deities/aeon_autogenes_christ.png",
+        "sheet_path": "assets/sprites/gnostic/pleroma_deities/aeon_autogenes_christ_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#F8FAFC",
+        "secondary": "#FBBF24",
+        "accent": "#FEF9C3"
+      }
+    },
+    {
+      "id": "luminary_harmozel",
+      "group": "pleroma_deities",
+      "group_zh": "圆满界太一与诺斯替发光体",
+      "name_zh": "第一发光体·哈莫泽尔",
+      "name_en": "Luminary Harmozel",
+      "category": "character_part",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "luminary_harmozel",
+        "npz_path": "assets/elements/luminary_harmozel.npz",
+        "point_count": 3720,
+        "bounds": {
+          "min": [
+            -0.9395,
+            0.0,
+            -0.3862
+          ],
+          "max": [
+            0.9349,
+            2.0741,
+            0.3028
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/pleroma_deities/luminary_harmozel.png",
+        "sheet_path": "assets/sprites/gnostic/pleroma_deities/luminary_harmozel_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#F59E0B",
+        "secondary": "#FFFBEB",
+        "accent": "#FDE047"
+      }
+    },
+    {
+      "id": "luminary_oroiael",
+      "group": "pleroma_deities",
+      "group_zh": "圆满界太一与诺斯替发光体",
+      "name_zh": "第二发光体·奥罗伊艾尔",
+      "name_en": "Luminary Oroiael",
+      "category": "character_part",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "luminary_oroiael",
+        "npz_path": "assets/elements/luminary_oroiael.npz",
+        "point_count": 3720,
+        "bounds": {
+          "min": [
+            -0.8785,
+            0.0,
+            -0.6243
+          ],
+          "max": [
+            0.8761,
+            1.879,
+            0.3151
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/pleroma_deities/luminary_oroiael.png",
+        "sheet_path": "assets/sprites/gnostic/pleroma_deities/luminary_oroiael_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#0284C7",
+        "secondary": "#E0F2FE",
+        "accent": "#7DD3FC"
+      }
+    },
+    {
+      "id": "luminary_daveithai",
+      "group": "pleroma_deities",
+      "group_zh": "圆满界太一与诺斯替发光体",
+      "name_zh": "第三发光体·达维泰",
+      "name_en": "Luminary Daveithai",
+      "category": "character_part",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "luminary_daveithai",
+        "npz_path": "assets/elements/luminary_daveithai.npz",
+        "point_count": 3660,
+        "bounds": {
+          "min": [
+            -0.8986,
+            0.0,
+            -0.3828
+          ],
+          "max": [
+            0.8994,
+            2.0514,
+            0.3753
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/pleroma_deities/luminary_daveithai.png",
+        "sheet_path": "assets/sprites/gnostic/pleroma_deities/luminary_daveithai_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#059669",
+        "secondary": "#ECFDF5",
+        "accent": "#6EE7B7"
+      }
+    },
+    {
+      "id": "luminary_eleleth",
+      "group": "pleroma_deities",
+      "group_zh": "圆满界太一与诺斯替发光体",
+      "name_zh": "第四发光体·埃莱莱斯",
+      "name_en": "Luminary Eleleth",
+      "category": "character_part",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "luminary_eleleth",
+        "npz_path": "assets/elements/luminary_eleleth.npz",
+        "point_count": 3660,
+        "bounds": {
+          "min": [
+            -0.9595,
+            0.0,
+            -0.4072
+          ],
+          "max": [
+            0.9583,
+            2.2176,
+            0.311
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/pleroma_deities/luminary_eleleth.png",
+        "sheet_path": "assets/sprites/gnostic/pleroma_deities/luminary_eleleth_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#7C3AED",
+        "secondary": "#FDE68A",
+        "accent": "#D8B4FE"
+      }
+    },
+    {
+      "id": "archon_athoth_sheep",
+      "group": "seven_archons",
+      "group_zh": "七执政官 · Seven Archons",
+      "name_zh": "阿托斯·绵羊首",
+      "name_en": "Athoth (Sheep-Faced)",
+      "category": "character_part",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "archon_athoth_sheep",
+        "npz_path": "assets/elements/archon_athoth_sheep.npz",
+        "point_count": 3140,
+        "bounds": {
+          "min": [
+            -0.6291,
+            0.0,
+            -0.659
+          ],
+          "max": [
+            0.6202,
+            1.8571,
+            0.5347
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/seven_archons/archon_athoth_sheep.png",
+        "sheet_path": "assets/sprites/gnostic/seven_archons/archon_athoth_sheep_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#4C1D95",
+        "secondary": "#94A3B8",
+        "accent": "#A78BFA"
+      }
+    },
+    {
+      "id": "archon_eloaios_donkey",
+      "group": "seven_archons",
+      "group_zh": "七执政官 · Seven Archons",
+      "name_zh": "埃洛艾奥斯·驴首",
+      "name_en": "Eloaios (Donkey-Faced)",
+      "category": "character_part",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "archon_eloaios_donkey",
+        "npz_path": "assets/elements/archon_eloaios_donkey.npz",
+        "point_count": 2940,
+        "bounds": {
+          "min": [
+            -0.5154,
+            0.0,
+            -0.2213
+          ],
+          "max": [
+            0.5234,
+            2.1769,
+            0.2446
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/seven_archons/archon_eloaios_donkey.png",
+        "sheet_path": "assets/sprites/gnostic/seven_archons/archon_eloaios_donkey_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#1E3A8A",
+        "secondary": "#D97706",
+        "accent": "#38BDF8"
+      }
+    },
+    {
+      "id": "archon_astaphaios_hyena",
+      "group": "seven_archons",
+      "group_zh": "七执政官 · Seven Archons",
+      "name_zh": "阿斯塔菲奥斯·鬣狗首",
+      "name_en": "Astaphaios (Hyena-Faced)",
+      "category": "character_part",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "archon_astaphaios_hyena",
+        "npz_path": "assets/elements/archon_astaphaios_hyena.npz",
+        "point_count": 3115,
+        "bounds": {
+          "min": [
+            -0.5148,
+            0.0,
+            -0.314
+          ],
+          "max": [
+            0.6796,
+            2.1541,
+            0.2942
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/seven_archons/archon_astaphaios_hyena.png",
+        "sheet_path": "assets/sprites/gnostic/seven_archons/archon_astaphaios_hyena_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#991B1B",
+        "secondary": "#475569",
+        "accent": "#F87171"
+      }
+    },
+    {
+      "id": "archon_yao_serpent",
+      "group": "seven_archons",
+      "group_zh": "七执政官 · Seven Archons",
+      "name_zh": "亚奥·七首蛇身",
+      "name_en": "Yao (Seven-Headed Serpent)",
+      "category": "character_part",
+      "default_motion": "harmonic_wave",
+      "point_cloud": {
+        "element_id": "archon_yao_serpent",
+        "npz_path": "assets/elements/archon_yao_serpent.npz",
+        "point_count": 3245,
+        "bounds": {
+          "min": [
+            -0.5387,
+            0.0,
+            -0.4881
+          ],
+          "max": [
+            0.6079,
+            2.2225,
+            0.5702
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/seven_archons/archon_yao_serpent.png",
+        "sheet_path": "assets/sprites/gnostic/seven_archons/archon_yao_serpent_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#B45309",
+        "secondary": "#EF4444",
+        "accent": "#FACC15"
+      }
+    },
+    {
+      "id": "archon_sabaoth_dragon",
+      "group": "seven_archons",
+      "group_zh": "七执政官 · Seven Archons",
+      "name_zh": "萨巴奥斯·龙首火轮座",
+      "name_en": "Sabaoth (Dragon Throne)",
+      "category": "character_part",
+      "default_motion": "levitate_orbit",
+      "point_cloud": {
+        "element_id": "archon_sabaoth_dragon",
+        "npz_path": "assets/elements/archon_sabaoth_dragon.npz",
+        "point_count": 3130,
+        "bounds": {
+          "min": [
+            -0.9397,
+            0.0,
+            -0.5269
+          ],
+          "max": [
+            0.9393,
+            2.0295,
+            0.5258
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/seven_archons/archon_sabaoth_dragon.png",
+        "sheet_path": "assets/sprites/gnostic/seven_archons/archon_sabaoth_dragon_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#C2410C",
+        "secondary": "#FDE047",
+        "accent": "#FB923C"
+      }
+    },
+    {
+      "id": "archon_adonin_ape",
+      "group": "seven_archons",
+      "group_zh": "七执政官 · Seven Archons",
+      "name_zh": "阿多宁·猿首",
+      "name_en": "Adonin (Ape-Faced)",
+      "category": "character_part",
+      "default_motion": "figure_walk_sway",
+      "point_cloud": {
+        "element_id": "archon_adonin_ape",
+        "npz_path": "assets/elements/archon_adonin_ape.npz",
+        "point_count": 3050,
+        "bounds": {
+          "min": [
+            -0.6208,
+            0.0,
+            -0.6227
+          ],
+          "max": [
+            0.627,
+            1.8047,
+            0.6243
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/seven_archons/archon_adonin_ape.png",
+        "sheet_path": "assets/sprites/gnostic/seven_archons/archon_adonin_ape_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#065F46",
+        "secondary": "#D97706",
+        "accent": "#34D399"
+      }
+    },
+    {
+      "id": "archon_sabbataios_flame",
+      "group": "seven_archons",
+      "group_zh": "七执政官 · Seven Archons",
+      "name_zh": "萨巴泰奥斯·烈焰面",
+      "name_en": "Sabbataios (Flaming Face)",
+      "category": "character_part",
+      "default_motion": "flame_rise",
+      "point_cloud": {
+        "element_id": "archon_sabbataios_flame",
+        "npz_path": "assets/elements/archon_sabbataios_flame.npz",
+        "point_count": 2980,
+        "bounds": {
+          "min": [
+            -0.5204,
+            0.0,
+            -0.2262
+          ],
+          "max": [
+            0.5155,
+            2.2419,
+            0.2229
+          ]
+        }
+      },
+      "pixel": {
+        "sprite_path": "assets/sprites/gnostic/seven_archons/archon_sabbataios_flame.png",
+        "sheet_path": "assets/sprites/gnostic/seven_archons/archon_sabbataios_flame_sheet.png",
+        "frame_size": [
+          40,
+          48
+        ],
+        "frames": 4
+      },
+      "palette": {
+        "primary": "#EA580C",
+        "secondary": "#E2E8F0",
+        "accent": "#FDE047"
+      }
+    }
+  ]
+}

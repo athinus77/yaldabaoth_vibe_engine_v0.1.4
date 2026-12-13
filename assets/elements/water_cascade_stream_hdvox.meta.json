@@ -1,0 +1,29 @@
+{
+  "element_id": "water_cascade_stream_hdvox",
+  "version": "1.0.0",
+  "category": "fx_fluid",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_column_ripple",
+  "pivot": "bottom_center",
+  "point_count": 1408,
+  "bounds_min": [
+    -0.45,
+    0.0125,
+    -0.45
+  ],
+  "bounds_max": [
+    0.45,
+    0.0375,
+    0.45
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝圣水阶梯流瀑环",
+  "tags": [
+    "water",
+    "river",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

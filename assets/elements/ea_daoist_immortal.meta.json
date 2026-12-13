@@ -1,0 +1,32 @@
+{
+  "element_id": "ea_daoist_immortal",
+  "version": "1.0.0",
+  "category": "character_part",
+  "model_type": "point_cloud",
+  "default_motion": "levitate_orbit",
+  "pivot": "bottom_center",
+  "point_count": 3960,
+  "bounds_min": [
+    -0.4573,
+    0.0,
+    -0.2912
+  ],
+  "bounds_max": [
+    0.8053,
+    2.1382,
+    0.28
+  ],
+  "encoding": "q16_u8",
+  "description": "东亚风格人物点云模型：道家清修仙师 (Daoist Immortal)",
+  "tags": [
+    "character",
+    "humanoid",
+    "east_asian",
+    "东亚风格",
+    "daoist_topknot",
+    "wide_daopao",
+    "whisk_grace"
+  ],
+  "author": "vibe_character_library_v1",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

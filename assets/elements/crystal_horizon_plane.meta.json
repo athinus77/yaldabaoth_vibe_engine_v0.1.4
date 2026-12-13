@@ -1,0 +1,28 @@
+{
+  "element_id": "crystal_horizon_plane",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "static",
+  "pivot": "center",
+  "point_count": 1400,
+  "bounds_min": [
+    -1.3493,
+    -0.0218,
+    -1.3499
+  ],
+  "bounds_max": [
+    1.348,
+    0.0288,
+    1.3441
+  ],
+  "encoding": "q16_u8",
+  "description": "光暗两界透明真空晶界平面",
+  "tags": [
+    "plane",
+    "crystal",
+    "horizon"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

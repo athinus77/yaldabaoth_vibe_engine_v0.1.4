@@ -1,0 +1,29 @@
+{
+  "element_id": "avesta_light_scroll_hdvox",
+  "version": "1.0.0",
+  "category": "symbol",
+  "model_type": "point_cloud",
+  "default_motion": "voxel_block_levitate",
+  "pivot": "center",
+  "point_count": 754,
+  "bounds_min": [
+    -0.375,
+    -0.15,
+    -0.05
+  ],
+  "bounds_max": [
+    0.375,
+    0.15,
+    0.05
+  ],
+  "encoding": "q16_u8",
+  "description": "高清无缝悬浮鎏金圣卷",
+  "tags": [
+    "scroll",
+    "avesta",
+    "hd_voxel",
+    "watertight"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:20Z"
+}

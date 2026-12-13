@@ -1,0 +1,29 @@
+{
+  "element_id": "stardust_vortex",
+  "version": "1.0.0",
+  "category": "fx_energy",
+  "model_type": "point_cloud",
+  "default_motion": "vortex_spin",
+  "pivot": "center",
+  "point_count": 1500,
+  "bounds_min": [
+    -1.1398,
+    -0.1392,
+    -1.1104
+  ],
+  "bounds_max": [
+    1.0382,
+    0.1688,
+    1.1058
+  ],
+  "encoding": "q16_u8",
+  "description": "三旋臂星尘旋涡（独立宇宙漩涡背景层，搭配 vortex_spin）",
+  "tags": [
+    "vortex",
+    "galaxy",
+    "stardust",
+    "dynamic"
+  ],
+  "author": "engine",
+  "updated_at": "2026-12-12T12:37:21Z"
+}

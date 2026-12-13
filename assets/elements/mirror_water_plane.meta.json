@@ -1,0 +1,24 @@
+{
+  "element_id": "mirror_water_plane",
+  "version": "1.0.0",
+  "category": "terrain",
+  "model_type": "point_cloud",
+  "default_motion": "harmonic_wave",
+  "pivot": "bottom_center",
+  "point_count": 3940,
+  "bounds_min": [
+    -2.3749,
+    -0.0227,
+    -2.3713
+  ],
+  "bounds_max": [
+    2.3853,
+    0.0274,
+    2.3947
+  ],
+  "encoding": "q16_u8",
+  "description": "Tranquil reflective mirror water plane (reusable environment)",
+  "tags": [],
+  "author": "engine",
+  "updated_at": "2026-12-13T05:02:21Z"
+}
